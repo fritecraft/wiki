@@ -15,14 +15,20 @@ export default defineConfig({
     starlight({
       title: 'Fritecraft',
       description: 'Le wiki du serveur Minecraft Fritecraft',
+      // Thème Fritecraft : logo (pomme de terre cuite), sombre par défaut, styles dans src/styles/fritecraft.css
+      logo: { src: './src/assets/theme/logo.png', alt: '' },
+      favicon: '/favicon.png',
+      components: { ThemeProvider: './src/components/ThemeProvider.astro' },
       defaultLocale: 'root',
       locales: { root: { label: 'Français', lang: 'fr' } },
       social: [
         { icon: 'github', label: 'GitHub', href: 'https://github.com/fritecraft' },
       ],
-      customCss: ['./src/styles/items.css'],
+      customCss: ['./src/styles/items.css', './src/styles/fritecraft.css'],
       editLink: { baseUrl: 'https://github.com/fritecraft/wiki/edit/main/' },
       sidebar: [
+        // Classe fc-accueil : icône de l'entrée dans le menu (src/styles/fritecraft.css)
+        { label: 'Accueil', link: '/', attrs: { class: 'fc-accueil' } },
         { label: 'Fritecraft', autogenerate: { directory: 'fritecraft' } },
         { label: 'Aventures', autogenerate: { directory: 'aventures' } },
         { label: 'Lore', autogenerate: { directory: 'lore' } },

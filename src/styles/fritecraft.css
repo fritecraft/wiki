@@ -1,0 +1,158 @@
+/*
+ * Thème Fritecraft, d'après la bannière du serveur : bois sombre, or Minecraft (§6 = #FFAA00),
+ * ombre de texte façon Minecraft. Police normale (une police « pixel » imite mal celle du jeu).
+ * Sombre par défaut (src/components/ThemeProvider.astro) ; le thème clair est un parchemin.
+ * Textures 16×16 du client Minecraft dans public/theme/, affichées à taille entière en pixels nets.
+ */
+
+/* ---------- Couleurs : sombre ---------- */
+:root {
+	--sl-color-white: #fff6e6;
+	--sl-color-gray-1: #f0e4cf;
+	--sl-color-gray-2: #dccdb3;
+	--sl-color-gray-3: #a8977b;
+	--sl-color-gray-4: #6e5d45;
+	--sl-color-gray-5: #3a2b1c;
+	--sl-color-gray-6: #1f170f;
+	--sl-color-black: #15100b;
+	--sl-color-accent-low: #3d2700;
+	--sl-color-accent: #ffaa00;
+	--sl-color-accent-high: #ffcc66;
+	--sl-color-bg-sidebar: #1a130c;
+	--fc-titre: #ffbf33;
+	--fc-ombre: #3f2a00;
+	--fc-bord: #3a2b1c;
+}
+
+/* ---------- Couleurs : clair (parchemin) ---------- */
+:root[data-theme='light'] {
+	--sl-color-white: #1f150b;
+	--sl-color-gray-1: #2b1f14;
+	--sl-color-gray-2: #4a3826;
+	--sl-color-gray-3: #6e5d45;
+	--sl-color-gray-4: #9a8466;
+	--sl-color-gray-5: #c9b48f;
+	--sl-color-gray-6: #efe4cd;
+	--sl-color-gray-7: #f7f0e1;
+	--sl-color-black: #fbf6ec;
+	--sl-color-accent-low: #f5dfb5;
+	--sl-color-accent: #a86200;
+	--sl-color-accent-high: #6b3e00;
+	--sl-color-bg-sidebar: #f3e9d4;
+	--fc-titre: #8a4f00;
+	--fc-ombre: #e8c98a;
+	--fc-bord: #d9c8a6;
+}
+
+/* ---------- Barre du haut : planches de chêne noir ---------- */
+header.header {
+	background:
+		linear-gradient(rgba(12, 8, 4, 0.55), rgba(12, 8, 4, 0.75)),
+		url('/theme/planches.png') repeat;
+	background-size: auto, 64px 64px;
+	image-rendering: pixelated;
+	border-bottom: 3px solid #0b0704;
+	box-shadow: 0 2px 0 rgba(255, 170, 0, 0.25);
+	/* La barre reste sombre en thème clair : textes et boutons en clair */
+	--sl-color-white: #fff6e6;
+	--sl-color-gray-1: #f0e4cf;
+	--sl-color-gray-2: #dccdb3;
+	--sl-color-gray-5: #3a2b1c;
+	--sl-color-gray-6: #1f170f;
+	--sl-color-black: #15100b;
+	color-scheme: dark;
+}
+.site-title {
+	color: #ffaa00 !important;
+	font-weight: 800;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	text-shadow: 2px 2px 0 #3f2a00;
+}
+.site-title img {
+	image-rendering: pixelated;
+	width: 32px;
+	height: 32px;
+}
+
+/* ---------- Titres : or avec ombre façon Minecraft ---------- */
+.content-panel h1#_top,
+.sl-markdown-content :is(h2, h3):not(:where(.not-content *)) {
+	color: var(--fc-titre);
+	text-shadow: 2px 2px 0 var(--fc-ombre);
+}
+.sl-markdown-content .sl-heading-wrapper.level-h2 {
+	border-bottom: 2px solid var(--fc-bord);
+	padding-bottom: 0.2rem;
+}
+
+/* ---------- Menu de gauche : une icône d'objet Minecraft par section ---------- */
+/* Chaque section est reconnue à ses liens (/armes/…), sans dépendre de l'ordre du menu. */
+.top-level > li:has(> details a[href^='/fritecraft/']) { --fc-ico: url('/theme/menu/fritecraft.png'); }
+.top-level > li:has(> details a[href^='/aventures/']) { --fc-ico: url('/theme/menu/aventures.png'); }
+.top-level > li:has(> details a[href^='/lore/']) { --fc-ico: url('/theme/menu/lore.png'); }
+.top-level > li:has(> details a[href^='/adorations/']) { --fc-ico: url('/theme/menu/adorations.png'); }
+.top-level > li:has(> details a[href^='/tutoriels/']) { --fc-ico: url('/theme/menu/tutoriels.png'); }
+.top-level > li:has(> details a[href^='/packs/']) { --fc-ico: url('/theme/menu/packs.png'); }
+.top-level > li:has(> details a[href^='/boutiques/']) { --fc-ico: url('/theme/menu/boutiques.png'); }
+.top-level > li:has(> details a[href^='/objets/']) { --fc-ico: url('/theme/menu/objets.png'); }
+.top-level > li:has(> details a[href^='/armes/']) { --fc-ico: url('/theme/menu/armes.png'); }
+.top-level > li:has(> details a[href^='/progres/']) { --fc-ico: url('/theme/menu/progres.png'); }
+.top-level > li > a.fc-accueil { --fc-ico: url('/theme/menu/accueil.png'); }
+
+.top-level > li > details > summary .group-label,
+.top-level > li > a.fc-accueil {
+	display: flex;
+	align-items: center;
+}
+.top-level > li > details > summary .group-label::before,
+.top-level > li > a.fc-accueil::before {
+	content: '';
+	flex: none;
+	width: 32px; /* texture 16×16 à l'échelle ×2 : pixels nets */
+	height: 32px;
+	margin-inline-end: 0.6rem;
+	background: var(--fc-ico) center / 32px 32px no-repeat;
+	image-rendering: pixelated;
+}
+.top-level > li > a.fc-accueil { font-weight: 600; color: var(--sl-color-white); }
+/* Page active : fond or léger et liseré or (au lieu du fond or vif de Starlight, peu lisible ici) */
+.sidebar-content a[aria-current='page'],
+.sidebar-content a[aria-current='page']:hover,
+.sidebar-content a[aria-current='page']:focus {
+	background-color: color-mix(in srgb, var(--sl-color-accent) 16%, transparent);
+	color: var(--sl-color-accent);
+	box-shadow: inset 3px 0 0 var(--sl-color-accent);
+}
+
+/* ---------- Encarts (:::note) : cadre façon infobulle Minecraft ---------- */
+:root:not([data-theme='light']) .starlight-aside--note {
+	--sl-color-asides-text-accent: #c9a8ff;
+	background: #1d1530;
+	border: 2px solid #2a0f5c;
+	border-inline-start: 5px solid #5a2fa0;
+	box-shadow: inset 0 0 0 1px #5a2fa0;
+	color: #e6dcf5;
+}
+
+/* ---------- Tableaux et galeries ---------- */
+.sl-markdown-content th:not(:where(.not-content *)) {
+	background: var(--sl-color-gray-6);
+	color: var(--fc-titre);
+}
+.item-grid figure,
+.arme-grid figure {
+	border-radius: 2px;
+	border-color: var(--fc-bord);
+	box-shadow: inset 2px 2px 0 rgba(255, 255, 255, 0.04);
+	transition: border-color 0.15s;
+}
+.item-grid figure:hover,
+.arme-grid figure:hover {
+	border-color: var(--sl-color-accent);
+}
+
+/* Sélecteur de thème : Starlight le dimensionne pour l'anglais, « Sombre » était tronqué */
+starlight-theme-select label {
+	--sl-select-width: 7em !important;
+}
