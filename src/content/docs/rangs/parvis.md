@@ -32,16 +32,16 @@ Les premiers pas sur le serveur : on apprend les bases et on découvre les monde
 
 ## Offrandes
 
-Les objets à apporter pour chaque rang :
+Les objets à apporter pour chaque rang : chaque case montre l'objet et la quantité.
 
 | | <b>Laïc</b> | <b>Croyant</b> | <b>Pèlerin</b> | <b>Clerc</b> | <b>Acolyte</b> |
 | --- | :---: | :---: | :---: | :---: | :---: |
-| <img class="shop-ico" src="/boutiques/icones/potato.png?v=3b1748cc" alt="" width="32" height="32" loading="lazy"> Pomme de terre | – | ×16 | – | – | – |
-| <img class="shop-ico" src="/boutiques/icones/bread.png?v=c8bbd289" alt="" width="32" height="32" loading="lazy"> Pain | – | – | ×16 | – | – |
-| <img class="shop-ico" src="/boutiques/icones/candle.png?v=1374ddeb" alt="" width="32" height="32" loading="lazy"> Bougie | – | – | ×4 | ×4 | ×8 |
-| <img class="shop-ico" src="/boutiques/icones/book.png?v=15bca569" alt="" width="32" height="32" loading="lazy"> Livre | – | – | – | ×3 | ×3 |
-| <img class="shop-ico" src="/boutiques/icones/wheat.png?v=81ca357a" alt="" width="32" height="32" loading="lazy"> Blé | – | – | – | ×16 | – |
-| <img class="shop-ico" src="/boutiques/icones/sugar.png?v=dede0e9d" alt="" width="32" height="32" loading="lazy"> Sucre | – | – | – | – | ×16 |
+| <img class="shop-ico" src="/boutiques/icones/potato.png?v=3b1748cc" alt="" width="32" height="32" loading="lazy"> Pomme de terre | – | <span title="Pomme de terre"><img class="shop-ico" src="/boutiques/icones/potato.png?v=3b1748cc" alt="" width="32" height="32" loading="lazy"> <b>16</b></span> | – | – | – |
+| <img class="shop-ico" src="/boutiques/icones/bread.png?v=c8bbd289" alt="" width="32" height="32" loading="lazy"> Pain | – | – | <span title="Pain"><img class="shop-ico" src="/boutiques/icones/bread.png?v=c8bbd289" alt="" width="32" height="32" loading="lazy"> <b>16</b></span> | – | – |
+| <img class="shop-ico" src="/boutiques/icones/candle.png?v=1374ddeb" alt="" width="32" height="32" loading="lazy"> Bougie | – | – | <span title="Bougie"><img class="shop-ico" src="/boutiques/icones/candle.png?v=1374ddeb" alt="" width="32" height="32" loading="lazy"> <b>4</b></span> | <span title="Bougie"><img class="shop-ico" src="/boutiques/icones/candle.png?v=1374ddeb" alt="" width="32" height="32" loading="lazy"> <b>4</b></span> | <span title="Bougie"><img class="shop-ico" src="/boutiques/icones/candle.png?v=1374ddeb" alt="" width="32" height="32" loading="lazy"> <b>8</b></span> |
+| <img class="shop-ico" src="/boutiques/icones/book.png?v=15bca569" alt="" width="32" height="32" loading="lazy"> Livre | – | – | – | <span title="Livre"><img class="shop-ico" src="/boutiques/icones/book.png?v=15bca569" alt="" width="32" height="32" loading="lazy"> <b>3</b></span> | <span title="Livre"><img class="shop-ico" src="/boutiques/icones/book.png?v=15bca569" alt="" width="32" height="32" loading="lazy"> <b>3</b></span> |
+| <img class="shop-ico" src="/boutiques/icones/wheat.png?v=81ca357a" alt="" width="32" height="32" loading="lazy"> Blé | – | – | – | <span title="Blé"><img class="shop-ico" src="/boutiques/icones/wheat.png?v=81ca357a" alt="" width="32" height="32" loading="lazy"> <b>16</b></span> | – |
+| <img class="shop-ico" src="/boutiques/icones/sugar.png?v=dede0e9d" alt="" width="32" height="32" loading="lazy"> Sucre | – | – | – | – | <span title="Sucre"><img class="shop-ico" src="/boutiques/icones/sugar.png?v=dede0e9d" alt="" width="32" height="32" loading="lazy"> <b>16</b></span> |
 
 ## Ce que chaque rang débloque
 

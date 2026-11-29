@@ -71,6 +71,12 @@ def objet(L, doc, ident, q=None):
     return f"{txt} ×{q}" if q is not None else txt
 
 
+def case(L, doc, ident, q):
+    """Case d'un tableau d'offrandes : icône de l'objet + quantité (nom au survol)."""
+    n = nom(L, doc, ident).replace('"', "'")
+    return f'<span title="{n}">{img(ident)}<b>{q}</b></span>'
+
+
 def adorations(r):
     out = []
     if r.get('adoration_meilleure'):
@@ -212,7 +218,7 @@ def page_cercle(doc, L, ordre, slug, cercles, intro):
     avec_div = any('offrande_divinites' in doc['cercles'][c] or 'offrande_divinites_de' in doc['cercles'][c]
                    for c in cercles)
     if not avec_div:
-        out += ["Les objets à apporter pour chaque rang :", "", entete_t, sep]
+        out += ["Les objets à apporter pour chaque rang : chaque case montre l'objet et la quantité.", "", entete_t, sep]
         idents = []
         for r in rangs:
             for o in r.get('objets') or []:
@@ -222,11 +228,12 @@ def page_cercle(doc, L, ordre, slug, cercles, intro):
             cells = []
             for r in rangs:
                 q = sum(o['quantite'] for o in r.get('objets') or [] if o['objet'] == ident)
-                cells.append(f"×{q}" if q else "–")
+                cells.append(case(L, doc, ident, q) if q else "–")
             out.append(ligne(objet(L, doc, ident), cells))
     else:
         out += ["Chaque rang demande son <b>symbole</b> (première ligne), plus un objet pour chacune des neuf "
-                "divinités. Dans un cercle, les quantités augmentent à chaque rang.", "", entete_t, sep]
+                "divinités. Chaque case montre l'objet et la quantité à apporter : les quantités augmentent à "
+                "chaque rang du cercle.", "", entete_t, sep]
         sym = []
         for r in rangs:
             o = (r.get('objets') or [{}])[0]
@@ -240,7 +247,7 @@ def page_cercle(doc, L, ordre, slug, cercles, intro):
                 table = (doc['cercles'][table_cercle['offrande_divinites_de']] if 'offrande_divinites_de' in table_cercle
                          else table_cercle)['offrande_divinites']
                 ident = table[cle]['objet']
-                cells.append(f"×{dict(lst).get(ident)}")
+                cells.append(case(L, doc, ident, dict(lst).get(ident)))
             titre = f"{objet(L, doc, ident)}<br><small>pour [{nom_div}](/adorations/{nom_div.lower()}/)</small>"
             out.append(ligne(titre, cells))
         if any(o['objet'].startswith('fritecraft:') for r in rangs for o in r.get('objets') or []):
