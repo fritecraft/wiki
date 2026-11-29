@@ -3,3 +3,4 @@ dist/
 .astro/
 .env
 generators/.cache/
+generators/__pycache__/

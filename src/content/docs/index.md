@@ -10,7 +10,7 @@ Les articles sont organisés par groupes selon leur contenu.
 
 - [🍟 Serveurs](/fritecraft/serveurs) — Organisation et rôles des différents serveurs de jeu
 - [📀 Histoire de Fritecraft](/fritecraft/histoire) — L'évolution du serveur depuis son lancement en 2012
-- [🍀 Rangs](/fritecraft/rangs) — Le système de permissions
+- [⛪ Rangs](/rangs/presentation/) — Les 27 rangs : conditions, offrandes et avantages
 - [🔨 Talents](/fritecraft/talents) — Compétences RP du plugins mcMMO
 - [💖 Adorations](/fritecraft/adorations) — Progression RP liée aux Divinités
 - [💻 Infrastructure](/fritecraft/infrastructure) — Contexte technique

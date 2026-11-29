@@ -89,6 +89,7 @@ header.header {
 /* ---------- Menu de gauche : une icône d'objet Minecraft par section ---------- */
 /* Chaque section est reconnue à ses liens (/armes/…), sans dépendre de l'ordre du menu. */
 .top-level > li:has(> details a[href^='/fritecraft/']) { --fc-ico: url('/theme/menu/fritecraft.png'); }
+.top-level > li:has(> details a[href^='/rangs/']) { --fc-ico: url('/theme/menu/rangs.png'); }
 .top-level > li:has(> details a[href^='/aventures/']) { --fc-ico: url('/theme/menu/aventures.png'); }
 .top-level > li:has(> details a[href^='/lore/']) { --fc-ico: url('/theme/menu/lore.png'); }
 .top-level > li:has(> details a[href^='/adorations/']) { --fc-ico: url('/theme/menu/adorations.png'); }
@@ -156,3 +157,8 @@ header.header {
 starlight-theme-select label {
 	--sl-select-width: 7em !important;
 }
+
+/* Pages de la section Rangs (generators/gen_rangs.py) : tableaux larges, une colonne par rang */
+:root:has(.fc-rangs) { --sl-content-width: 72rem; }
+@media (min-width: 50em) { .sl-markdown-content:has(.fc-rangs) td:first-child { min-width: 13rem; } }
+.sl-markdown-content:has(.fc-rangs) td small { opacity: 0.75; }

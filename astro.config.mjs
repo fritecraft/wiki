@@ -10,6 +10,8 @@ export default defineConfig({
   // Anciennes URLs Wiki.js (avec accents) -> nouvelles
   redirects: {
     '/packs/raretés': '/packs/raretes',
+    // Ancienne page des rangs (29/11/2026 : remplacée par la section Rangs)
+    '/fritecraft/rangs': '/rangs/presentation/',
   },
   integrations: [
     starlight({
@@ -30,6 +32,7 @@ export default defineConfig({
         // Classe fc-accueil : icône de l'entrée dans le menu (src/styles/fritecraft.css)
         { label: 'Accueil', link: '/', attrs: { class: 'fc-accueil' } },
         { label: 'Fritecraft', autogenerate: { directory: 'fritecraft' } },
+        { label: 'Rangs', autogenerate: { directory: 'rangs' } },
         { label: 'Aventures', autogenerate: { directory: 'aventures' } },
         { label: 'Lore', autogenerate: { directory: 'lore' } },
         { label: 'Adorations', autogenerate: { directory: 'adorations' } },
