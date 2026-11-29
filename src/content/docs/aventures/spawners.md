@@ -26,6 +26,21 @@ Deux savoirs, bannis par le clergé, permettent de forcer les cages. On les appr
 - Pour apprendre la science : **clic droit** avec le grimoire **en main**. Le grimoire se consume et le savoir est acquis **pour toujours**.
 - Un joueur qui possède déjà la science ne peut pas racheter le grimoire, et s'il en a un en trop, il ne peut pas le lire : il le garde.
 
+## Trouver une cage : le Parchemin des âmes
+
+<img src="/pages/spawners/parchemin_ames.png?v=6f7bfc97" alt="Parchemin des âmes" width="64" height="64" style="float: right; margin-left: 1rem;">
+
+Le **Parchemin des âmes** (64 émeraudes, rayon interdit de la boutique **Parchemins et grimoires**) aide à trouver une cage encore scellée. **Clic droit** avec le parchemin **en main** : il se consume, et les âmes qu'il retient cherchent leurs semblables dans un rayon de **66 blocs**, spawners et trial spawners compris.
+
+| Message | Distance de la cage |
+| --- | --- |
+| « Les âmes hurlent… » | tout près (moins de 15 blocs) |
+| « Les âmes gémissent… » | proche (moins de 33 blocs) |
+| « Un murmure lointain… » | dans les environs (moins de 66 blocs) |
+| « Le parchemin reste muet… » | aucune cage à moins de 66 blocs |
+
+Quand une cage est trouvée, une **traînée de flammes d'âmes** part de vos yeux dans sa direction pendant quelques secondes. Vous seul la voyez. Elle indique la direction, pas l'emplacement exact : à vous de creuser. Les spawners neutres posés par des joueurs ne comptent pas.
+
 ## Récupérer un spawner
 
 - Avec la science, **n'importe quelle pioche** suffit : pas besoin de Toucher de soie. À mains nues, la cage refuse de céder.
