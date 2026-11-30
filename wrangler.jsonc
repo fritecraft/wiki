@@ -9,6 +9,11 @@
     "directory": "./dist",
     "not_found_handling": "404-page",
     "html_handling": "auto-trailing-slash"
-  }
-  // Domaine (wiki.fritecraft.fr) : ajouté ici une fois retiré du tunnel.
+  },
+  // Domaines personnalisés (rattachés le 30/11/2026, anciennement servis par le tunnel)
+  "routes": [
+    { "pattern": "wiki.fritecraft.fr", "custom_domain": true }
+  ],
+  // Adresse de test *.fritecraft.workers.dev conservée
+  "workers_dev": true
 }
