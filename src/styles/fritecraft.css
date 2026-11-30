@@ -162,3 +162,127 @@ starlight-theme-select label {
 :root:has(.fc-rangs) { --sl-content-width: 72rem; }
 @media (min-width: 50em) { .sl-markdown-content:has(.fc-rangs) td:first-child { min-width: 13rem; } }
 .sl-markdown-content:has(.fc-rangs) td small { opacity: 0.75; }
+
+/* ---------- Page Divinités (src/content/docs/lore/divinites.md) ---------- */
+/* Chaque divinité a sa couleur (--fc-c, couleur de sa bougie), posée en style sur la carte ou la fiche. */
+.fc-pantheon {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+	gap: 0.6rem;
+	margin-block: 1.5rem;
+}
+.sl-markdown-content .fc-pantheon a {
+	display: flex;
+	align-items: center;
+	gap: 0.7rem;
+	margin: 0;
+	padding: 0.5rem 0.8rem 0.5rem 0.4rem;
+	border: 1px solid var(--fc-bord);
+	border-inline-start: 4px solid var(--fc-c);
+	border-radius: 2px;
+	background: linear-gradient(90deg, color-mix(in srgb, var(--fc-c) 14%, transparent), transparent 70%);
+	color: var(--sl-color-white);
+	text-decoration: none;
+	transition: border-color 0.15s, transform 0.15s;
+}
+.sl-markdown-content .fc-pantheon a:hover {
+	border-color: var(--fc-c);
+	transform: translateY(-2px);
+}
+.fc-pantheon img,
+.fc-fiche img {
+	image-rendering: pixelated;
+	margin: 0;
+	flex: none;
+}
+.fc-pantheon span { display: flex; flex-direction: column; line-height: 1.25; margin: 0; }
+.sl-markdown-content .fc-pantheon span > * { margin: 0; }
+.fc-pantheon b { font-size: var(--sl-text-base); }
+.fc-pantheon small { color: var(--sl-color-gray-3); font-size: var(--sl-text-xs); }
+
+.sl-markdown-content .fc-fiche {
+	display: flex;
+	gap: 1.2rem;
+	align-items: flex-start;
+	padding: 1rem 1.2rem;
+	border: 1px solid var(--fc-bord);
+	border-inline-start: 5px solid var(--fc-c);
+	border-radius: 2px;
+	background: linear-gradient(120deg, color-mix(in srgb, var(--fc-c) 16%, transparent), transparent 65%);
+}
+.fc-fiche-icones {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 0.4rem;
+	margin: 0;
+	padding: 0.4rem;
+	width: 7rem;
+	flex: none;
+	background: rgba(0, 0, 0, 0.22);
+	border-radius: 2px;
+}
+:root[data-theme='light'] .fc-fiche-icones { background: rgba(80, 50, 10, 0.08); }
+.fc-fiche-icones .fc-bougie { filter: drop-shadow(0 0 10px color-mix(in srgb, var(--fc-c) 70%, transparent)); }
+.fc-fiche-icones span { display: flex; gap: 0.15rem; margin: 0; }
+.fc-fiche-icones span img { width: 32px; height: 32px; }
+.fc-fiche-texte { flex: 1; margin: 0; min-width: 0; }
+.sl-markdown-content .fc-epithete {
+	margin: 0 0 0.6rem;
+	font-style: italic;
+	font-size: var(--sl-text-lg);
+	color: var(--sl-color-white);
+}
+.sl-markdown-content .fc-fiche dl {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+	gap: 0.5rem 1.2rem;
+	margin: 0;
+}
+.sl-markdown-content .fc-fiche dl div { margin: 0; }
+.sl-markdown-content .fc-fiche dt {
+	font-size: var(--sl-text-xs);
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	color: var(--fc-titre);
+	font-weight: 700;
+}
+.sl-markdown-content .fc-fiche dl dd { margin: 0.1rem 0 0; padding: 0; color: var(--sl-color-gray-1); }
+.sl-markdown-content .fc-fiche dl dt { margin: 0; }
+.fc-pastille {
+	display: inline-block;
+	width: 0.8em;
+	height: 0.8em;
+	margin-inline-end: 0.4em;
+	vertical-align: -0.05em;
+	background: var(--fc-c);
+	border: 1px solid rgba(255, 255, 255, 0.35);
+	border-radius: 2px;
+}
+.sl-markdown-content .fc-liens {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.4rem;
+	font-size: var(--sl-text-sm);
+}
+.fc-liens span {
+	color: var(--sl-color-gray-3);
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	font-size: var(--sl-text-xs);
+	margin-inline-end: 0.3rem;
+}
+.sl-markdown-content .fc-liens a {
+	margin: 0;
+	padding: 0.15rem 0.6rem;
+	border: 1px solid color-mix(in srgb, var(--fc-c) 60%, var(--fc-bord));
+	border-radius: 2px;
+	text-decoration: none;
+	color: var(--sl-color-white);
+}
+.sl-markdown-content .fc-liens a:hover { background: color-mix(in srgb, var(--fc-c) 22%, transparent); }
+@media (max-width: 40em) {
+	.sl-markdown-content .fc-fiche { flex-direction: column; }
+	.fc-fiche-icones { flex-direction: row; width: auto; }
+}
