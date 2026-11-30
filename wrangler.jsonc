@@ -1,0 +1,14 @@
+// Hébergement du wiki sur Cloudflare Workers (fichiers statiques, sans code serveur).
+// Workers Builds construit le wiki à chaque push sur main (npm run build), puis lance « npx wrangler deploy ».
+// Les générateurs Python (generators/) tournent en local : leurs pages et icônes sont commitées.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "fritecraft-wiki",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+  // Domaine (wiki.fritecraft.fr) : ajouté ici une fois retiré du tunnel.
+}
