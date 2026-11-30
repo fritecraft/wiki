@@ -36,7 +36,7 @@ Chaque divinité a sa couleur, et donc sa bougie : jaune pour Fritegirl, rouge p
 ### Nuggetsgirl
 
 <div class="fc-fiche" style="--fc-c:#3c44aa">
-<div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/divinites/blue_candle.png" alt="Bougie bleue" title="Bougie bleue" width="64" height="64" loading="lazy"><span><img src="/pages/divinites/cooked_chicken.png" alt="Poulet cuit" title="Poulet cuit" width="48" height="48" loading="lazy"><img src="/pages/divinites/feather.png" alt="Plume" title="Plume" width="48" height="48" loading="lazy"><img src="/pages/divinites/emerald.png" alt="Émeraude" title="Émeraude" width="48" height="48" loading="lazy"></span></div>
+<div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/divinites/blue_candle.png" alt="Bougie bleue" title="Bougie bleue" width="64" height="64" loading="lazy"><span><img src="/pages/divinites/cooked_chicken.png" alt="Poulet cuit" title="Poulet cuit" width="48" height="48" loading="lazy"><img src="/pages/divinites/feather.png" alt="Plume" title="Plume" width="48" height="48" loading="lazy"><img src="/pages/divinites/lapis_lazuli.png" alt="Lapis-lazuli" title="Lapis-lazuli" width="48" height="48" loading="lazy"></span></div>
 <div class="fc-fiche-texte">
 <p class="fc-epithete">« La déesse du poulet pané »</p>
 <dl>
@@ -59,7 +59,7 @@ Pour Nuggetsgirl, une émeraude bien gagnée vaut mieux qu'un monstre abattu. Ce
 ### Fritegirl
 
 <div class="fc-fiche" style="--fc-c:#fed83d">
-<div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/divinites/yellow_candle.png" alt="Bougie jaune" title="Bougie jaune" width="64" height="64" loading="lazy"><span><img src="/pages/divinites/baked_potato.png" alt="Pomme de terre cuite" title="Pomme de terre cuite" width="48" height="48" loading="lazy"><img src="/pages/divinites/golden_sword.png" alt="Épée en or" title="Épée en or" width="48" height="48" loading="lazy"><img src="/pages/divinites/potion.png" alt="Potion" title="Potion" width="48" height="48" loading="lazy"></span></div>
+<div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/divinites/yellow_candle.png" alt="Bougie jaune" title="Bougie jaune" width="64" height="64" loading="lazy"><span><img src="/pages/divinites/baked_potato.png" alt="Pomme de terre cuite" title="Pomme de terre cuite" width="48" height="48" loading="lazy"><img src="/pages/divinites/golden_sword.png" alt="Épée en or" title="Épée en or" width="48" height="48" loading="lazy"><img src="/pages/divinites/gold_ingot.png" alt="Lingot d’or" title="Lingot d’or" width="48" height="48" loading="lazy"></span></div>
 <div class="fc-fiche-texte">
 <p class="fc-epithete">« La déesse des bâtonnets de pomme de terre frits »</p>
 <dl>
@@ -82,7 +82,7 @@ Ses fidèles recherchent l'or, les butins arrachés aux monstres et les reliques
 ### Hamburgirl
 
 <div class="fc-fiche" style="--fc-c:#b02e26">
-<div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/divinites/red_candle.png" alt="Bougie rouge" title="Bougie rouge" width="64" height="64" loading="lazy"><span><img src="/pages/divinites/cooked_beef.png" alt="Steak" title="Steak" width="48" height="48" loading="lazy"><img src="/pages/divinites/iron_axe.png" alt="Hache en fer" title="Hache en fer" width="48" height="48" loading="lazy"><img src="/pages/divinites/shield.png" alt="Bouclier" title="Bouclier" width="48" height="48" loading="lazy"></span></div>
+<div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/divinites/red_candle.png" alt="Bougie rouge" title="Bougie rouge" width="64" height="64" loading="lazy"><span><img src="/pages/divinites/cooked_beef.png" alt="Steak" title="Steak" width="48" height="48" loading="lazy"><img src="/pages/divinites/iron_axe.png" alt="Hache en fer" title="Hache en fer" width="48" height="48" loading="lazy"><img src="/pages/divinites/redstone.png" alt="Poudre de redstone" title="Poudre de redstone" width="48" height="48" loading="lazy"></span></div>
 <div class="fc-fiche-texte">
 <p class="fc-epithete">« La déesse du sandwich garni de viande hachée »</p>
 <dl>
@@ -105,7 +105,7 @@ Les bâtisseurs l'honorent aussi : la brique, le sable et le gravier sont la cha
 ### Soupegirl
 
 <div class="fc-fiche" style="--fc-c:#f9801d">
-<div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/divinites/orange_candle.png" alt="Bougie orange" title="Bougie orange" width="64" height="64" loading="lazy"><span><img src="/pages/divinites/mushroom_stew.png" alt="Ragoût de champignons" title="Ragoût de champignons" width="48" height="48" loading="lazy"><img src="/pages/divinites/anvil.png" alt="Enclume" title="Enclume" width="48" height="48" loading="lazy"><img src="/pages/divinites/lava_bucket.png" alt="Seau de lave" title="Seau de lave" width="48" height="48" loading="lazy"></span></div>
+<div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/divinites/orange_candle.png" alt="Bougie orange" title="Bougie orange" width="64" height="64" loading="lazy"><span><img src="/pages/divinites/mushroom_stew.png" alt="Ragoût de champignons" title="Ragoût de champignons" width="48" height="48" loading="lazy"><img src="/pages/divinites/lava_bucket.png" alt="Seau de lave" title="Seau de lave" width="48" height="48" loading="lazy"><img src="/pages/divinites/netherite_ingot.png" alt="Lingot de netherite" title="Lingot de netherite" width="48" height="48" loading="lazy"></span></div>
 <div class="fc-fiche-texte">
 <p class="fc-epithete">« La déesse de la préparation culinaire liquide »</p>
 <dl>
@@ -130,7 +130,7 @@ Ni tout à fait guerrière, ni tout à fait artisane, Soupegirl est un mélange,
 ### Sodagirl
 
 <div class="fc-fiche" style="--fc-c:#80c71f">
-<div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/divinites/lime_candle.png" alt="Bougie vert clair" title="Bougie vert clair" width="64" height="64" loading="lazy"><span><img src="/pages/divinites/potion.png" alt="Potion" title="Potion" width="48" height="48" loading="lazy"><img src="/pages/divinites/fishing_rod.png" alt="Canne à pêche" title="Canne à pêche" width="48" height="48" loading="lazy"><img src="/pages/divinites/heart_of_the_sea.png" alt="Cœur de la mer" title="Cœur de la mer" width="48" height="48" loading="lazy"></span></div>
+<div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/divinites/lime_candle.png" alt="Bougie vert clair" title="Bougie vert clair" width="64" height="64" loading="lazy"><span><img src="/pages/divinites/potion.png" alt="Potion" title="Potion" width="48" height="48" loading="lazy"><img src="/pages/divinites/fishing_rod.png" alt="Canne à pêche" title="Canne à pêche" width="48" height="48" loading="lazy"><img src="/pages/divinites/trident.png" alt="Trident" title="Trident" width="48" height="48" loading="lazy"></span></div>
 <div class="fc-fiche-texte">
 <p class="fc-epithete">« La déesse de la boisson gazeuse sucrée »</p>
 <dl>
@@ -153,7 +153,7 @@ On lui offre des poissons, des coraux et du prismarin. Elle répond parfois en f
 ### Candygirl
 
 <div class="fc-fiche" style="--fc-c:#8932b8">
-<div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/divinites/purple_candle.png" alt="Bougie violette" title="Bougie violette" width="64" height="64" loading="lazy"><span><img src="/pages/divinites/sugar.png" alt="Sucre" title="Sucre" width="48" height="48" loading="lazy"><img src="/pages/divinites/ender_pearl.png" alt="Perle de l’Ender" title="Perle de l’Ender" width="48" height="48" loading="lazy"></span></div>
+<div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/divinites/purple_candle.png" alt="Bougie violette" title="Bougie violette" width="64" height="64" loading="lazy"><span><img src="/pages/divinites/sugar.png" alt="Sucre" title="Sucre" width="48" height="48" loading="lazy"><img src="/pages/divinites/ender_pearl.png" alt="Perle de l’Ender" title="Perle de l’Ender" width="48" height="48" loading="lazy"><img src="/pages/divinites/honey_bottle.png" alt="Fiole de miel" title="Fiole de miel" width="48" height="48" loading="lazy"></span></div>
 <div class="fc-fiche-texte">
 <p class="fc-epithete">« La déesse de la confiserie »</p>
 <dl>
@@ -176,7 +176,7 @@ Son domaine s'étend jusqu'aux terres de l'End, où le sucre est rare et les sec
 ### Flurrygirl
 
 <div class="fc-fiche" style="--fc-c:#3ab3da">
-<div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/divinites/light_blue_candle.png" alt="Bougie bleu clair" title="Bougie bleu clair" width="64" height="64" loading="lazy"><span><img src="/pages/divinites/diamond_pickaxe.png" alt="Pioche en diamant" title="Pioche en diamant" width="48" height="48" loading="lazy"><img src="/pages/divinites/tnt.png" alt="TNT" title="TNT" width="48" height="48" loading="lazy"><img src="/pages/divinites/packed_ice.png" alt="Glace compacte" title="Glace compacte" width="48" height="48" loading="lazy"></span></div>
+<div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/divinites/light_blue_candle.png" alt="Bougie bleu clair" title="Bougie bleu clair" width="64" height="64" loading="lazy"><span><img src="/pages/divinites/diamond_pickaxe.png" alt="Pioche en diamant" title="Pioche en diamant" width="48" height="48" loading="lazy"><img src="/pages/divinites/diamond.png" alt="Diamant" title="Diamant" width="48" height="48" loading="lazy"><img src="/pages/divinites/packed_ice.png" alt="Glace compacte" title="Glace compacte" width="48" height="48" loading="lazy"></span></div>
 <div class="fc-fiche-texte">
 <p class="fc-epithete">« La déesse de la crème glacée »</p>
 <dl>
@@ -224,7 +224,7 @@ Les bûcherons l'honorent à chaque arbre abattu, les dresseurs à chaque montur
 ### Fringirl
 
 <div class="fc-fiche" style="--fc-c:#4b4452">
-<div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/divinites/black_candle.png" alt="Bougie noire" title="Bougie noire" width="64" height="64" loading="lazy"><span><img src="/pages/divinites/rotten_flesh.png" alt="Chair putréfiée" title="Chair putréfiée" width="48" height="48" loading="lazy"><img src="/pages/divinites/spider_eye.png" alt="Œil d’araignée" title="Œil d’araignée" width="48" height="48" loading="lazy"><img src="/pages/divinites/skeleton_skull.png" alt="Crâne de squelette" title="Crâne de squelette" width="48" height="48" loading="lazy"></span></div>
+<div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/divinites/black_candle.png" alt="Bougie noire" title="Bougie noire" width="64" height="64" loading="lazy"><span><img src="/pages/divinites/rotten_flesh.png" alt="Chair putréfiée" title="Chair putréfiée" width="48" height="48" loading="lazy"><img src="/pages/divinites/bone.png" alt="Os" title="Os" width="48" height="48" loading="lazy"><img src="/pages/divinites/wither_skeleton_skull.png" alt="Crâne de wither squelette" title="Crâne de wither squelette" width="48" height="48" loading="lazy"></span></div>
 <div class="fc-fiche-texte">
 <p class="fc-epithete">« La déesse de la faim »</p>
 <dl>
