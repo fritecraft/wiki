@@ -1,21 +1,62 @@
 ---
 title: "Boutiques"
-description: "Les boutiques du serveur et leurs prix"
+description: "Les boutiques de Fritecraft : fonctionnement, prix, stocks et limites de vente."
 sidebar:
+  label: "Présentation"
   order: 0
 ---
 
-<!-- Page générée par generators/gen_boutiques.py : ne pas modifier à la main. -->
+<!-- Page générée par generators/gen_boutiques.py depuis les fichiers de boutique : ne pas modifier à la main. -->
 
-Les boutiques sont organisées par affinité avec les divinités, pas par fonction. Chaque page liste les objets que la boutique achète et vend, avec leurs prix en émeraudes. Le fonctionnement général (vente, commandes) est décrit sur la page [Boutique](/fritecraft/shop/).
+Les boutiques permettent d'acheter des ressources et de vendre vos butins contre des émeraudes, la monnaie de Fritecraft. Elles sont rangées par affinité : une boutique par divinité, et quelques boutiques pratiques (redstone, construction, décoration…). **15 boutiques, 443 objets.**
 
-- [Boutique de Nuggetsgirl](/boutiques/nuggetsgirl/) : Outils de culture, produits animaux, cultures. (41)
-- [Boutique de Fritegirl](/boutiques/fritegirl/) : Butins d'exploration et de monstres, objets en or. (41)
-- [Boutique de Hamburgirl](/boutiques/hamburgirl/) : Équipement de protection, viandes, matériaux de construction et de terrain. (28)
-- [Boutique de Soupegirl](/boutiques/soupegirl/) : Objets en provenance du Nether. (36)
-- [Boutique de Sodagirl](/boutiques/sodagirl/) : Objets de l'océan (poissons, coraux, algues, prismarin) et équipement de pêche. (35)
-- [Boutique de Candygirl](/boutiques/candygirl/) : Objets de l'End et nourritures sucrées. (29)
-- [Boutique de Flurrygirl](/boutiques/flurrygirl/) : Minerais, pierres et équipement pratique pour l'exploration souterraine. (44)
-- [Boutique de Chocogirl](/boutiques/chocogirl/) : Objets liés aux arbres et à la jungle, équipement de chasseur. (44)
-- [Boutique de Fringirl](/boutiques/fringirl/) : Objets obscurs, d'origine surnaturelle, ou qui ne représentent pas les autres divinités. (24)
-- [Boutique Redstone](/boutiques/redstone/) : Tous les objets nécessaires aux circuits de redstone. (25)
+| Boutique | Contenu | Objets |
+| --- | --- | ---: |
+| <img class="shop-ico" src="/boutiques/icones/blue_candle.png" alt="" width="32" height="32" loading="lazy"> [Nuggetsgirl](/boutiques/nuggetsgirl/) | Outils de culture, produits animaux, cultures. | 40 |
+| <img class="shop-ico" src="/boutiques/icones/yellow_candle.png" alt="" width="32" height="32" loading="lazy"> [Fritegirl](/boutiques/fritegirl/) | Butins d'exploration et de monstres, objets en or. | 41 |
+| <img class="shop-ico" src="/boutiques/icones/red_candle.png" alt="" width="32" height="32" loading="lazy"> [Hamburgirl](/boutiques/hamburgirl/) | Protection, viandes, construction et terrain. | 28 |
+| <img class="shop-ico" src="/boutiques/icones/orange_candle.png" alt="" width="32" height="32" loading="lazy"> [Soupegirl](/boutiques/soupegirl/) | Objets du Nether. | 36 |
+| <img class="shop-ico" src="/boutiques/icones/black_candle.png" alt="" width="32" height="32" loading="lazy"> [Fringirl](/boutiques/fringirl/) | Objets obscurs et surnaturels. | 26 |
+| <img class="shop-ico" src="/boutiques/icones/lime_candle.png" alt="" width="32" height="32" loading="lazy"> [Sodagirl](/boutiques/sodagirl/) | Objets de l'océan et équipement de pêche. | 35 |
+| <img class="shop-ico" src="/boutiques/icones/purple_candle.png" alt="" width="32" height="32" loading="lazy"> [Candygirl](/boutiques/candygirl/) | Objets de l'End et nourritures sucrées. | 29 |
+| <img class="shop-ico" src="/boutiques/icones/light_blue_candle.png" alt="" width="32" height="32" loading="lazy"> [Flurrygirl](/boutiques/flurrygirl/) | Minerais, pierres et équipement d'exploration. | 43 |
+| <img class="shop-ico" src="/boutiques/icones/brown_candle.png" alt="" width="32" height="32" loading="lazy"> [Chocogirl](/boutiques/chocogirl/) | Arbres, jungle et équipement de chasseur. | 43 |
+| <img class="shop-ico" src="/boutiques/icones/brick.png" alt="" width="32" height="32" loading="lazy"> [Bâtisseur](/boutiques/batisseur/) | Blocs de construction. | 20 |
+| <img class="shop-ico" src="/boutiques/icones/shears.png" alt="" width="32" height="32" loading="lazy"> [Atelier](/boutiques/atelier/) | Laine et tapis de toutes les couleurs. | 32 |
+| <img class="shop-ico" src="/boutiques/icones/flower_pot.png" alt="" width="32" height="32" loading="lazy"> [Décoration](/boutiques/decoration/) | Fleurs, bougies, lits et lumières. | 24 |
+| <img class="shop-ico" src="/boutiques/icones/anvil.png" alt="" width="32" height="32" loading="lazy"> [Outils et armures de base](/boutiques/outils/) | Outils et armures en fer et en cuivre. | 18 |
+| <img class="shop-ico" src="/boutiques/icones/redstone.png" alt="" width="32" height="32" loading="lazy"> [Redstone](/boutiques/redstone/) | Tout pour les circuits de redstone. | 25 |
+| <img class="shop-ico" src="/boutiques/icones/lectern.png" alt="" width="32" height="32" loading="lazy"> [Parchemins et grimoires](/boutiques/parchemins/) | Parchemins et grimoires : soins, réparations, savoirs… et un rayon interdit. | 3 |
+
+## Acheter et vendre
+
+Ouvrez le menu des boutiques avec <code>/shop</code> (ou <code>/boutique</code>), puis choisissez une boutique. Dans une boutique :
+
+- **clic gauche** : acheter un lot ; **Maj + clic gauche** : acheter une pile ;
+- **clic droit** : vendre un lot ; **Maj + clic droit** : vendre tout cet objet.
+
+Pour vendre sans passer par les menus :
+
+| Commande | Effet |
+| --- | --- |
+| <code>/sellgui</code> | Ouvre un coffre de vente : déposez-y les objets, puis vendez (ou fermez le menu). |
+| <code>/sellall</code> | Vend tout ce qui peut l'être dans votre inventaire (l'armure portée et la seconde main ne sont pas vendues). |
+| <code>/sellhand</code> | Vend la pile que vous tenez en main. |
+| <code>/plafond</code> | Affiche vos ventes du jour et ce qu'il vous reste à vendre. |
+
+Hors des menus, chaque objet est vendu à la boutique qui le paie le mieux. Seuls les objets « neufs » se vendent : ni renommés, ni enchantés, ni abîmés.
+
+## Des prix qui suivent le stock
+
+Chaque objet a un **stock commun à tous les joueurs** et à tous les mondes. Ce que les joueurs vendent remplit le stock, ce qu'ils achètent le vide, et il revient doucement vers sa valeur normale avec le temps.
+
+Le prix suit ce stock : au stock normal, l'objet est au **prix de référence** indiqué dans ce wiki. Quand le stock se vide, le prix monte, jusqu'au double ; quand il déborde, il baisse, jusqu'à la moitié. Le prix du moment et sa tendance sont affichés dans la description de l'objet. Acheter pour revendre plus tard n'est donc pas une source de profit. Quelques objets ont un prix fixe.
+
+Les **butins rares** (disques, têtes, butins de monstres rares…) ne se fabriquent pas : leur stock part de zéro, et on ne peut les acheter que si des joueurs en ont vendu.
+
+## Limites de vente
+
+- **Plafond du jour** : chaque joueur peut vendre pour un certain nombre d'émeraudes par jour, toutes boutiques confondues. Le plafond augmente avec les [rangs](/rangs/presentation/). Une vente qui le dépasserait est refusée en entier : vos objets restent dans votre inventaire.
+- **Limites par catégorie** : les ressources faciles à produire en grande quantité (cultures, bois, pierre, butins des fermes à monstres…) ont en plus une limite de piles vendues par jour, commune à toute leur catégorie. Elle est indiquée dans la colonne « Remarques » des boutiques et dans la description de l'objet en jeu.
+
+Le jour change à **4 h du matin** (heure de Paris) : plafond et limites repartent à zéro.

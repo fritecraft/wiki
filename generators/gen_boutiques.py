@@ -1,99 +1,196 @@
 #!/usr/bin/env python3
-"""Génère la section « Boutiques » du wiki : un tableau des prix (achat / vente, en émeraudes) par boutique.
+"""Génère la section « Boutiques » du wiki : une page de présentation et un tableau des prix par boutique.
 
-Usage :  python3 generators/gen_boutiques.py [chemin/vers/EconomyShopGUI]
+Usage :  python3 generators/gen_boutiques.py [chemin/vers/boutiques]
 
-Source : le dossier de configuration du plugin de shop (EconomyShopGUI), fichiers shops/<boutique>.yml. Par défaut, la dernière
-sauvegarde du serveur 1.19 (archives/fritecraft_1.19_2024-01-31/volumes/EconomyShopGUI) : la config locale du shop est la meilleure
-source des prix. Relancer avec le nouveau dossier quand le shop du serveur 26.3 sera configuré.
-Les noms français des objets viennent du fichier de langue du jeu (téléchargé une fois dans generators/.cache, non commité).
-Les icônes (rendus d'inventaire 64x64 des objets du jeu, depuis mc.nerothe.com) sont téléchargées une fois dans public/boutiques/icones/ et commitées.
-Les pages générées sont commitées ; ne PAS les éditer à la main.
+Source : les fichiers de boutique de friteshop (le plugin de boutiques de Fritecraft), qui font foi pour les prix :
+fritecraft_2027/volumes/friteshop/<instance>/boutiques/ (par défaut l'instance « test »). Une boutique = un fichier
+<id>.yml (titre, description, produits) ; tous les prix, lots, stocks et limites sont dans prix.yml.
+Les prix publiés sont les prix de RÉFÉRENCE (stock à sa valeur de base) : en jeu, ils varient avec le stock.
+Noms français et icônes : mêmes fonctions que la section Adorations (gen_adorations.py : fichier de langue du jeu 26.3,
+rendus d'inventaire mc.nerothe.com sinon textures du client), icônes dans public/boutiques/icones/ (commitées).
+Objets Fritecraft (fritecraft:…) : noms et icônes de la page Spawners (public/pages/spawners/).
+Les pages générées sont commitées ; ne PAS les éditer à la main. Relancer après chaque changement des boutiques.
 """
-import json, shutil, sys, unicodedata, urllib.request
+import re, shutil, sys
 from pathlib import Path
 import yaml
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import gen_adorations as ga  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
-SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT.parent / 'archives/fritecraft_1.19_2024-01-31/volumes/EconomyShopGUI'
+SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT.parent / 'fritecraft_2027/volumes/friteshop/test/boutiques'
 OUT = ROOT / 'src/content/docs/boutiques'
-ICONES = ROOT / 'public/boutiques/icones'
-ICON_URL = 'https://mc.nerothe.com/img/1.21.4/minecraft_{}.png'
-CACHE = ROOT / 'generators/.cache/fr_fr.json'
-LANG_URL = 'https://raw.githubusercontent.com/InventivetalentDev/minecraft-assets/1.21.4/assets/minecraft/lang/fr_fr.json'
 
-# fichier -> (titre, divinité ou thème, description)
-BOUTIQUES = {
-    'Nuggetsgirl': ('Boutique de Nuggetsgirl', "Outils de culture, produits animaux, cultures."),
-    'Fritegirl': ('Boutique de Fritegirl', "Butins d'exploration et de monstres, objets en or."),
-    'Hamburgirl': ('Boutique de Hamburgirl', "Équipement de protection, viandes, matériaux de construction et de terrain."),
-    'Soupegirl': ('Boutique de Soupegirl', "Objets en provenance du Nether."),
-    'Sodagirl': ('Boutique de Sodagirl', "Objets de l'océan (poissons, coraux, algues, prismarin) et équipement de pêche."),
-    'Candygirl': ('Boutique de Candygirl', "Objets de l'End et nourritures sucrées."),
-    'Flurrygirl': ('Boutique de Flurrygirl', "Minerais, pierres et équipement pratique pour l'exploration souterraine."),
-    'Chocogirl': ('Boutique de Chocogirl', "Objets liés aux arbres et à la jungle, équipement de chasseur."),
-    'Fringirl': ('Boutique de Fringirl', "Objets obscurs, d'origine surnaturelle, ou qui ne représentent pas les autres divinités."),
-    'Redstone': ('Boutique Redstone', "Tous les objets nécessaires aux circuits de redstone."),
+# Objets Fritecraft : nom affiché et icône (page Spawners)
+FRITECRAFT = {
+    'parchemin_ames': ('Parchemin des âmes', '/pages/spawners/parchemin_ames.png'),
+    'grimoire_cages': ('Grimoire des cages', '/pages/spawners/grimoire_cages.png'),
+    'grimoire_funeste': ('Grimoire funeste', '/pages/spawners/grimoire_funeste.png'),
 }
+NOMS = {'potion/water': "Fiole d'eau"}
 
-def lang():
-    if not CACHE.exists():
-        CACHE.parent.mkdir(parents=True, exist_ok=True)
-        with urllib.request.urlopen(LANG_URL, timeout=60) as r: CACHE.write_bytes(r.read())
-    return json.loads(CACHE.read_text(encoding='utf-8'))
 
-def nom(L, mat, it):
-    if mat == 'POTION' and it.get('potiontypes') == ['WATER']: return "Fiole d'eau"
-    k = mat.lower()
-    for p in ('item', 'block'):
-        if f'{p}.minecraft.{k}' in L: return L[f'{p}.minecraft.{k}']
-    sys.exit(f'Pas de nom français pour {mat}')
+def texte(s):
+    """Retire les balises MiniMessage (<gray>, <#E0B000>, <b>…)."""
+    return re.sub(r'<[^>]+>', '', s or '').strip()
 
-def icone(mat):
-    f = ICONES / f'{mat.lower()}.png'
-    if not f.exists():
-        ICONES.mkdir(parents=True, exist_ok=True)
-        req = urllib.request.Request(ICON_URL.format(mat.lower()), headers={'User-Agent': 'wiki-icons'})
-        with urllib.request.urlopen(req, timeout=60) as r: f.write_bytes(r.read())
-    return f'/boutiques/icones/{f.name}'
 
-def prix(x):
-    if x < 0: return '—'          # -1 dans la config : opération impossible dans cette boutique
-    s = f'{x:.2f}'.rstrip('0').rstrip('.')
-    return s.replace('.', ',')
+def montant(s):
+    """'2666' -> '2 666' ; '0,5' -> '0,5' (prix d'un lot, en émeraudes)."""
+    if s is None:
+        return '—'
+    v = float(str(s).replace(',', '.'))
+    e, d = f'{v:.2f}'.split('.')
+    e = f'{int(e):,}'.replace(',', ' ')
+    d = d.rstrip('0')
+    return e + (',' + d if d else '')
 
-def cle(s): return unicodedata.normalize('NFKD', s.lower()).encode('ascii', 'ignore').decode()
+
+def objet(L, ident):
+    """(nom, chemin de l'icône ou None) d'un identifiant minecraft:… ou fritecraft:…"""
+    ns, _, cle = ident.partition(':')
+    if ns == 'fritecraft':
+        if cle not in FRITECRAFT:
+            sys.exit(f'Objet Fritecraft sans nom ni icône : {ident} (compléter FRITECRAFT)')
+        return FRITECRAFT[cle]
+    if cle in NOMS:
+        return NOMS[cle], ga.icone(cle.split('/')[0])
+    return ga.nom_objet(L, cle), ga.icone(cle)
+
+
+def img(src, taille=32):
+    return f'<img class="shop-ico" src="{src}" alt="" width="{taille}" height="{taille}" loading="lazy">' if src else ''
+
 
 def main():
-    if not (SRC / 'shops').is_dir(): sys.exit(f'Config introuvable : {SRC}')
-    L = lang()
-    if OUT.exists(): shutil.rmtree(OUT)
-    OUT.mkdir(parents=True)
-    index, total = [], 0
-    for order, (fic, (titre, desc)) in enumerate(BOUTIQUES.items(), start=1):
-        d = yaml.safe_load((SRC / 'shops' / f'{fic}.yml').read_text(encoding='utf-8'))
-        lignes = []
-        for pg in d['pages'].values():
-            for it in (pg.get('items') or {}).values():
-                lot = it.get('stack-size')
-                n = nom(L, it['material'], it) + (f' (lot de {lot})' if lot and lot > 1 else '')
-                lignes.append((n, it['buy'], it['sell'], icone(it['material'])))
-        lignes.sort(key=lambda t: cle(t[0]))
-        P = ['---', f'title: "{titre}"', f'description: "{desc}"', f'sidebar:\n  order: {order}', '---', '',
-             '<!-- Page générée par generators/gen_boutiques.py depuis la configuration du shop : ne pas modifier à la main. -->', '',
-             f'{desc} **{len(lignes)} objets.**', '',
-             'Prix en émeraudes (un bloc d\'émeraude vaut 9 émeraudes). Un tiret (—) indique que l\'opération est impossible dans cette boutique.', '',
-             '| Objet | Achat | Vente |', '| --- | ---: | ---: |']
-        P += [f'| <img class="shop-ico" src="{i}" alt="" width="32" height="32" loading="lazy"> {n} | {prix(b)} | {prix(s)} |' for n, b, s, i in lignes]
-        (OUT / f'{fic.lower()}.md').write_text('\n'.join(P) + '\n', encoding='utf-8')
-        index.append((fic.lower(), titre, desc, len(lignes))); total += len(lignes)
-        print(f'{fic:12} {len(lignes):3} objets')
-    I = ['---', 'title: "Boutiques"', 'description: "Les boutiques du serveur et leurs prix"', 'sidebar:\n  order: 0', '---', '',
-         '<!-- Page générée par generators/gen_boutiques.py : ne pas modifier à la main. -->', '',
-         "Les boutiques sont organisées par affinité avec les divinités, pas par fonction. Chaque page liste les objets que la boutique "
-         "achète et vend, avec leurs prix en émeraudes. Le fonctionnement général (vente, commandes) est décrit sur la page [Boutique](/fritecraft/shop/).", '']
-    I += [f'- [{t}](/boutiques/{s}/) : {d} ({n})' for s, t, d, n in index]
-    (OUT / 'index.md').write_text('\n'.join(I) + '\n', encoding='utf-8')
-    print('total', total)
+    if not (SRC / 'prix.yml').is_file():
+        sys.exit(f'Boutiques introuvables : {SRC}')
+    L = ga.lang()
+    P = yaml.safe_load((SRC / 'prix.yml').read_text(encoding='utf-8'))
+    prix = {p['objet']: p for p in P['prix']}
+    cat_nom = {k: v['nom'] for k, v in P.get('categories', {}).items()}
 
-main()
+    boutiques = []
+    for f in sorted(SRC.glob('*.yml')):
+        if f.name == 'prix.yml':
+            continue
+        d = yaml.safe_load(f.read_text(encoding='utf-8'))
+        boutiques.append((d.get('case-menu-principal', 999), f.stem, d))
+    boutiques.sort()
+
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    OUT.mkdir(parents=True)
+    index = []
+    for ordre, (_, bid, d) in enumerate(boutiques, start=1):
+        titre = texte(d['titre'])
+        titre_page = f'Boutique de {titre}' if titre.endswith('girl') else f'Boutique {titre}'
+        desc = ' '.join(texte(x) for x in d.get('description', []))
+        lignes = []
+        for p in sorted(d.get('produits', {}).values(), key=lambda p: p.get('case', 0)):
+            pr = prix.get(p['objet'])
+            if pr is None:
+                sys.exit(f'{bid} : {p["objet"]} absent de prix.yml')
+            nom, ico = objet(L, p['objet'])
+            lot = pr.get('lot', 1)
+            if lot > 1:
+                nom += f' (lot de {lot})'
+            notes = []
+            if pr.get('rare'):
+                notes.append('Butin rare')
+            if 'categorie' in pr:
+                c = pr['categorie']
+                notes.append(f'Limite du jour : {cat_nom.get(c, c)}')
+            if 'debloque-par' in p:
+                notes.append('Débloqué par : ' + p['debloque-par'])
+            if pr.get('dynamique') in (False, 'non'):
+                notes.append('Prix fixe')
+            lignes.append((nom, montant(pr.get('achat')), montant(pr.get('vente')), ico, ' ; '.join(notes)))
+        lignes.sort(key=lambda x: ga.tri_cle(x[0]) if hasattr(ga, 'tri_cle') else x[0].lower())
+        avec_notes = any(x[4] for x in lignes)
+        tete = '| Objet | Achat | Vente |' + (' Remarques |' if avec_notes else '')
+        sep = '| --- | ---: | ---: |' + (' --- |' if avec_notes else '')
+        corps = [f'| {img(ico)} {n} | {a} | {v} |' + (f' {r} |' if avec_notes else '') for n, a, v, ico, r in lignes]
+        icone_b = ga.icone(d['icone'].split(':', 1)[1]) if d.get('icone') else None
+        (OUT / f'{bid}.md').write_text(f'''---
+title: "{titre_page}"
+description: "{desc}"
+sidebar:
+  label: "{titre}"
+  order: {ordre}
+---
+
+<!-- Page générée par generators/gen_boutiques.py depuis les fichiers de boutique : ne pas modifier à la main. -->
+
+{desc} **{len(lignes)} objets.**
+
+Prix de référence en émeraudes, pour un objet ou pour le lot indiqué. En jeu, les prix montent quand le stock baisse et descendent quand il monte : voir la [présentation des boutiques](/boutiques/). Un tiret (—) indique que l'opération est impossible.
+
+{tete}
+{sep}
+{chr(10).join(corps)}
+''', encoding='utf-8')
+        index.append((bid, titre, desc, len(lignes), icone_b))
+        print(f'{titre} : {len(lignes)} objets')
+
+    tab = '\n'.join(f'| {img(ico)} [{t}](/boutiques/{b}/) | {de} | {n} |' for b, t, de, n, ico in index)
+    total = sum(x[3] for x in index)
+    (OUT / 'index.md').write_text(f'''---
+title: "Boutiques"
+description: "Les boutiques de Fritecraft : fonctionnement, prix, stocks et limites de vente."
+sidebar:
+  label: "Présentation"
+  order: 0
+---
+
+<!-- Page générée par generators/gen_boutiques.py depuis les fichiers de boutique : ne pas modifier à la main. -->
+
+Les boutiques permettent d'acheter des ressources et de vendre vos butins contre des émeraudes, la monnaie de Fritecraft. Elles sont rangées par affinité : une boutique par divinité, et quelques boutiques pratiques (redstone, construction, décoration…). **{len(index)} boutiques, {total} objets.**
+
+| Boutique | Contenu | Objets |
+| --- | --- | ---: |
+{tab}
+
+## Acheter et vendre
+
+Ouvrez le menu des boutiques avec <code>/shop</code> (ou <code>/boutique</code>), puis choisissez une boutique. Dans une boutique :
+
+- **clic gauche** : acheter un lot ; **Maj + clic gauche** : acheter une pile ;
+- **clic droit** : vendre un lot ; **Maj + clic droit** : vendre tout cet objet.
+
+Pour vendre sans passer par les menus :
+
+| Commande | Effet |
+| --- | --- |
+| <code>/sellgui</code> | Ouvre un coffre de vente : déposez-y les objets, puis vendez (ou fermez le menu). |
+| <code>/sellall</code> | Vend tout ce qui peut l'être dans votre inventaire (l'armure portée et la seconde main ne sont pas vendues). |
+| <code>/sellhand</code> | Vend la pile que vous tenez en main. |
+| <code>/plafond</code> | Affiche vos ventes du jour et ce qu'il vous reste à vendre. |
+
+Hors des menus, chaque objet est vendu à la boutique qui le paie le mieux. Seuls les objets « neufs » se vendent : ni renommés, ni enchantés, ni abîmés.
+
+## Des prix qui suivent le stock
+
+Chaque objet a un **stock commun à tous les joueurs** et à tous les mondes. Ce que les joueurs vendent remplit le stock, ce qu'ils achètent le vide, et il revient doucement vers sa valeur normale avec le temps.
+
+Le prix suit ce stock : au stock normal, l'objet est au **prix de référence** indiqué dans ce wiki. Quand le stock se vide, le prix monte, jusqu'au double ; quand il déborde, il baisse, jusqu'à la moitié. Le prix du moment et sa tendance sont affichés dans la description de l'objet. Acheter pour revendre plus tard n'est donc pas une source de profit. Quelques objets ont un prix fixe.
+
+Les **butins rares** (disques, têtes, butins de monstres rares…) ne se fabriquent pas : leur stock part de zéro, et on ne peut les acheter que si des joueurs en ont vendu.
+
+## Limites de vente
+
+- **Plafond du jour** : chaque joueur peut vendre pour un certain nombre d'émeraudes par jour, toutes boutiques confondues. Le plafond augmente avec les [rangs](/rangs/presentation/). Une vente qui le dépasserait est refusée en entier : vos objets restent dans votre inventaire.
+- **Limites par catégorie** : les ressources faciles à produire en grande quantité (cultures, bois, pierre, butins des fermes à monstres…) ont en plus une limite de piles vendues par jour, commune à toute leur catégorie. Elle est indiquée dans la colonne « Remarques » des boutiques et dans la description de l'objet en jeu.
+
+Le jour change à **4 h du matin** (heure de Paris) : plafond et limites repartent à zéro.
+''', encoding='utf-8')
+    if ga.manquants:
+        print('Noms manquants :', sorted(ga.manquants))
+    if ga.manquants_icones:
+        print('Icônes manquantes :', sorted(ga.manquants_icones))
+
+
+if __name__ == '__main__':
+    main()

@@ -12,6 +12,8 @@ export default defineConfig({
     '/packs/raretés': '/packs/raretes',
     // Ancienne page des rangs (29/11/2026 : remplacée par la section Rangs)
     '/fritecraft/rangs': '/rangs/presentation/',
+    // Ancienne page « Boutique » (01/12/2026 : remplacée par la présentation de la section Boutiques)
+    '/fritecraft/shop': '/boutiques/',
   },
   integrations: [
     starlight({
