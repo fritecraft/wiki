@@ -16,7 +16,7 @@ Les boutiques permettent d'acheter des ressources et de vendre vos butins contre
 | <img class="shop-ico" src="/boutiques/icones/yellow_candle.png" alt="" width="32" height="32" loading="lazy"> [Fritegirl](/boutiques/fritegirl/) | Butins d'exploration et de monstres, objets en or. | 41 |
 | <img class="shop-ico" src="/boutiques/icones/red_candle.png" alt="" width="32" height="32" loading="lazy"> [Hamburgirl](/boutiques/hamburgirl/) | Protection, viandes, construction et terrain. | 28 |
 | <img class="shop-ico" src="/boutiques/icones/orange_candle.png" alt="" width="32" height="32" loading="lazy"> [Soupegirl](/boutiques/soupegirl/) | Objets du Nether. | 36 |
-| <img class="shop-ico" src="/boutiques/icones/black_candle.png" alt="" width="32" height="32" loading="lazy"> [Fringirl](/boutiques/fringirl/) | Objets obscurs et surnaturels. | 26 |
+| <img class="shop-ico" src="/boutiques/icones/black_candle.png" alt="" width="32" height="32" loading="lazy"> [Hollowgirl](/boutiques/hollowgirl/) | Objets obscurs et surnaturels. | 26 |
 | <img class="shop-ico" src="/boutiques/icones/lime_candle.png" alt="" width="32" height="32" loading="lazy"> [Sodagirl](/boutiques/sodagirl/) | Objets de l'océan et équipement de pêche. | 35 |
 | <img class="shop-ico" src="/boutiques/icones/purple_candle.png" alt="" width="32" height="32" loading="lazy"> [Candygirl](/boutiques/candygirl/) | Objets de l'End et nourritures sucrées. | 29 |
 | <img class="shop-ico" src="/boutiques/icones/light_blue_candle.png" alt="" width="32" height="32" loading="lazy"> [Flurrygirl](/boutiques/flurrygirl/) | Minerais, pierres et équipement d'exploration. | 43 |

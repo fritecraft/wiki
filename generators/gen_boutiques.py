@@ -30,6 +30,10 @@ FRITECRAFT = {
     'grimoire_funeste': ('Grimoire funeste', '/pages/spawners/grimoire_funeste.png'),
 }
 NOMS = {'potion/water': "Fiole d'eau"}
+# Divinités renommées sur le wiki alors que les fichiers de boutique gardent l'ancien nom :
+# identifiant de fichier -> (nouvel identifiant de page, ancien nom, nouveau nom). Fringirl -> Hollowgirl (01/12/2026).
+ignores = set()
+RENOMMAGES = {'fringirl': ('hollowgirl', 'Fringirl', 'Hollowgirl')}
 
 
 def texte(s):
@@ -53,7 +57,8 @@ def objet(L, ident):
     ns, _, cle = ident.partition(':')
     if ns == 'fritecraft':
         if cle not in FRITECRAFT:
-            sys.exit(f'Objet Fritecraft sans nom ni icône : {ident} (compléter FRITECRAFT)')
+            ignores.add(ident)  # objet pas encore documenté sur le wiki : ignoré (compléter FRITECRAFT pour le publier)
+            return None, None
         return FRITECRAFT[cle]
     if cle in NOMS:
         return NOMS[cle], ga.icone(cle.split('/')[0])
@@ -94,6 +99,8 @@ def main():
             if pr is None:
                 sys.exit(f'{bid} : {p["objet"]} absent de prix.yml')
             nom, ico = objet(L, p['objet'])
+            if nom is None:
+                continue
             lot = pr.get('lot', 1)
             if lot > 1:
                 nom += f' (lot de {lot})'
@@ -186,6 +193,8 @@ Les **butins rares** (disques, têtes, butins de monstres rares…) ne se fabriq
 
 Le jour change à **4 h du matin** (heure de Paris) : plafond et limites repartent à zéro.
 ''', encoding='utf-8')
+    if ignores:
+        print('Objets Fritecraft ignorés (absents de FRITECRAFT) :', sorted(ignores))
     if ga.manquants:
         print('Noms manquants :', sorted(ga.manquants))
     if ga.manquants_icones:
