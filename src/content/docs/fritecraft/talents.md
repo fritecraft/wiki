@@ -1,11 +1,11 @@
 ---
 title: "Les Talents"
-description: "Les 19 talents de Fritecraft : combat, récolte et artisanat. Comment ils progressent, leurs compétences et leurs commandes."
+description: "Les 17 talents de Fritecraft : combat, récolte et artisanat. Comment ils progressent, leurs compétences et leurs commandes."
 ---
 
 <!-- Page écrite à la main. Icônes dans public/pages/talents/ (dossier que les générateurs n'effacent pas). Styles : « Page Divinités » et « Pages à fiches » dans src/styles/fritecraft.css. -->
 
-Les talents récompensent ce que vous faites déjà en jeu. Miner, couper du bois, se battre à l'épée, pêcher, réparer son équipement : chaque action fait gagner de l'expérience dans le talent correspondant. En montant de niveau, vous débloquez des compétences qui rendent ces activités plus efficaces : récoltes doublées, dégâts bonus, trésors cachés…
+Les talents récompensent ce que vous faites déjà en jeu. Miner, couper du bois, se battre à l'épée, pêcher, réparer son équipement : chaque action fait gagner de l'expérience dans le talent correspondant. Chaque talent compte 100 niveaux : en progressant, vous débloquez des compétences qui rendent ces activités plus efficaces : récoltes doublées, dégâts bonus, trésors cachés…
 
 Il n'y a rien à choisir ni à activer : tous les talents progressent en même temps, au fil de votre façon de jouer. Le total de vos niveaux, le **niveau de puissance**, compte pour monter dans les [rangs](/rangs/presentation/), et les [adorations](/fritecraft/adorations/) peuvent accélérer certains talents.
 
@@ -15,10 +15,8 @@ Il n'y a rien à choisir ni à activer : tous les talents progressent en même t
 <a href="#masses" style="--fc-c:#b02e26"><img src="/pages/talents/mace.png" alt="" width="48" height="48" loading="lazy"><span><b>Masses</b><small>Écraser ses ennemis, à la masse.</small></span></a>
 <a href="#lances" style="--fc-c:#b02e26"><img src="/pages/talents/iron_spear.png" alt="" width="48" height="48" loading="lazy"><span><b>Lances</b><small>Garder ses distances et empaler, à la lance.</small></span></a>
 <a href="#tridents" style="--fc-c:#b02e26"><img src="/pages/talents/trident.png" alt="" width="48" height="48" loading="lazy"><span><b>Tridents</b><small>Le combat au trident, sur terre comme sous l’eau.</small></span></a>
-<a href="#mains-nues" style="--fc-c:#b02e26"><img src="/pages/talents/leather.png" alt="" width="48" height="48" loading="lazy"><span><b>Mains nues</b><small>Se battre sans arme, avec ses poings.</small></span></a>
 <a href="#archerie" style="--fc-c:#b02e26"><img src="/pages/talents/bow.png" alt="" width="48" height="48" loading="lazy"><span><b>Archerie</b><small>Le tir à l’arc.</small></span></a>
 <a href="#arbalètes" style="--fc-c:#b02e26"><img src="/pages/talents/crossbow.png" alt="" width="48" height="48" loading="lazy"><span><b>Arbalètes</b><small>Le tir à l’arbalète.</small></span></a>
-<a href="#apprivoisement" style="--fc-c:#b02e26"><img src="/pages/talents/bone.png" alt="" width="48" height="48" loading="lazy"><span><b>Apprivoisement</b><small>Se battre aux côtés de ses loups.</small></span></a>
 <a href="#acrobaties" style="--fc-c:#b02e26"><img src="/pages/talents/feather.png" alt="" width="48" height="48" loading="lazy"><span><b>Acrobaties</b><small>Tomber sans se faire mal, esquiver les coups.</small></span></a>
 <a href="#minage" style="--fc-c:#5e9e2b"><img src="/pages/talents/iron_pickaxe.png" alt="" width="48" height="48" loading="lazy"><span><b>Minage</b><small>Creuser la pierre et les minerais, à la pioche.</small></span></a>
 <a href="#excavation" style="--fc-c:#5e9e2b"><img src="/pages/talents/iron_shovel.png" alt="" width="48" height="48" loading="lazy"><span><b>Excavation</b><small>Fouiller la terre, à la pelle, à la recherche de trésors.</small></span></a>
@@ -35,7 +33,7 @@ Il n'y a rien à choisir ni à activer : tous les talents progressent en même t
 
 ## Compétences actives
 
-Sept talents ont une compétence active, plus puissante que les autres mais limitée dans le temps. Pour la déclencher :
+Six talents ont une compétence active, plus puissante que les autres mais limitée dans le temps. Pour la déclencher :
 
 1. Prenez l'outil du talent en main et faites un **clic droit** : un message indique que vous « préparez » l'outil.
 2. Dans les secondes qui suivent, **frappez une créature ou cassez un bloc** : la compétence s'active.
@@ -43,7 +41,6 @@ Sept talents ont une compétence active, plus puissante que les autres mais limi
 
 - <img class="shop-ico" src="/pages/talents/iron_sword.png" alt="Épée" title="Épée" width="32" height="32" loading="lazy"> **Attaque déchirante** ([Épées](#épées), épée en main) : frappe tout ce qui vous entoure et fait saigner les ennemis.
 - <img class="shop-ico" src="/pages/talents/iron_axe.png" alt="Hache" title="Hache" width="32" height="32" loading="lazy"> **Tranche-crâne** ([Haches](#haches), hache en main) : chaque coup touche aussi les ennemis proches de la cible.
-- **Berserk** ([Mains nues](#mains-nues), main vide) : 50 % de dégâts en plus, et les blocs tendres (terre, sable…) se cassent d'un coup de poing.
 - <img class="shop-ico" src="/pages/talents/iron_pickaxe.png" alt="Pioche" title="Pioche" width="32" height="32" loading="lazy"> **Broyeur** ([Minage](#minage), pioche en main) : vous minez beaucoup plus vite, avec une chance de récolte triple.
 - <img class="shop-ico" src="/pages/talents/iron_shovel.png" alt="Pelle" title="Pelle" width="32" height="32" loading="lazy"> **Foreur** ([Excavation](#excavation), pelle en main) : vous creusez plus vite, avec des trésors et de l'expérience triplés.
 - <img class="shop-ico" src="/pages/talents/iron_hoe.png" alt="Houe" title="Houe" width="32" height="32" loading="lazy"> **Terre verte** ([Herboristerie](#herboristerie), houe en main) : fait pousser et propager les plantes, avec une chance de récolte triple.
@@ -53,7 +50,7 @@ La commande <code>/mcability</code> désactive la préparation au clic droit, pr
 
 ## Combat
 
-Huit talents pour se battre, chacun avec son arme, et deux pour survivre : tomber sans se blesser, et se faire aider de ses loups.
+Sept talents pour se battre, chacun avec son arme, et un pour survivre : tomber sans se blesser et esquiver les coups.
 
 ### Épées
 
@@ -139,24 +136,6 @@ Huit talents pour se battre, chacun avec son arme, et deux pour survivre : tombe
 
 - **Empalement** : ajoute des dégâts aux coups de trident.
 
-### Mains nues
-
-<div class="fc-fiche" style="--fc-c:#b02e26">
-<div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/talents/leather.png" alt="Cuir" title="Cuir" width="64" height="64" loading="lazy"></div>
-<div class="fc-fiche-texte">
-<p class="fc-epithete">Se battre sans arme, avec ses poings.</p>
-<dl>
-<div><dt>Progresser</dt><dd>Infliger des dégâts à mains nues.</dd></div>
-<div><dt>Compétence active</dt><dd><a href="#compétences-actives">Berserk</a></dd></div>
-<div><dt>Commande</dt><dd><code>/unarmed</code></dd></div>
-</dl>
-</div>
-</div>
-
-- **Bras d'acier** : vos poings frappent plus fort à mesure que vous progressez.
-- **Déviation de flèches** : une chance de dévier les flèches qui vous visent.
-- **Casse-blocs** : permet de casser certains blocs de pierre à mains nues.
-
 ### Archerie
 
 <div class="fc-fiche" style="--fc-c:#b02e26">
@@ -188,26 +167,6 @@ Huit talents pour se battre, chacun avec son arme, et deux pour survivre : tombe
 
 - **Tir puissant** : ajoute des dégâts à vos carreaux.
 - **Tir en ricochet** : vos flèches rebondissent sur les surfaces quand elles les touchent en biais.
-
-### Apprivoisement
-
-<div class="fc-fiche" style="--fc-c:#b02e26">
-<div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/talents/bone.png" alt="Os" title="Os" width="64" height="64" loading="lazy"></div>
-<div class="fc-fiche-texte">
-<p class="fc-epithete">Se battre aux côtés de ses loups.</p>
-<dl>
-<div><dt>Progresser</dt><dd>Apprivoiser des animaux (loups, chats…) et combattre avec ses loups.</dd></div>
-<div><dt>Commande</dt><dd><code>/taming</code></dd></div>
-</dl>
-</div>
-</div>
-
-- **Connaissance des bêtes** : frappez un animal apprivoisé avec un os pour voir sa santé et son maître.
-- **Appel de la nature** : accroupi, clic gauche avec 10 os (loup), 10 morues crues (ocelot) ou 10 pommes (cheval) pour invoquer un compagnon pendant 4 minutes.
-- **Griffes acérées, Morsure** : vos loups font plus de dégâts et peuvent faire saigner.
-- **Fourrure épaisse, Résistance aux chocs, Attentif à l'environnement** : vos loups résistent mieux au feu, aux explosions, aux chutes, aux cactus et à la lave.
-- **Fast food** : vos loups se soignent en attaquant.
-- **Super chien de chasse** : la magie et le poison soignent vos loups au lieu de les blesser.
 
 ### Acrobaties
 
