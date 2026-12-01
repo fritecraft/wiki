@@ -25,7 +25,11 @@ export default defineConfig({
       // Thème Fritecraft : logo (pomme de terre cuite), sombre par défaut, styles dans src/styles/fritecraft.css
       logo: { src: './src/assets/theme/logo.png', alt: '' },
       favicon: '/favicon.png',
-      components: { ThemeProvider: './src/components/ThemeProvider.astro' },
+      components: {
+        ThemeProvider: './src/components/ThemeProvider.astro',
+        // Pied de page avec le lien vers les mentions légales (fritecraft.fr)
+        Footer: './src/components/Footer.astro',
+      },
       defaultLocale: 'root',
       locales: { root: { label: 'Français', lang: 'fr' } },
       social: [
