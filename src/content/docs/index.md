@@ -64,7 +64,7 @@ Son histoire et son fonctionnement.
 
 <nav class="fc-cartes" aria-label="Le serveur">
 <a href="/fritecraft/histoire/" style="--fc-c:#3ab3da"><img src="/pages/accueil/clock.png" alt="" width="48" height="48"><span><b>Histoire</b><small>L’évolution du serveur depuis 2012</small></span></a>
-<a href="/fritecraft/serveurs/" style="--fc-c:#3ab3da"><img src="/pages/accueil/compass.png" alt="" width="48" height="48"><span><b>Serveurs</b><small>Les mondes et leur rôle</small></span></a>
+<a href="/fritecraft/serveurs/" style="--fc-c:#3ab3da"><img src="/pages/accueil/compass.png" alt="" width="48" height="48"><span><b>Les mondes</b><small>Bouquenia, Survie et Ressources</small></span></a>
 <a href="/tutoriels/menu/" style="--fc-c:#3ab3da"><img src="/pages/accueil/lectern.png" alt="" width="48" height="48"><span><b>Menu</b><small>Le menu du serveur et ses raccourcis</small></span></a>
 <a href="/packs/datapack/" style="--fc-c:#3ab3da"><img src="/pages/accueil/knowledge_book.png" alt="" width="48" height="48"><span><b>Datapack</b><small>Les progrès personnalisés du serveur</small></span></a>
 <a href="/fritecraft/infrastructure/" style="--fc-c:#3ab3da"><img src="/pages/accueil/comparator.png" alt="" width="48" height="48"><span><b>Infrastructure</b><small>Le contexte technique</small></span></a>
