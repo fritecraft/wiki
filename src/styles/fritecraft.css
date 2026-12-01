@@ -301,3 +301,69 @@ starlight-theme-select label {
 }
 .sl-markdown-content:has(.fc-legende) td:first-child code { white-space: nowrap; }
 .sl-markdown-content li > img.shop-ico { display: inline-block; vertical-align: middle; margin: 0 0.3rem 0 0; image-rendering: pixelated; }
+
+/* ---------- Page Raretés (src/content/docs/packs/raretes.md) ---------- */
+.sl-markdown-content .fc-raretes { display: flex; flex-direction: column; gap: 0.4rem; }
+.sl-markdown-content .fc-rarete {
+	display: grid;
+	grid-template-columns: 10.5rem 1fr auto;
+	align-items: center;
+	gap: 1rem;
+	margin: 0;
+	padding: 0.5rem 0.8rem;
+	border: 1px solid var(--fc-bord);
+	border-inline-start: 5px solid var(--fc-c);
+	border-radius: 2px;
+	background: linear-gradient(90deg, color-mix(in srgb, var(--fc-c) 12%, transparent), transparent 60%);
+}
+.sl-markdown-content .fc-rarete > * { margin: 0; }
+.fc-rarete b { color: var(--fc-c); font-size: var(--sl-text-lg); text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.6); }
+:root[data-theme='light'] .fc-rarete b { text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.35); }
+.fc-rarete p { color: var(--sl-color-gray-2); font-size: var(--sl-text-sm); }
+.fc-exemples { display: flex; gap: 0.2rem; }
+.sl-markdown-content .fc-exemples img,
+.sl-markdown-content .fc-bulle-cadre img,
+.sl-markdown-content .fc-infobulle img { image-rendering: pixelated; margin: 0; display: inline-block; }
+@media (max-width: 40em) {
+	.sl-markdown-content .fc-rarete { grid-template-columns: 1fr auto; }
+	.sl-markdown-content .fc-rarete p { grid-column: 1 / -1; grid-row: 2; }
+}
+
+/* Infobulles façon Minecraft : fond violet très sombre, cadre violet */
+.sl-markdown-content .fc-bulles {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+	gap: 1rem;
+	align-items: start;
+}
+.sl-markdown-content .fc-bulle-cadre { display: flex; gap: 0.6rem; align-items: flex-start; margin: 0; }
+.sl-markdown-content .fc-bulle-cadre > img {
+	flex: none;
+	padding: 4px;
+	background: #8b8b8b;
+	border: 2px solid;
+	border-color: #373737 #fff #fff #373737;
+}
+.sl-markdown-content .fc-infobulle {
+	display: flex;
+	flex-direction: column;
+	flex: 1;
+	margin: 0;
+	padding: 0.45rem 0.6rem;
+	background: rgba(16, 0, 16, 0.94);
+	border: 2px solid #2a0f5c;
+	box-shadow: inset 0 0 0 1px #5a2fa0;
+	border-radius: 3px;
+	font-size: var(--sl-text-sm);
+	line-height: 1.45;
+	color: #fff;
+}
+.sl-markdown-content .fc-infobulle > * { margin: 0; }
+.fc-titre-bulle { text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.7); }
+.fc-infobulle .fc-gris { color: #aaa; }
+.fc-infobulle .fc-stat { color: #00aa00; }
+.fc-infobulle .fc-stat::before { content: '\00a0'; }
+.fc-infobulle .fc-vide { height: 0.6em; }
+.fc-infobulle .fc-cuisses { display: flex; align-items: center; gap: 1px; }
+.fc-infobulle .fc-cuisses img { width: 18px; height: 18px; }
+.fc-infobulle .fc-cuisses .fc-gris { margin-inline-start: 0.4rem; }
