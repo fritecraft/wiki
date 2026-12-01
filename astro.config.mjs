@@ -33,6 +33,7 @@ export default defineConfig({
       defaultLocale: 'root',
       locales: { root: { label: 'Français', lang: 'fr' } },
       social: [
+        { icon: 'discord', label: 'Discord', href: 'https://discord.gg/GB8NwEBWkY' },
         { icon: 'github', label: 'GitHub', href: 'https://github.com/fritecraft' },
       ],
       customCss: ['./src/styles/items.css', './src/styles/fritecraft.css'],
