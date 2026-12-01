@@ -31,7 +31,7 @@ Les articles sont organisés par groupes selon leur contenu.
 
 ## Packs
 
-- [🍬 Items](/packs/items)
+- [🍬 Pack de ressources](/packs/items) — Apparence des objets, installation et dépannage
 - [🏆 Datapack](/packs/datapack)
 - [💎 Raretés](/packs/raretes)
 
