@@ -70,6 +70,7 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 - Septembre 2022 : arrêt du serveur, faute de temps pour l'administrer. Le serveur est sauvegardé et archivé : rien n'est supprimé.
 ## 2023
 - Le travail sur le pack de ressources continue hors ligne, de janvier à décembre.
+- Des essais de passage en 1.19 sont menés, sans succès. À chaque mise à jour, il faut trouver une version compatible de chaque plugin, parfois sur des forks ou d'autres plateformes, et les erreurs s'accumulent. Difficile à corriger, le serveur est devenu trop complexe à gérer seul.
 ## 2026
 - Novembre 2026 : la relance ! Les archives sont récupérées et les sauvegardes analysées, puis tout est réorganisé :
   - nouvelle installation technique (Minecraft 26.3), avec un serveur de test, et tri complet des plugins ;
