@@ -165,13 +165,13 @@ starlight-theme-select label {
 
 /* ---------- Page Divinités (src/content/docs/lore/divinites.md) ---------- */
 /* Chaque divinité a sa couleur (--fc-c, couleur de sa bougie), posée en style sur la carte ou la fiche. */
-.fc-pantheon {
+:is(.fc-pantheon, .fc-cartes) {
 	display: grid;
 	grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
 	gap: 0.6rem;
 	margin-block: 1.5rem;
 }
-.sl-markdown-content .fc-pantheon a {
+.sl-markdown-content :is(.fc-pantheon, .fc-cartes) a {
 	display: flex;
 	align-items: center;
 	gap: 0.7rem;
@@ -185,20 +185,20 @@ starlight-theme-select label {
 	text-decoration: none;
 	transition: border-color 0.15s, transform 0.15s;
 }
-.sl-markdown-content .fc-pantheon a:hover {
+.sl-markdown-content :is(.fc-pantheon, .fc-cartes) a:hover {
 	border-color: var(--fc-c);
 	transform: translateY(-2px);
 }
-.fc-pantheon img,
+:is(.fc-pantheon, .fc-cartes) img,
 .fc-fiche img {
 	image-rendering: pixelated;
 	margin: 0;
 	flex: none;
 }
-.fc-pantheon span { display: flex; flex-direction: column; line-height: 1.25; margin: 0; }
-.sl-markdown-content .fc-pantheon span > * { margin: 0; }
-.fc-pantheon b { font-size: var(--sl-text-base); }
-.fc-pantheon small { color: var(--sl-color-gray-3); font-size: var(--sl-text-xs); }
+:is(.fc-pantheon, .fc-cartes) span { display: flex; flex-direction: column; line-height: 1.25; margin: 0; }
+.sl-markdown-content :is(.fc-pantheon, .fc-cartes) span > * { margin: 0; }
+:is(.fc-pantheon, .fc-cartes) b { font-size: var(--sl-text-base); }
+:is(.fc-pantheon, .fc-cartes) small { color: var(--sl-color-gray-3); font-size: var(--sl-text-xs); }
 
 .sl-markdown-content .fc-fiche {
 	display: flex;
@@ -286,3 +286,18 @@ starlight-theme-select label {
 	.sl-markdown-content .fc-fiche { flex-direction: column; }
 	.fc-fiche-icones { flex-direction: row; width: auto; }
 }
+
+/* ---------- Pages à fiches : légende des couleurs (Talents) ---------- */
+.sl-markdown-content .fc-legende { display: flex; flex-wrap: wrap; gap: 1rem; font-size: var(--sl-text-sm); color: var(--sl-color-gray-3); }
+.fc-legende span::before {
+	content: '';
+	display: inline-block;
+	width: 0.8em;
+	height: 0.8em;
+	margin-inline-end: 0.4em;
+	vertical-align: -0.05em;
+	background: var(--fc-c);
+	border-radius: 2px;
+}
+.sl-markdown-content:has(.fc-legende) td:first-child code { white-space: nowrap; }
+.sl-markdown-content li > img.shop-ico { display: inline-block; vertical-align: middle; margin: 0 0.3rem 0 0; image-rendering: pixelated; }
