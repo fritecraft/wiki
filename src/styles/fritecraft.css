@@ -405,7 +405,7 @@ starlight-theme-select label {
 .sl-markdown-content .fc-illustration img {
 	display: block;
 	width: 100%;
-	max-width: 660px; /* 132 px de dessin x 5 : pixels nets */
+	max-width: 650px; /* 130 px de dessin x 5 : pixels nets */
 	height: auto;
 	margin: 0 auto;
 	image-rendering: pixelated;

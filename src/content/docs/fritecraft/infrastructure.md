@@ -11,7 +11,7 @@ Pour les curieux, voici en quelques mots ce qui fait tourner Fritecraft.
 
 ## Une machine dédiée
 
-<figure class="fc-illustration"><img src="/pages/coulisses/serveur.png" alt="Dessin en pixels d’un serveur de baie, façade avec douze baies de disques" width="660" height="180"><figcaption>Le serveur de Fritecraft, version Minecraft.</figcaption></figure>
+<figure class="fc-illustration"><img src="/pages/coulisses/serveur.png" alt="Dessin en pixels du serveur de baie, façade avec vingt-quatre baies de disques verticales" width="650" height="180"><figcaption>Serveur Fritecraft PowerEdge R730XD</figcaption></figure>
 
 Fritecraft ne tourne pas sur une offre de location partagée : le serveur dispose de sa **propre machine**, un serveur d'entreprise géré par l'équipe :
 

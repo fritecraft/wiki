@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Dessin du serveur pour la page « Les coulisses » : façade 2U type R730xd (12 baies 3,5") en pixel art,
-puis dessus et flanc droit en relief. Écrit public/pages/coulisses/serveur.png (132 x 36 px, affiché x5 sur la page).
+"""Dessin du serveur pour la page « Les coulisses » : façade 2U du R730xd de Fritecraft (24 baies 2,5" verticales) en pixel art,
+puis dessus et flanc droit en relief. Écrit public/pages/coulisses/serveur.png (130 x 36 px, affiché x5 sur la page).
 Usage : python3 generators/dessins/serveur.py
 """
 from pathlib import Path
 import random
 from PIL import Image
 random.seed(7)
-W, H = 120, 30
+W, H = 124, 30
 im = Image.new('RGBA', (W, H), (0, 0, 0, 0))
 px = im.load()
 
@@ -40,26 +40,25 @@ for y in range(4, 18, 2):
     rect(W - 11, y, W - 4, y, '#141418')
 rect(W - 10, 20, W - 7, 22, '#121215'); rect(W - 9, 21, W - 8, 21, '#3a5fa8')   # USB
 rect(W - 10, 24, W - 5, 26, '#26262c'); rect(W - 9, 25, W - 6, 25, '#8a8a94')   # poignée
-# 12 baies de disques 3,5" (4 colonnes x 3 rangées)
-X0, Y0, BW, BH = 14, 3, 22, 8
-for r in range(3):
-    for k in range(4):
-        x, y = X0 + k * (BW + 1), Y0 + r * (BH + 1)
-        rect(x, y, x + BW - 1, y + BH - 1, '#101013')
-        rect(x + 1, y + 1, x + BW - 2, y + BH - 2, '#3b3b43', 5)
-        # façade alvéolée (trous d'aération)
-        for xx in range(x + 2, x + BW - 6):
-            for yy in range(y + 2, y + BH - 3):
-                if (xx + yy) % 2 == 0:
-                    px[xx, yy] = bruit(c('#22222a'), 3)
-        # loquet argenté
-        rect(x + 2, y + BH - 3, x + BW - 7, y + BH - 3, '#a9a9b3', 4)
-        px[x + 2, y + BH - 3] = c('#d4d4dc')
-        # voyants du disque
-        px[x + BW - 4, y + 2] = c('#3cff5a')
-        act = random.random()
-        px[x + BW - 4, y + 4] = c('#ffb02e') if act < 0.25 else c('#3cff5a') if act < 0.7 else c('#1f5a2a')
-        rect(x + BW - 3, y + 1, x + BW - 2, y + BH - 2, '#2e2e35')
+# 24 baies de disques 2,5" verticales, sur une seule rangée (4 px de large chacune, séparateur compris)
+X0, Y0, BW, BH = 14, 3, 4, H - 6
+for k in range(24):
+    x, y = X0 + k * BW, Y0
+    rect(x, y, x, y + BH - 1, '#101013')                    # séparateur
+    rect(x + 1, y, x + BW - 1, y + BH - 1, '#3b3b43', 5)    # façade du tiroir
+    # voyants en haut : marche (vert) et activité (vert, orange ou éteint)
+    px[x + 1, y + 1] = c('#3cff5a')
+    act = random.random()
+    px[x + 3, y + 1] = c('#ffb02e') if act < 0.2 else c('#3cff5a') if act < 0.65 else c('#1f5a2a')
+    # façade alvéolée (trous d'aération)
+    for yy in range(y + 3, y + BH - 8):
+        for xx in range(x + 1, x + BW):
+            if (xx + yy) % 2 == 0:
+                px[xx, yy] = bruit(c('#22222a'), 3)
+    # loquet argenté et bouton bleu d'éjection
+    rect(x + 1, y + BH - 7, x + BW - 1, y + BH - 5, '#a9a9b3', 4)
+    rect(x + 1, y + BH - 7, x + BW - 1, y + BH - 7, '#d4d4dc')
+    rect(x + 2, y + BH - 3, x + 2, y + BH - 2, '#3a6fd0')
 face = im
 random.seed(3)
 W, H = face.size
