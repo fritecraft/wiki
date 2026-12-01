@@ -282,9 +282,21 @@ starlight-theme-select label {
 	color: var(--sl-color-white);
 }
 .sl-markdown-content .fc-liens a:hover { background: color-mix(in srgb, var(--fc-c) 22%, transparent); }
+/* Rendus 3D des skins : images lissées (pas de pixelated), ombre portée à la couleur de la divinité. */
+:is(.fc-pantheon, .fc-cartes) img.fc-avatar { image-rendering: auto; }
+.sl-markdown-content .fc-fiche img.fc-portrait {
+	image-rendering: auto;
+	flex: none;
+	align-self: center;
+	height: 220px;
+	width: auto;
+	margin: -0.4rem 0 -0.4rem;
+	filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.45)) drop-shadow(0 0 14px color-mix(in srgb, var(--fc-c) 35%, transparent));
+}
 @media (max-width: 40em) {
 	.sl-markdown-content .fc-fiche { flex-direction: column; }
 	.fc-fiche-icones { flex-direction: row; width: auto; }
+	.sl-markdown-content .fc-fiche img.fc-portrait { order: -1; height: 180px; margin: 0; }
 }
 
 /* ---------- Pages à fiches : légende des couleurs (Talents) ---------- */

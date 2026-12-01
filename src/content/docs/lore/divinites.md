@@ -3,7 +3,7 @@ title: "Divinités"
 description: "Les neuf divinités de Bouquenia : huit déesses gourmandes et Hollowgirl, la Faim. Légendes, domaines, couleurs et bougies."
 ---
 
-<!-- Page écrite à la main. Icônes dans public/pages/divinites/ (dossier que les générateurs n'effacent pas). Styles : « Page Divinités » dans src/styles/fritecraft.css. -->
+<!-- Page écrite à la main. Icônes dans public/pages/divinites/ (dossier que les générateurs n'effacent pas). Portraits et têtes des divinités : public/pages/divinites/skins/, produits par code/rendu-skins/export_wiki.py (qui remet aussi les ?v= à jour). Styles : « Page Divinités » dans src/styles/fritecraft.css. -->
 
 Fritecraft tient son nom de sa toute première déesse, **Fritegirl**. Mais très vite, d'autres puissantes entités manifestèrent leur existence sur l'archipel de Bouquenia…
 
@@ -12,15 +12,15 @@ Elles sont aujourd'hui huit, connues comme les **Déesses de Bouquenia**, et cha
 Sur Fritecraft, chaque joueur honore les neuf divinités à la fois : chacune a sa propre [adoration](/fritecraft/adorations/), qui progresse selon les actions qu'elle apprécie.
 
 <nav class="fc-pantheon" aria-label="Les neuf divinités">
-<a href="#nuggetsgirl" style="--fc-c:#3c44aa"><img src="/pages/divinites/blue_candle.png" alt="" width="48" height="48" loading="lazy"><span><b>Nuggetsgirl</b><small>Pacifisme et commerce</small></span></a>
-<a href="#fritegirl" style="--fc-c:#fed83d"><img src="/pages/divinites/yellow_candle.png" alt="" width="48" height="48" loading="lazy"><span><b>Fritegirl</b><small>Combat, force et magie</small></span></a>
-<a href="#hamburgirl" style="--fc-c:#b02e26"><img src="/pages/divinites/red_candle.png" alt="" width="48" height="48" loading="lazy"><span><b>Hamburgirl</b><small>Barbarie, résistance et terre</small></span></a>
-<a href="#soupegirl" style="--fc-c:#f9801d"><img src="/pages/divinites/orange_candle.png" alt="" width="48" height="48" loading="lazy"><span><b>Soupegirl</b><small>Réparation et feu</small></span></a>
-<a href="#sodagirl" style="--fc-c:#80c71f"><img src="/pages/divinites/lime_candle.png" alt="" width="48" height="48" loading="lazy"><span><b>Sodagirl</b><small>L’eau, la mer et les potions</small></span></a>
-<a href="#candygirl" style="--fc-c:#8932b8"><img src="/pages/divinites/purple_candle.png" alt="" width="48" height="48" loading="lazy"><span><b>Candygirl</b><small>Ruse et discrétion</small></span></a>
-<a href="#flurrygirl" style="--fc-c:#3ab3da"><img src="/pages/divinites/light_blue_candle.png" alt="" width="48" height="48" loading="lazy"><span><b>Flurrygirl</b><small>Minage, explosifs et glace</small></span></a>
-<a href="#chocogirl" style="--fc-c:#835432"><img src="/pages/divinites/brown_candle.png" alt="" width="48" height="48" loading="lazy"><span><b>Chocogirl</b><small>Forêts, chasse et montures</small></span></a>
-<a href="#hollowgirl" style="--fc-c:#4b4452"><img src="/pages/divinites/black_candle.png" alt="" width="48" height="48" loading="lazy"><span><b>Hollowgirl</b><small>La Faim, la mort, les malédictions</small></span></a>
+<a href="#nuggetsgirl" style="--fc-c:#3c44aa"><img class="fc-avatar" src="/pages/divinites/skins/nuggetsgirl-tete.webp?v=68ec64ba3c" alt="" width="48" height="48" loading="lazy"><span><b>Nuggetsgirl</b><small>Pacifisme et commerce</small></span></a>
+<a href="#fritegirl" style="--fc-c:#fed83d"><img class="fc-avatar" src="/pages/divinites/skins/fritegirl-tete.webp?v=6e89c8e77d" alt="" width="48" height="48" loading="lazy"><span><b>Fritegirl</b><small>Combat, force et magie</small></span></a>
+<a href="#hamburgirl" style="--fc-c:#b02e26"><img class="fc-avatar" src="/pages/divinites/skins/hamburgirl-tete.webp?v=6343a9e6d1" alt="" width="48" height="48" loading="lazy"><span><b>Hamburgirl</b><small>Barbarie, résistance et terre</small></span></a>
+<a href="#soupegirl" style="--fc-c:#f9801d"><img class="fc-avatar" src="/pages/divinites/skins/soupegirl-tete.webp?v=853b7ae58f" alt="" width="48" height="48" loading="lazy"><span><b>Soupegirl</b><small>Réparation et feu</small></span></a>
+<a href="#sodagirl" style="--fc-c:#80c71f"><img class="fc-avatar" src="/pages/divinites/skins/sodagirl-tete.webp?v=a60dc80193" alt="" width="48" height="48" loading="lazy"><span><b>Sodagirl</b><small>L’eau, la mer et les potions</small></span></a>
+<a href="#candygirl" style="--fc-c:#8932b8"><img class="fc-avatar" src="/pages/divinites/skins/candygirl-tete.webp?v=9cabc028f2" alt="" width="48" height="48" loading="lazy"><span><b>Candygirl</b><small>Ruse et discrétion</small></span></a>
+<a href="#flurrygirl" style="--fc-c:#3ab3da"><img class="fc-avatar" src="/pages/divinites/skins/flurrygirl-tete.webp?v=0ae4254a72" alt="" width="48" height="48" loading="lazy"><span><b>Flurrygirl</b><small>Minage, explosifs et glace</small></span></a>
+<a href="#chocogirl" style="--fc-c:#835432"><img class="fc-avatar" src="/pages/divinites/skins/chocogirl-tete.webp?v=d61eb71c95" alt="" width="48" height="48" loading="lazy"><span><b>Chocogirl</b><small>Forêts, chasse et montures</small></span></a>
+<a href="#hollowgirl" style="--fc-c:#4b4452"><img class="fc-avatar" src="/pages/divinites/skins/hollowgirl-tete.webp?v=fb3158615d" alt="" width="48" height="48" loading="lazy"><span><b>Hollowgirl</b><small>La Faim, la mort, les malédictions</small></span></a>
 </nav>
 
 ## Le salé, le sucré et la Faim
@@ -46,6 +46,7 @@ Chaque divinité a sa couleur, et donc sa bougie : jaune pour Fritegirl, rouge p
 <div><dt>Fidèles</dt><dd>Marchands, éleveurs, fermiers, voyageurs pacifiques</dd></div>
 </dl>
 </div>
+<img class="fc-portrait" src="/pages/divinites/skins/nuggetsgirl.webp?v=e6bf812b19" alt="Nuggetsgirl, en pied" title="Nuggetsgirl" width="93" height="220" loading="lazy">
 </div>
 
 Nuggetsgirl est la plus paisible des déesses. Elle ne porte pas d'arme et n'en a jamais voulu : là où les autres tranchent ou frappent, elle négocie, elle esquive, elle s'en va. On raconte qu'aucun être de Bouquenia n'a jamais réussi à l'attraper.
@@ -69,6 +70,7 @@ Pour Nuggetsgirl, une émeraude bien gagnée vaut mieux qu'un monstre abattu. Ce
 <div><dt>Fidèles</dt><dd>Guerriers, alchimistes, cultivateurs de patates, chercheurs d’or</dd></div>
 </dl>
 </div>
+<img class="fc-portrait" src="/pages/divinites/skins/fritegirl.webp?v=1b55db0b5c" alt="Fritegirl, en pied" title="Fritegirl" width="92" height="220" loading="lazy">
 </div>
 
 Fritegirl est la première, celle qui a donné son nom au serveur. Les plus anciennes traces de son culte remontent à avril 2012, sur une petite île qui fait aujourd'hui partie de l'archipel de Bouquenia : c'est là qu'elle se serait manifestée pour la première fois, et c'est en son honneur que Fritecraft a été fondé.
@@ -92,6 +94,7 @@ Ses fidèles recherchent l'or, les butins arrachés aux monstres et les reliques
 <div><dt>Fidèles</dt><dd>Barbares, terrassiers, fondeurs, bâtisseurs</dd></div>
 </dl>
 </div>
+<img class="fc-portrait" src="/pages/divinites/skins/hamburgirl.webp?v=d48893e846" alt="Hamburgirl, en pied" title="Hamburgirl" width="97" height="220" loading="lazy">
 </div>
 
 Hamburgirl est apparue vers 2014, avec les autres déesses venues étoffer la mythologie de Bouquenia. Elle est aussi solide que ses sandwichs : couche sur couche, du pain, de la viande, et une résistance à toute épreuve.
@@ -115,6 +118,7 @@ Les bâtisseurs l'honorent aussi : la brique, le sable et le gravier sont la cha
 <div><dt>Fidèles</dt><dd>Forgerons, réparateurs, explorateurs du Nether</dd></div>
 </dl>
 </div>
+<img class="fc-portrait" src="/pages/divinites/skins/soupegirl.webp?v=704d5a7f80" alt="Soupegirl, en pied" title="Soupegirl" width="97" height="220" loading="lazy">
 </div>
 
 Une soupe, c'est ce qu'on fait avec les restes : on rassemble ce qui était dispersé, on laisse mijoter, et tout redevient bon. Soupegirl est ainsi la déesse de la réparation et du raccommodage. Elle recoud ce qui est déchiré, ressoude ce qui est brisé et rend aux outils usés leur éclat d'origine. Ses fidèles tiennent l'enchantement Raccommodage pour l'un de ses dons.
@@ -140,6 +144,7 @@ Ni tout à fait guerrière, ni tout à fait artisane, Soupegirl est un mélange,
 <div><dt>Fidèles</dt><dd>Pêcheurs, marins, plongeurs, brasseurs de potions</dd></div>
 </dl>
 </div>
+<img class="fc-portrait" src="/pages/divinites/skins/sodagirl.webp?v=4125869a35" alt="Sodagirl, en pied" title="Sodagirl" width="97" height="220" loading="lazy">
 </div>
 
 Sodagirl pétille. Déesse des boissons, de l'eau et de tout ce qui se boit, elle règne sur l'océan, les rivières et les fioles des alchimistes. Ses bulles remontent des abysses, et les marins disent qu'une mer calme est une mer où Sodagirl s'est endormie.
@@ -163,6 +168,7 @@ On lui offre des poissons, des coraux et du prismarin. Elle répond parfois en f
 <div><dt>Fidèles</dt><dd>Voleurs, espions, farceurs, voyageurs de l’End</dd></div>
 </dl>
 </div>
+<img class="fc-portrait" src="/pages/divinites/skins/candygirl.webp?v=09ab170b02" alt="Candygirl, en pied" title="Candygirl" width="97" height="220" loading="lazy">
 </div>
 
 Candygirl a le sourire d'une confiserie et le cœur d'une voleuse. Déesse de la ruse et de la discrétion, elle protège ceux qui avancent sans bruit : voleurs, espions, farceurs, et tous ceux qui préfèrent ne pas être vus.
@@ -186,6 +192,7 @@ Son domaine s'étend jusqu'aux terres de l'End, où le sucre est rare et les sec
 <div><dt>Fidèles</dt><dd>Mineurs, artificiers, explorateurs des cavernes</dd></div>
 </dl>
 </div>
+<img class="fc-portrait" src="/pages/divinites/skins/flurrygirl.webp?v=4a6f3c538f" alt="Flurrygirl, en pied" title="Flurrygirl" width="97" height="220" loading="lazy">
 </div>
 
 Flurrygirl creuse. Avec la cuillère divine qui lui sert de pioche, elle s'enfonce dans la roche comme dans de la crème glacée, toujours plus loin, toujours plus profond. Déesse du minage, elle guide tous ceux qui manient la pioche et rêvent de filons de diamant.
@@ -209,6 +216,7 @@ Elle règne aussi sur le froid : la glace, la neige et les cavernes gelées où 
 <div><dt>Fidèles</dt><dd>Chasseurs, bûcherons, cavaliers, dresseurs</dd></div>
 </dl>
 </div>
+<img class="fc-portrait" src="/pages/divinites/skins/chocogirl.webp?v=6ac1437a67" alt="Chocogirl, en pied" title="Chocogirl" width="97" height="220" loading="lazy">
 </div>
 
 Chocogirl est la gourmandise faite déesse. Le cacao pousse dans les jungles, et c'est là, entre les troncs immenses et les lianes, qu'elle a établi son royaume : elle est la déesse des forêts, du bois et de ceux qui les parcourent.
@@ -234,6 +242,7 @@ Les bûcherons l'honorent à chaque arbre abattu, les dresseurs à chaque montur
 <div><dt>Fidèles</dt><dd>Les affamés, les maudits, et quelques adorateurs que personne ne connaît</dd></div>
 </dl>
 </div>
+<img class="fc-portrait" src="/pages/divinites/skins/hollowgirl.webp?v=ed111aabfc" alt="Hollowgirl, en pied" title="Hollowgirl" width="94" height="220" loading="lazy">
 </div>
 
 Hollowgirl n'est pas une déesse comme les autres. Elle n'incarne aucun aliment : elle est leur absence. Son nom le dit : *hollow*, le creux. La faim, le vide, l'assiette qu'on ne remplira plus. Les huit déesses, si différentes soient-elles, s'accordent sur un point : Hollowgirl est leur ennemie commune.
