@@ -22,6 +22,14 @@ export default defineConfig({
     starlight({
       title: 'Fritecraft',
       description: 'Le wiki du serveur Minecraft Fritecraft',
+      // Image d'aperçu des liens partagés (générée par outils/logo/apercu.py du dépôt site)
+      head: [
+        { tag: 'meta', attrs: { property: 'og:image', content: 'https://wiki.fritecraft.fr/apercu-wiki.jpg' } },
+        { tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
+        { tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },
+        { tag: 'meta', attrs: { property: 'og:image:alt', content: 'Wiki de Fritecraft, serveur Minecraft semi-RP' } },
+        { tag: 'meta', attrs: { name: 'twitter:card', content: 'summary_large_image' } },
+      ],
       // Thème Fritecraft : logo (pomme de terre cuite), sombre par défaut, styles dans src/styles/fritecraft.css
       logo: { src: './src/assets/theme/logo.png', alt: '' },
       favicon: '/favicon.png',
