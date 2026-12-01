@@ -60,3 +60,24 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 - Février 2020 : Projet de relance du serveur. L’infrastructure change pour un serveur physique avec plus du triple de ressources allouées. Le serveur unique devient un groupe de conteneurs Docker, en vue de la création d’un véritable « network ».
 - Mars 2020 : Le nouveau site est créé, toujours sur Wordpress. Il n'y a plus de blog sur le site, les nouveautés étant ajoutées directement sur le Discord. Le site ne sert donc que de vitrine et permet de trouver les différents services.
 - Juin 2020 : la mise à jour 1.15 a été très difficile pour le développeur d'Optifine, ce qui eu pour effet de rendre inutile le pack d'item, et donc beaucoup de fonctionnalités du serveur.
+## 2021
+- Projet de refonte « MMO » : de nouveaux plugins (MMOItems pour les objets, MMOCore pour les classes et la progression) devaient renouveler les objets et la progression des joueurs. Le projet n'a pas abouti.
+- Les mises à jour deviennent de plus en plus difficiles : plusieurs plugins importants sont abandonnés par leurs auteurs.
+- Le contenu des nouvelles versions de Minecraft est ajouté petit à petit.
+## 2022
+- Juin 2022 : passage en 1.18.2, avec plusieurs incompatibilités de plugins. Le plugin de quêtes est abandonné.
+- Août 2022 : début de la refonte du pack de ressources pour se passer d'OptiFine. Les modèles des objets sont désormais générés par des scripts, et les objets passent sur MMOItems.
+- Septembre 2022 : arrêt du serveur, faute de temps pour l'administrer. Le serveur est sauvegardé et archivé : rien n'est supprimé.
+## 2023
+- Le travail sur le pack de ressources continue hors ligne, de janvier à décembre.
+## 2026
+- Novembre 2026 : la relance ! Les archives sont récupérées et les sauvegardes analysées, puis tout est réorganisé :
+  - nouvelle installation technique (Minecraft 26.3), avec un serveur de test, et tri complet des plugins ;
+  - indépendance : des plugins écrits pour Fritecraft remplacent les plugins abandonnés ou payants (boutiques, objets, quêtes et collections) ;
+  - nouvelle économie : boutiques avec stocks partagés, prix qui suivent l'offre et la demande, limites de vente ;
+  - nouveau système de 27 rangs du clergé, et adorations enrichies des nouveautés de Minecraft depuis la 1.19 ;
+  - pack de ressources mis à jour, sans OptiFine, et nouvelle échelle de raretés pour tous les objets ;
+  - datapack refait, avec des progrès répartis entre les divinités ;
+  - lore enrichi : chaque divinité a désormais sa légende ;
+  - nouveau wiki (celui-ci) et nouveau site vitrine.
+- Décembre 2026 : Fringirl, la déesse de la faim, est renommée Hollowgirl.
