@@ -1,42 +1,72 @@
 ---
 title: "Wiki Fritecraft"
-description: "Le wiki du serveur Minecraft Fritecraft"
+description: "Le wiki du serveur Minecraft Fritecraft : divinités, rangs, talents, boutiques, objets et aventures."
+tableOfContents: false
 ---
 
-Informations sur le serveur Fritecraft, dans un format plus accessible que par des pancartes ou livres in-game.
-Les articles sont organisés par groupes selon leur contenu.
+<!-- Page écrite à la main. Icônes dans public/pages/accueil/ et public/theme/menu/. Styles : cartes « fc-cartes » de src/styles/fritecraft.css. -->
 
-## Fritecraft
+Bienvenue sur le wiki de **Fritecraft**, serveur Minecraft français ouvert depuis 2012. Vous y trouverez tout ce qu'il faut savoir pour jouer sur l'archipel de Bouquenia : ses divinités, ses rangs, ses talents, ses boutiques et ses aventures.
 
-- [🍟 Serveurs](/fritecraft/serveurs) — Organisation et rôles des différents serveurs de jeu
-- [📀 Histoire de Fritecraft](/fritecraft/histoire) — L'évolution du serveur depuis son lancement en 2012
-- [⛪ Rangs](/rangs/presentation/) — Les 27 rangs : conditions, offrandes et avantages
-- [🔨 Talents](/fritecraft/talents) — Compétences RP du plugins mcMMO
-- [💖 Adorations](/fritecraft/adorations) — Progression RP liée aux Divinités
-- [💻 Infrastructure](/fritecraft/infrastructure) — Contexte technique
+## Pour bien commencer
+
+Les pages essentielles pour découvrir Fritecraft.
+
+<nav class="fc-cartes" aria-label="Pour bien commencer">
+<a href="/lore/divinites/" style="--fc-c:#ffaa00"><img src="/pages/accueil/yellow_candle.png" alt="" width="48" height="48"><span><b>Divinités</b><small>Les neuf divinités de Bouquenia et leurs légendes</small></span></a>
+<a href="/rangs/presentation/" style="--fc-c:#ffaa00"><img src="/theme/menu/rangs.png" alt="" width="48" height="48"><span><b>Rangs</b><small>Les 27 rangs du clergé : conditions et avantages</small></span></a>
+<a href="/packs/items/" style="--fc-c:#ffaa00"><img src="/theme/menu/packs.png" alt="" width="48" height="48"><span><b>Pack de ressources</b><small>Recevoir le pack et le dépanner</small></span></a>
+</nav>
+
+## Progresser
+
+Tout ce qui récompense votre façon de jouer.
+
+<nav class="fc-cartes" aria-label="Progresser">
+<a href="/fritecraft/talents/" style="--fc-c:#5e9e2b"><img src="/pages/accueil/iron_pickaxe.png" alt="" width="48" height="48"><span><b>Talents</b><small>Combat, récolte, artisanat : 17 talents</small></span></a>
+<a href="/fritecraft/adorations/" style="--fc-c:#5e9e2b"><img src="/pages/accueil/experience_bottle.png" alt="" width="48" height="48"><span><b>Adorations</b><small>Progresser auprès de chaque divinité</small></span></a>
+<a href="/adorations/" style="--fc-c:#5e9e2b"><img src="/theme/menu/adorations.png" alt="" width="48" height="48"><span><b>Actions d’adoration</b><small>Ce qui rapporte de l’XP à chaque divinité</small></span></a>
+</nav>
+
+## Commerce
+
+Les émeraudes et les boutiques.
+
+<nav class="fc-cartes" aria-label="Commerce">
+<a href="/boutiques/" style="--fc-c:#e0b000"><img src="/pages/accueil/barrel.png" alt="" width="48" height="48"><span><b>Boutiques</b><small>Acheter et vendre : prix, stocks et limites</small></span></a>
+<a href="/fritecraft/economie/" style="--fc-c:#e0b000"><img src="/pages/accueil/emerald.png" alt="" width="48" height="48"><span><b>Économie</b><small>Les émeraudes et ce qu’elles valent</small></span></a>
+</nav>
 
 ## Aventures
 
-- [🎯 Donjons](/aventures/donjons)
-- [🔍 Secrets](/aventures/secrets)
+Explorer, combattre et chercher ce qui est caché.
 
-## Lore
-
-- [🎀 Divinités](/lore/divinites)
-
-## Tutoriels
-
-- [⌚ Menu](/tutoriels/menu)
-- [⛪ Architectes](/tutoriels/architectes)
-
-## Packs
-
-- [🍬 Pack de ressources](/packs/items) — Apparence des objets, installation et dépannage
-- [🏆 Datapack](/packs/datapack)
-- [💎 Raretés](/packs/raretes)
+<nav class="fc-cartes" aria-label="Aventures">
+<a href="/aventures/donjons/" style="--fc-c:#b02e26"><img src="/pages/accueil/chest.png" alt="" width="48" height="48"><span><b>Donjons</b><small>Les donjons construits par les joueurs</small></span></a>
+<a href="/aventures/secrets/" style="--fc-c:#b02e26"><img src="/pages/accueil/skeleton_skull.png" alt="" width="48" height="48"><span><b>Secrets</b><small>Les zones cachées et leurs crânes</small></span></a>
+<a href="/aventures/spawners/" style="--fc-c:#b02e26"><img src="/pages/accueil/spawner.png" alt="" width="48" height="48"><span><b>Spawners et grimoires</b><small>Récupérer et revendre les spawners</small></span></a>
+</nav>
 
 ## Collections
 
-- [⚔️ Armes](/armes/) — Épées et haches personnalisées
-- [🍬 Objets](/objets/) — Nourritures, potions, tomes, objets de quête…
-- [🏆 Progrès](/progres/) — Les progrès du datapack, par divinité
+Le catalogue des objets de Fritecraft.
+
+<nav class="fc-cartes" aria-label="Collections">
+<a href="/armes/" style="--fc-c:#c78bff"><img src="/theme/menu/armes.png" alt="" width="48" height="48"><span><b>Armes</b><small>Les épées et les haches de Fritecraft</small></span></a>
+<a href="/objets/" style="--fc-c:#c78bff"><img src="/theme/menu/objets.png" alt="" width="48" height="48"><span><b>Objets</b><small>Nourritures, potions, tomes, objets de quête…</small></span></a>
+<a href="/packs/raretes/" style="--fc-c:#c78bff"><img src="/pages/accueil/nether_star.png" alt="" width="48" height="48"><span><b>Raretés</b><small>La couleur du nom indique la valeur</small></span></a>
+<a href="/progres/" style="--fc-c:#c78bff"><img src="/theme/menu/progres.png" alt="" width="48" height="48"><span><b>Progrès</b><small>Les progrès, par divinité</small></span></a>
+</nav>
+
+## Le serveur
+
+Son histoire et son fonctionnement.
+
+<nav class="fc-cartes" aria-label="Le serveur">
+<a href="/fritecraft/histoire/" style="--fc-c:#3ab3da"><img src="/pages/accueil/clock.png" alt="" width="48" height="48"><span><b>Histoire</b><small>L’évolution du serveur depuis 2012</small></span></a>
+<a href="/fritecraft/serveurs/" style="--fc-c:#3ab3da"><img src="/pages/accueil/compass.png" alt="" width="48" height="48"><span><b>Serveurs</b><small>Les mondes et leur rôle</small></span></a>
+<a href="/tutoriels/menu/" style="--fc-c:#3ab3da"><img src="/pages/accueil/lectern.png" alt="" width="48" height="48"><span><b>Menu</b><small>Le menu du serveur et ses raccourcis</small></span></a>
+<a href="/packs/datapack/" style="--fc-c:#3ab3da"><img src="/pages/accueil/knowledge_book.png" alt="" width="48" height="48"><span><b>Datapack</b><small>Les progrès personnalisés du serveur</small></span></a>
+<a href="/fritecraft/infrastructure/" style="--fc-c:#3ab3da"><img src="/pages/accueil/comparator.png" alt="" width="48" height="48"><span><b>Infrastructure</b><small>Le contexte technique</small></span></a>
+<a href="/tutoriels/architectes/" style="--fc-c:#3ab3da"><img src="/pages/accueil/bricks.png" alt="" width="48" height="48"><span><b>Architectes</b><small>Commandes pour construire les donjons</small></span></a>
+</nav>
