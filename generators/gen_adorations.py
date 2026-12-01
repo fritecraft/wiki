@@ -38,7 +38,7 @@ DIVINITES = [  # identifiant Jobs -> (nom, thème en une phrase)
     ('Candy', 'Candygirl', "Sucre, miel, gâteaux, baies, abeilles."),
     ('Flurry', 'Flurrygirl', "Glace, neige, cavernes, minerais."),
     ('Choco', 'Chocogirl', "Cacao, bois, arcs, montures."),
-    ('Faim', 'Fringirl', "La faim, la nourriture avariée."),
+    ('Faim', 'Hollowgirl', "La faim, la nourriture avariée."),
 ]
 
 # section Jobs -> (titre de la rubrique, phrase d'introduction, genre de cible)

@@ -1,13 +1,13 @@
 ---
 title: "Spawners et grimoires"
-description: "Les spawners scellés par Fringirl, la Science profane et la Science funeste, les spawners neutres et leurs usages."
+description: "Les spawners scellés par Hollowgirl, la Science profane et la Science funeste, les spawners neutres et leurs usages."
 ---
 
-## Les cages de Fringirl
+## Les cages de Hollowgirl
 
 <img src="/pages/spawners/spawner.png?v=76f69c2a" alt="Spawner" width="64" height="64" style="float: right; margin-left: 1rem;">
 
-Les **spawners** (générateurs de créatures) que l'on trouve dans les donjons, les puits de mine, les forteresses du Nether, les forts de l'End et les vestiges de bastion, ainsi que les **trial spawners** (générateurs des épreuves) des chambres des épreuves, sont **scellés par Fringirl**.
+Les **spawners** (générateurs de créatures) que l'on trouve dans les donjons, les puits de mine, les forteresses du Nether, les forts de l'End et les vestiges de bastion, ainsi que les **trial spawners** (générateurs des épreuves) des chambres des épreuves, sont **scellés par Hollowgirl**.
 
 Ils fonctionnent normalement : rien n'empêche de construire une ferme autour. Mais personne ne peut les casser ni les emporter sans connaître le savoir interdit qui brise leur sceau.
 
@@ -66,7 +66,7 @@ Au **haut fourneau**, la cage fond et libère ce qu'elle retenait :
 
 | Ingrédient | Résultat | Rareté |
 | --- | --- | --- |
-| <img src="/pages/spawners/spawner.png?v=76f69c2a" alt="" width="32" height="32" style="vertical-align: middle; display: inline; margin-right: 0.4rem;">Spawner neutre | <img src="/pages/spawners/poudre_ames.png?v=7c92554e" alt="" width="32" height="32" style="vertical-align: middle; display: inline; margin-right: 0.4rem;">**Poudre d'âmes** : ce qui reste des âmes qu'une cage de Fringirl retenait prisonnières | Rare |
+| <img src="/pages/spawners/spawner.png?v=76f69c2a" alt="" width="32" height="32" style="vertical-align: middle; display: inline; margin-right: 0.4rem;">Spawner neutre | <img src="/pages/spawners/poudre_ames.png?v=7c92554e" alt="" width="32" height="32" style="vertical-align: middle; display: inline; margin-right: 0.4rem;">**Poudre d'âmes** : ce qui reste des âmes qu'une cage de Hollowgirl retenait prisonnières | Rare |
 | <img src="/pages/spawners/trial_spawner.png?v=da5c4c62" alt="" width="32" height="32" style="vertical-align: middle; display: inline; margin-right: 0.4rem;">Trial spawner neutre | <img src="/pages/spawners/eclat_funeste.png?v=cfa3dd86" alt="" width="32" height="32" style="vertical-align: middle; display: inline; margin-right: 0.4rem;">**Éclat funeste** : le cœur d'un générateur des épreuves, encore chargé d'un présage funeste | Exotique |
 
-Ces matériaux serviront à forger des **armes spéciales** (à venir). Un spawner neutre peut aussi simplement décorer une base, ou se **revendre à la boutique de Fringirl** (`/shop`).
+Ces matériaux serviront à forger des **armes spéciales** (à venir). Un spawner neutre peut aussi simplement décorer une base, ou se **revendre à la boutique de Hollowgirl** (`/shop`).

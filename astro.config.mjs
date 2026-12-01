@@ -14,6 +14,9 @@ export default defineConfig({
     '/fritecraft/rangs': '/rangs/presentation/',
     // Ancienne page « Boutique » (01/12/2026 : remplacée par la présentation de la section Boutiques)
     '/fritecraft/shop': '/boutiques/',
+    // Fringirl renommée Hollowgirl (01/12/2026)
+    '/boutiques/fringirl': '/boutiques/hollowgirl/',
+    '/adorations/fringirl': '/adorations/hollowgirl/',
   },
   integrations: [
     starlight({

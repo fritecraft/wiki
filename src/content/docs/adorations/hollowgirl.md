@@ -1,8 +1,8 @@
 ---
-title: "Adorations de Fringirl"
-description: "Les actions qui rapportent de l'XP d'adoration à Fringirl."
+title: "Adorations de Hollowgirl"
+description: "Les actions qui rapportent de l'XP d'adoration à Hollowgirl."
 sidebar:
-  label: "Fringirl"
+  label: "Hollowgirl"
   order: 9
 ---
 
@@ -10,7 +10,7 @@ sidebar:
 
 La faim, la nourriture avariée. Retrouvez la déesse dans la page [Divinités](/lore/divinites/) et le fonctionnement des niveaux dans la page [Adorations](/fritecraft/adorations/).
 
-Chaque action ci-dessous fait gagner de l'XP d'adoration à **Fringirl**. **47 actions** au total.
+Chaque action ci-dessous fait gagner de l'XP d'adoration à **Hollowgirl**. **47 actions** au total.
 
 ## Casser des blocs
 

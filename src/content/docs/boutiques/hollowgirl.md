@@ -1,8 +1,8 @@
 ---
-title: "Boutique de Fringirl"
+title: "Boutique de Hollowgirl"
 description: "Objets obscurs et surnaturels."
 sidebar:
-  label: "Fringirl"
+  label: "Hollowgirl"
   order: 5
 ---
 

@@ -51,4 +51,4 @@ Chaque divinité récompense ses propres actions, avec une valeur d'XP d'adorati
 - [Candygirl](/adorations/candygirl/)
 - [Flurrygirl](/adorations/flurrygirl/)
 - [Chocogirl](/adorations/chocogirl/)
-- [Fringirl](/adorations/fringirl/)
+- [Hollowgirl](/adorations/hollowgirl/)

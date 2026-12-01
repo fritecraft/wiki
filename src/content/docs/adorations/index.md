@@ -20,4 +20,4 @@ Chaque divinité récompense des actions précises : casser un bloc, tuer un mob
 | [Candygirl](/adorations/candygirl/) | Sucre, miel, gâteaux, baies, abeilles. | 60 |
 | [Flurrygirl](/adorations/flurrygirl/) | Glace, neige, cavernes, minerais. | 87 |
 | [Chocogirl](/adorations/chocogirl/) | Cacao, bois, arcs, montures. | 63 |
-| [Fringirl](/adorations/fringirl/) | La faim, la nourriture avariée. | 47 |
+| [Hollowgirl](/adorations/hollowgirl/) | La faim, la nourriture avariée. | 47 |

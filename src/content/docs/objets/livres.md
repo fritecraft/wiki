@@ -130,7 +130,6 @@ Un astérisque (*) signale un nom provisoire (99 objets).
 <figure><img src="/items/livres/fabulous_scroll.png?v=12f2a678" alt="Fabulous scroll" width="64" height="64" loading="lazy"><figcaption>Fabulous scroll *<code class="item-id">fritecraft:fabulous_scroll</code></figcaption></figure>
 <figure><img src="/items/livres/firebender_tome.png?v=8b6f491b" alt="Firebender tome" width="64" height="64" loading="lazy"><figcaption>Firebender tome *<code class="item-id">fritecraft:firebender_tome</code></figcaption></figure>
 <figure><img src="/items/livres/tome_flurrygirl.png?v=eb04c389" alt="Flurrygirl" width="64" height="64" loading="lazy"><figcaption>Flurrygirl<code class="item-id">fritecraft:tome_flurrygirl</code></figcaption></figure>
-<figure><img src="/items/livres/tome_fringirl.png?v=d5be1a85" alt="Fringirl" width="64" height="64" loading="lazy"><figcaption>Fringirl<code class="item-id">fritecraft:tome_fringirl</code></figcaption></figure>
 <figure><img src="/items/livres/tome_fritegirl.png?v=209d6eff" alt="Fritegirl" width="64" height="64" loading="lazy"><figcaption>Fritegirl<code class="item-id">fritecraft:tome_fritegirl</code></figcaption></figure>
 </div>
 
@@ -145,6 +144,7 @@ Un astérisque (*) signale un nom provisoire (99 objets).
 <div class="item-grid">
 <figure><img src="/items/livres/tome_hamburgirl.png?v=4d9b8ce7" alt="Hamburgirl" width="64" height="64" loading="lazy"><figcaption>Hamburgirl<code class="item-id">fritecraft:tome_hamburgirl</code></figcaption></figure>
 <figure><img src="/items/livres/heaven_scroll.png?v=57c26000" alt="Heaven scroll" width="64" height="64" loading="lazy"><figcaption>Heaven scroll *<code class="item-id">fritecraft:heaven_scroll</code></figcaption></figure>
+<figure><img src="/items/livres/tome_hollowgirl.png?v=d5be1a85" alt="Hollowgirl" width="64" height="64" loading="lazy"><figcaption>Hollowgirl<code class="item-id">fritecraft:tome_hollowgirl</code></figcaption></figure>
 <figure><img src="/items/livres/hunter_guide.png?v=3c5076f8" alt="Hunter guide" width="64" height="64" loading="lazy"><figcaption>Hunter guide *<code class="item-id">fritecraft:hunter_guide</code></figcaption></figure>
 </div>
 

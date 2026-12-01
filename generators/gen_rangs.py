@@ -29,7 +29,7 @@ NOTES_OBJETS = {'emerald_ore': ' (Toucher de soie)'}
 DIVINITES = [  # clé de rangs.yml -> (nom, page d'adoration)
     ('nuggetsgirl', 'Nuggetsgirl'), ('fritegirl', 'Fritegirl'), ('hamburgirl', 'Hamburgirl'),
     ('soupegirl', 'Soupegirl'), ('sodagirl', 'Sodagirl'), ('candygirl', 'Candygirl'),
-    ('flurrygirl', 'Flurrygirl'), ('chocogirl', 'Chocogirl'), ('fringirl', 'Fringirl'),
+    ('flurrygirl', 'Flurrygirl'), ('chocogirl', 'Chocogirl'), ('hollowgirl', 'Hollowgirl'),
 ]
 PAGES = [  # page -> (cercles affichés, slug, phrase d'introduction)
     ('parvis', ['parvis'], "Les premiers pas sur le serveur : on apprend les bases et on découvre les mondes. "

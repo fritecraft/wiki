@@ -1,13 +1,13 @@
 ---
 title: "Divinités"
-description: "Les neuf divinités de Bouquenia : huit déesses gourmandes et Fringirl, la Faim. Légendes, domaines, couleurs et bougies."
+description: "Les neuf divinités de Bouquenia : huit déesses gourmandes et Hollowgirl, la Faim. Légendes, domaines, couleurs et bougies."
 ---
 
 <!-- Page écrite à la main. Icônes dans public/pages/divinites/ (dossier que les générateurs n'effacent pas). Styles : « Page Divinités » dans src/styles/fritecraft.css. -->
 
 Fritecraft tient son nom de sa toute première déesse, **Fritegirl**. Mais très vite, d'autres puissantes entités manifestèrent leur existence sur l'archipel de Bouquenia…
 
-Elles sont aujourd'hui huit, connues comme les **Déesses de Bouquenia**, et chacune incarne un aliment bien exotique pour les habitants de ce monde : le poulet pané, la frite, le hamburger, la soupe, le soda, la confiserie, la crème glacée et le chocolat. Aucune ne fait la guerre aux autres, car toutes partagent un même ennemi : **Fringirl**, la Faim, que certains appellent la neuvième déesse, la bannie.
+Elles sont aujourd'hui huit, connues comme les **Déesses de Bouquenia**, et chacune incarne un aliment bien exotique pour les habitants de ce monde : le poulet pané, la frite, le hamburger, la soupe, le soda, la confiserie, la crème glacée et le chocolat. Aucune ne fait la guerre aux autres, car toutes partagent un même ennemi : **Hollowgirl**, la Faim, que certains appellent la neuvième déesse, la bannie.
 
 Sur Fritecraft, chaque joueur honore les neuf divinités à la fois : chacune a sa propre [adoration](/fritecraft/adorations/), qui progresse selon les actions qu'elle apprécie.
 
@@ -20,16 +20,16 @@ Sur Fritecraft, chaque joueur honore les neuf divinités à la fois : chacune a 
 <a href="#candygirl" style="--fc-c:#8932b8"><img src="/pages/divinites/purple_candle.png" alt="" width="48" height="48" loading="lazy"><span><b>Candygirl</b><small>Ruse et discrétion</small></span></a>
 <a href="#flurrygirl" style="--fc-c:#3ab3da"><img src="/pages/divinites/light_blue_candle.png" alt="" width="48" height="48" loading="lazy"><span><b>Flurrygirl</b><small>Minage, explosifs et glace</small></span></a>
 <a href="#chocogirl" style="--fc-c:#835432"><img src="/pages/divinites/brown_candle.png" alt="" width="48" height="48" loading="lazy"><span><b>Chocogirl</b><small>Forêts, chasse et montures</small></span></a>
-<a href="#fringirl" style="--fc-c:#4b4452"><img src="/pages/divinites/black_candle.png" alt="" width="48" height="48" loading="lazy"><span><b>Fringirl</b><small>La Faim, la mort, les malédictions</small></span></a>
+<a href="#hollowgirl" style="--fc-c:#4b4452"><img src="/pages/divinites/black_candle.png" alt="" width="48" height="48" loading="lazy"><span><b>Hollowgirl</b><small>La Faim, la mort, les malédictions</small></span></a>
 </nav>
 
 ## Le salé, le sucré et la Faim
 
 Le panthéon se partage entre deux tables. Les déesses **salées** (Nuggetsgirl, Fritegirl, Hamburgirl et Soupegirl) veillent sur le quotidien de Bouquenia : les champs, le combat, la terre et la forge. Les déesses **sucrées** (Sodagirl, Candygirl, Flurrygirl et Chocogirl) règnent sur ce qui est plus lointain : l'océan, les ombres, les profondeurs gelées et les forêts sauvages.
 
-Fringirl ne s'assoit à aucune des deux tables. Elle est le creux de l'estomac, l'assiette vide, ce qui reste quand le festin est fini.
+Hollowgirl ne s'assoit à aucune des deux tables. Elle est le creux de l'estomac, l'assiette vide, ce qui reste quand le festin est fini.
 
-Chaque divinité a sa couleur, et donc sa bougie : jaune pour Fritegirl, rouge pour Hamburgirl, noire pour Fringirl… Les fidèles en allument en leur honneur, et chaque [boutique](/boutiques/) vend la bougie de sa divinité.
+Chaque divinité a sa couleur, et donc sa bougie : jaune pour Fritegirl, rouge pour Hamburgirl, noire pour Hollowgirl… Les fidèles en allument en leur honneur, et chaque [boutique](/boutiques/) vend la bougie de sa divinité.
 
 ## Les déesses salées
 
@@ -221,7 +221,7 @@ Les bûcherons l'honorent à chaque arbre abattu, les dresseurs à chaque montur
 
 ## La Faim
 
-### Fringirl
+### Hollowgirl
 
 <div class="fc-fiche" style="--fc-c:#4b4452">
 <div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/divinites/black_candle.png" alt="Bougie noire" title="Bougie noire" width="64" height="64" loading="lazy"><span><img src="/pages/divinites/rotten_flesh.png" alt="Chair putréfiée" title="Chair putréfiée" width="48" height="48" loading="lazy"><img src="/pages/divinites/bone.png" alt="Os" title="Os" width="48" height="48" loading="lazy"><img src="/pages/divinites/wither_skeleton_skull.png" alt="Crâne de wither squelette" title="Crâne de wither squelette" width="48" height="48" loading="lazy"></span></div>
@@ -236,10 +236,10 @@ Les bûcherons l'honorent à chaque arbre abattu, les dresseurs à chaque montur
 </div>
 </div>
 
-Fringirl n'est pas une déesse comme les autres. Elle n'incarne aucun aliment : elle est leur absence. La faim, le vide, l'assiette qu'on ne remplira plus. Les huit déesses, si différentes soient-elles, s'accordent sur un point : Fringirl est leur ennemie commune.
+Hollowgirl n'est pas une déesse comme les autres. Elle n'incarne aucun aliment : elle est leur absence. Son nom le dit : *hollow*, le creux. La faim, le vide, l'assiette qu'on ne remplira plus. Les huit déesses, si différentes soient-elles, s'accordent sur un point : Hollowgirl est leur ennemie commune.
 
 On l'appelle la neuvième déesse, la bannie. Peu de choses sont réellement connues à son sujet. Certains voient en elle une force à combattre. D'autres pensent au contraire qu'elle est nécessaire : sans la faim, aucun festin n'aurait de goût, et aucune des autres déesses ne pourrait exister.
 
 Et puis il y a ceux qui lui sont fidèles. Ils se nourrissent de chair avariée, portent les malédictions comme des bijoux et n'épargnent pas les créatures paisibles : poules, moutons, vaches, rien de ce qui nourrit les autres ne trouve grâce à leurs yeux. On les dit proches de la mort elle-même.
 
-<p class="fc-liens" style="--fc-c:#4b4452"><span>Dans le jeu</span><a href="/boutiques/fringirl/">Boutique</a><a href="/adorations/fringirl/">Actions d’adoration</a></p>
+<p class="fc-liens" style="--fc-c:#4b4452"><span>Dans le jeu</span><a href="/boutiques/hollowgirl/">Boutique</a><a href="/adorations/hollowgirl/">Actions d’adoration</a></p>
