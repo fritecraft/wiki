@@ -30,10 +30,8 @@ FRITECRAFT = {
     'grimoire_funeste': ('Grimoire funeste', '/pages/spawners/grimoire_funeste.png'),
 }
 NOMS = {'potion/water': "Fiole d'eau"}
-# Divinités renommées sur le wiki alors que les fichiers de boutique gardent l'ancien nom :
-# identifiant de fichier -> (nouvel identifiant de page, ancien nom, nouveau nom). Fringirl -> Hollowgirl (01/12/2026).
+# Objets Fritecraft rencontrés mais absents de FRITECRAFT : ignorés, listés à la fin.
 ignores = set()
-RENOMMAGES = {'fringirl': ('hollowgirl', 'Fringirl', 'Hollowgirl')}
 
 
 def texte(s):
