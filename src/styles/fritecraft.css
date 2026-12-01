@@ -399,3 +399,15 @@ starlight-theme-select label {
 	font-size: var(--sl-text-xs);
 	font-weight: 800;
 }
+
+/* ---------- Illustrations en pixel art (dessins agrandis sans flou) ---------- */
+.sl-markdown-content .fc-illustration { margin: 1rem 0 1.5rem; text-align: center; }
+.sl-markdown-content .fc-illustration img {
+	display: block;
+	width: 100%;
+	max-width: 660px; /* 132 px de dessin x 5 : pixels nets */
+	height: auto;
+	margin: 0 auto;
+	image-rendering: pixelated;
+}
+.sl-markdown-content .fc-illustration figcaption { margin-top: 0.4rem; color: var(--sl-color-gray-3); font-size: var(--sl-text-sm); font-style: italic; }
