@@ -299,7 +299,8 @@ starlight-theme-select label {
 	background: var(--fc-c);
 	border-radius: 2px;
 }
-.sl-markdown-content:has(.fc-legende) td:first-child code { white-space: nowrap; }
+/* Commandes dans la première colonne d'un tableau : jamais coupées */
+.sl-markdown-content td:first-child code { white-space: nowrap; }
 .sl-markdown-content li > img.shop-ico { display: inline-block; vertical-align: middle; margin: 0 0.3rem 0 0; image-rendering: pixelated; }
 
 /* ---------- Page Raretés (src/content/docs/packs/raretes.md) ---------- */
@@ -367,3 +368,34 @@ starlight-theme-select label {
 .fc-infobulle .fc-cuisses { display: flex; align-items: center; gap: 1px; }
 .fc-infobulle .fc-cuisses img { width: 18px; height: 18px; }
 .fc-infobulle .fc-cuisses .fc-gris { margin-inline-start: 0.4rem; }
+
+/* ---------- Page Adorations : échelle des titres ---------- */
+.sl-markdown-content .fc-titres {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4rem;
+	padding: 0;
+	list-style: none;
+}
+.sl-markdown-content .fc-titres li {
+	display: flex;
+	align-items: center;
+	gap: 0.45rem;
+	margin: 0;
+	padding: 0.25rem 0.7rem 0.25rem 0.3rem;
+	border: 1px solid var(--fc-bord);
+	border-radius: 2px;
+	background: color-mix(in srgb, var(--sl-color-accent) 8%, transparent);
+	font-weight: 600;
+}
+.fc-titres li span {
+	display: inline-grid;
+	place-items: center;
+	min-width: 1.6rem;
+	height: 1.6rem;
+	border-radius: 2px;
+	background: var(--sl-color-accent);
+	color: var(--sl-color-black);
+	font-size: var(--sl-text-xs);
+	font-weight: 800;
+}
