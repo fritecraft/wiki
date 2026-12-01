@@ -11,7 +11,12 @@ Pour les curieux, voici en quelques mots ce qui fait tourner Fritecraft.
 
 ## Une machine dédiée
 
-Fritecraft ne tourne pas sur une offre de location partagée : le serveur dispose de sa **propre machine**, gérée par l'équipe. Ses ressources sont réservées au jeu et à ses services.
+Fritecraft ne tourne pas sur une offre de location partagée : le serveur dispose de sa **propre machine**, un serveur d'entreprise géré par l'équipe :
+
+- **Modèle** : Dell PowerEdge R730xd, serveur de baie ;
+- **Processeurs** : 2 Intel Xeon, 12 cœurs et 24 fils d'exécution au total ;
+- **Mémoire vive** : 256 Go, dont une partie accueille les mondes (voir plus bas) ;
+- **Stockage** : 24 disques de 2 To (environ 42 To), qui supportent la panne de deux disques à la fois sans perte, et un SSD pour les bases de données.
 
 ## Des mondes séparés
 
