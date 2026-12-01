@@ -26,13 +26,11 @@ L'apparence d'un objet ne dépend pas de son nom : renommer un objet à l'enclum
 
 ## Recevoir le pack
 
-Le serveur propose le pack à chaque connexion : **acceptez-le**. Le téléchargement est automatique, et le pack est mis à jour tout seul quand il change.
-
-Si vous le refusez, vous pouvez jouer, mais les objets de Fritecraft s'afficheront comme des cubes violets et noirs.
+Le pack est **obligatoire**. Le serveur le propose à chaque connexion : acceptez-le, sinon vous ne pourrez pas rejoindre la partie. Le téléchargement est automatique, et le pack se met à jour tout seul quand il change.
 
 ## Si le pack ne s'installe pas
 
-1. Dans le menu **Multijoueur**, sélectionnez Fritecraft, cliquez sur **Modifier** et vérifiez que **Packs de ressources du serveur** est sur « Activé » ou « Demander ».
+1. Dans le menu **Multijoueur**, sélectionnez Fritecraft, cliquez sur **Modifier** et vérifiez que **Packs de ressources du serveur** est sur « Activé » ou « Demander » : sur « Désactivé », la connexion est refusée.
 2. Reconnectez-vous et acceptez le pack quand le jeu le propose.
 3. Si l'ancien pack reste affiché, quittez le jeu et videz le dossier <code>downloads</code> de votre dossier <code>.minecraft</code> : c'est là que le jeu garde les packs des serveurs. Il sera retéléchargé à la prochaine connexion.
 4. Le problème persiste ? Demandez de l'aide sur le Discord de Fritecraft.
