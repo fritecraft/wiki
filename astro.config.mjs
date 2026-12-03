@@ -2,6 +2,11 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import remarkBreaks from 'remark-breaks';
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
+
+// Empreinte de l'image d'aperçu : Discord garde en cache l'image d'une adresse, donc l'adresse change avec l'image.
+const versionApercu = createHash('md5').update(readFileSync('public/apercu-wiki.jpg')).digest('hex').slice(0, 8);
 
 export default defineConfig({
   site: 'https://wiki.fritecraft.fr',
@@ -24,7 +29,7 @@ export default defineConfig({
       description: 'Le wiki du serveur Minecraft Fritecraft',
       // Image d'aperçu des liens partagés (générée par outils/logo/apercu.py du dépôt site)
       head: [
-        { tag: 'meta', attrs: { property: 'og:image', content: 'https://wiki.fritecraft.fr/apercu-wiki.jpg' } },
+        { tag: 'meta', attrs: { property: 'og:image', content: `https://wiki.fritecraft.fr/apercu-wiki.jpg?v=${versionApercu}` } },
         { tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
         { tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },
         { tag: 'meta', attrs: { property: 'og:image:alt', content: 'Wiki de Fritecraft, serveur Minecraft semi-RP' } },
