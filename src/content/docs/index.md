@@ -68,5 +68,6 @@ Son histoire et son fonctionnement.
 <a href="/tutoriels/menu/" style="--fc-c:#3ab3da"><img src="/pages/accueil/lectern.png" alt="" width="48" height="48"><span><b>Menu</b><small>Le menu du serveur et ses raccourcis</small></span></a>
 <a href="/packs/datapack/" style="--fc-c:#3ab3da"><img src="/pages/accueil/knowledge_book.png" alt="" width="48" height="48"><span><b>Datapack</b><small>Les progrès personnalisés du serveur</small></span></a>
 <a href="/fritecraft/infrastructure/" style="--fc-c:#3ab3da"><img src="/pages/accueil/comparator.png" alt="" width="48" height="48"><span><b>Les coulisses</b><small>Ce qui fait tourner le serveur</small></span></a>
+<a href="https://health.fritecraft.fr/" style="--fc-c:#3ab3da"><img src="/pages/accueil/redstone_lamp.png" alt="" width="48" height="48"><span><b>État des services</b><small>Le serveur, le site et le wiki sont-ils en ligne ?</small></span></a>
 <a href="/tutoriels/architectes/" style="--fc-c:#3ab3da"><img src="/pages/accueil/bricks.png" alt="" width="48" height="48"><span><b>Architectes</b><small>Commandes pour construire les donjons</small></span></a>
 </nav>

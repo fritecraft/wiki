@@ -1,11 +1,12 @@
 ---
-// Pied de page du wiki : celui de Starlight, plus le lien vers les mentions légales
-// (communes au site vitrine et au wiki, publiées sur fritecraft.fr).
+// Pied de page du wiki : celui de Starlight, plus les liens vers la page d'état des services
+// et vers les mentions légales (communes au site vitrine et au wiki, publiées sur fritecraft.fr).
 import Default from '@astrojs/starlight/components/Footer.astro';
 ---
 <Default><slot /></Default>
 <p class="fc-mentions">
-  <a href="https://fritecraft.fr/mentions-legales/">Mentions légales</a>
+  <a href="https://health.fritecraft.fr/">État des services</a>
+  · <a href="https://fritecraft.fr/mentions-legales/">Mentions légales</a>
   · Fritecraft n'est pas un produit officiel de Minecraft, ni approuvé par Mojang ou Microsoft, ni associé à ces sociétés.
 </p>
 
