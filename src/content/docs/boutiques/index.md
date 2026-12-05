@@ -39,7 +39,7 @@ Pour vendre sans passer par les menus :
 
 | Commande | Effet |
 | --- | --- |
-| <code>/sellgui</code> | Ouvre un coffre de vente : déposez-y les objets, puis vendez (ou fermez le menu). |
+| <code>/sell</code> | Ouvre le menu de vente : déposez-y les objets, puis vendez (ou fermez le menu). Il s'ouvre aussi depuis <code>/shop</code>, par l'entonnoir. |
 | <code>/sellall</code> | Vend tout ce qui peut l'être dans votre inventaire (l'armure portée et la seconde main ne sont pas vendues). |
 | <code>/sellhand</code> | Vend la pile que vous tenez en main. |
 | <code>/plafond</code> | Affiche vos ventes du jour et ce qu'il vous reste à vendre. |
@@ -60,7 +60,7 @@ Les **butins rares** (disques, têtes, butins de monstres rares…) ne se fabriq
 
 ## Limites de vente
 
-- **Plafond du jour** : chaque joueur peut vendre pour un certain nombre d'émeraudes par jour, toutes boutiques confondues. Le plafond augmente avec les [rangs](/rangs/presentation/). Une vente qui le dépasserait est refusée en entier : vos objets restent dans votre inventaire.
-- **Limites par catégorie** : les ressources faciles à produire en grande quantité (cultures, bois, pierre, butins des fermes à monstres…) ont en plus une limite de piles vendues par jour, commune à toute leur catégorie. Elle est indiquée dans la colonne « Remarques » des boutiques et dans la description de l'objet en jeu.
+- **Plafond du jour** : chaque joueur peut vendre pour un certain nombre d'émeraudes par jour, toutes boutiques confondues. Le plafond augmente avec les [rangs](/rangs/presentation/). Si une vente le dépasse, la partie qui passe est vendue et le reste vous est rendu.
+- **Limites par catégorie** : les ressources faciles à produire en grande quantité (cultures, bois, pierre, butins des fermes à monstres…) ont en plus une limite de piles vendues par jour, commune à toute leur catégorie. Elle est indiquée dans la colonne « Remarques » des boutiques et dans la description de l'objet en jeu. Là aussi, le surplus vous est rendu. Après chaque vente, le chat récapitule ce qui a été vendu et pour combien.
 
 Le jour change à **4 h du matin** (heure de Paris) : plafond et limites repartent à zéro.

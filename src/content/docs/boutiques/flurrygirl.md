@@ -22,7 +22,7 @@ Prix de référence en émeraudes, pour un objet ou pour le lot indiqué. En jeu
 | <img class="shop-ico" src="/boutiques/icones/deepslate_bricks.png" alt="" width="32" height="32" loading="lazy"> Ardoise des abîmes taillée | 1 | 0,1 | Limite du jour : ardoise des profondeurs |
 | <img class="shop-ico" src="/boutiques/icones/cracked_deepslate_bricks.png" alt="" width="32" height="32" loading="lazy"> Ardoise des abîmes taillée craquelée | 1 | 0,1 | Limite du jour : ardoise des profondeurs |
 | <img class="shop-ico" src="/boutiques/icones/glow_berries.png" alt="" width="32" height="32" loading="lazy"> Baies lumineuses | 0,8 | 0,2 | Limite du jour : baies |
-| <img class="shop-ico" src="/boutiques/icones/amethyst_block.png" alt="" width="32" height="32" loading="lazy"> Bloc d'améthyste | 10,67 | 2,66 |  |
+| <img class="shop-ico" src="/boutiques/icones/amethyst_block.png" alt="" width="32" height="32" loading="lazy"> Bloc d'améthyste | 10,67 | 0,25 |  |
 | <img class="shop-ico" src="/boutiques/icones/light_blue_candle.png" alt="" width="32" height="32" loading="lazy"> Bougie bleu clair | 3,36 | 0,2 |  |
 | <img class="shop-ico" src="/boutiques/icones/calcite.png" alt="" width="32" height="32" loading="lazy"> Calcite | 4 | 0,25 |  |
 | <img class="shop-ico" src="/boutiques/icones/golden_carrot.png" alt="" width="32" height="32" loading="lazy"> Carotte dorée (lot de 9) | 13,58 | 6,79 | Limite du jour : carottes |

@@ -30,6 +30,8 @@ FRITECRAFT = {
     'grimoire_funeste': ('Grimoire funeste', '/pages/spawners/grimoire_funeste.png'),
 }
 NOMS = {'potion/water': "Fiole d'eau"}
+# Cuivre oxydé ou ciré : racheté au même prix que la version neuve, donc pas répété dans la page des objets rachetés.
+PATINE = re.compile(r'^minecraft:(waxed_)?(exposed_|weathered_|oxidized_)?(?<=_)\w*(copper|lightning_rod)\w*$')
 # Objets Fritecraft rencontrés mais absents de FRITECRAFT : ignorés, listés à la fin.
 ignores = set()
 
@@ -143,8 +145,12 @@ Prix de référence en émeraudes, pour un objet ou pour le lot indiqué. En jeu
     # Vente seule : objets de prix.yml placés dans aucune boutique, avec un prix de vente et sans prix d'achat.
     places = {p['objet'] for _, _, d in boutiques for p in d.get('produits', {}).values()}
     revente = []
+    variantes = 0
     for ident, pr in prix.items():
         if ident in places or 'achat' in pr or 'vente' not in pr:
+            continue
+        if PATINE.match(ident):
+            variantes += 1
             continue
         nom, ico = objet(L, ident)
         if nom is None:
@@ -154,6 +160,8 @@ Prix de référence en émeraudes, pour un objet ou pour le lot indiqué. En jeu
             nom += f' (lot de {lot})'
         revente.append((nom, montant(pr.get('vente')), ico))
     revente.sort(key=lambda x: ga.tri_cle(x[0]) if hasattr(ga, 'tri_cle') else x[0].lower())
+    note_cuivre = ('\n\nLes blocs de cuivre et leurs dérivés se vendent aussi **oxydés ou cirés**, au même prix que la version '
+                   'neuve.' if variantes else '')
     if revente:
         corps = '\n'.join(f'| {img(ico)} {n} | {v} |' for n, v, ico in revente)
         (OUT / 'revente.md').write_text(f'''---
@@ -166,9 +174,9 @@ sidebar:
 
 <!-- Page générée par generators/gen_boutiques.py depuis les fichiers de boutique : ne pas modifier à la main. -->
 
-Ces objets n'apparaissent dans aucune boutique et ne s'achètent pas, mais les boutiques les rachètent. Pour les vendre, utilisez <code>/sellgui</code>, <code>/sellall</code> ou <code>/sellhand</code>. **{len(revente)} objets.**
+Ces objets n'apparaissent dans aucune boutique et ne s'achètent pas, mais les boutiques les rachètent. Pour les vendre, utilisez <code>/sell</code>, <code>/sellall</code> ou <code>/sellhand</code>. **{len(revente)} objets.**
 
-Prix de vente de référence en émeraudes, pour un objet ou pour le lot indiqué.
+Prix de vente de référence en émeraudes, pour un objet ou pour le lot indiqué.{note_cuivre}
 
 | Objet | Vente |
 | --- | ---: |
@@ -208,7 +216,7 @@ Pour vendre sans passer par les menus :
 
 | Commande | Effet |
 | --- | --- |
-| <code>/sellgui</code> | Ouvre un coffre de vente : déposez-y les objets, puis vendez (ou fermez le menu). |
+| <code>/sell</code> | Ouvre le menu de vente : déposez-y les objets, puis vendez (ou fermez le menu). Il s'ouvre aussi depuis <code>/shop</code>, par l'entonnoir. |
 | <code>/sellall</code> | Vend tout ce qui peut l'être dans votre inventaire (l'armure portée et la seconde main ne sont pas vendues). |
 | <code>/sellhand</code> | Vend la pile que vous tenez en main. |
 | <code>/plafond</code> | Affiche vos ventes du jour et ce qu'il vous reste à vendre. |
@@ -227,8 +235,8 @@ Les **butins rares** (disques, têtes, butins de monstres rares…) ne se fabriq
 
 ## Limites de vente
 
-- **Plafond du jour** : chaque joueur peut vendre pour un certain nombre d'émeraudes par jour, toutes boutiques confondues. Le plafond augmente avec les [rangs](/rangs/presentation/). Une vente qui le dépasserait est refusée en entier : vos objets restent dans votre inventaire.
-- **Limites par catégorie** : les ressources faciles à produire en grande quantité (cultures, bois, pierre, butins des fermes à monstres…) ont en plus une limite de piles vendues par jour, commune à toute leur catégorie. Elle est indiquée dans la colonne « Remarques » des boutiques et dans la description de l'objet en jeu.
+- **Plafond du jour** : chaque joueur peut vendre pour un certain nombre d'émeraudes par jour, toutes boutiques confondues. Le plafond augmente avec les [rangs](/rangs/presentation/). Si une vente le dépasse, la partie qui passe est vendue et le reste vous est rendu.
+- **Limites par catégorie** : les ressources faciles à produire en grande quantité (cultures, bois, pierre, butins des fermes à monstres…) ont en plus une limite de piles vendues par jour, commune à toute leur catégorie. Elle est indiquée dans la colonne « Remarques » des boutiques et dans la description de l'objet en jeu. Là aussi, le surplus vous est rendu. Après chaque vente, le chat récapitule ce qui a été vendu et pour combien.
 
 Le jour change à **4 h du matin** (heure de Paris) : plafond et limites repartent à zéro.
 ''', encoding='utf-8')
