@@ -77,8 +77,8 @@ def main():
 
     boutiques = []
     for f in sorted(SRC.glob('*.yml')):
-        if f.name == 'prix.yml':
-            continue
+        if f.name in ('prix.yml', 'materiaux.yml', 'fenetre-stocks.yml'):
+            continue  # prix, stock par matériaux et fenêtre des stocks : pas des boutiques
         d = yaml.safe_load(f.read_text(encoding='utf-8'))
         boutiques.append((d.get('case-menu-principal', 999), f.stem, d))
     boutiques.sort()
@@ -140,8 +140,47 @@ Prix de référence en émeraudes, pour un objet ou pour le lot indiqué. En jeu
         index.append((bid, titre, desc, len(lignes), icone_b))
         print(f'{titre} : {len(lignes)} objets')
 
+    # Vente seule : objets de prix.yml placés dans aucune boutique, avec un prix de vente et sans prix d'achat.
+    places = {p['objet'] for _, _, d in boutiques for p in d.get('produits', {}).values()}
+    revente = []
+    for ident, pr in prix.items():
+        if ident in places or 'achat' in pr or 'vente' not in pr:
+            continue
+        nom, ico = objet(L, ident)
+        if nom is None:
+            continue
+        lot = pr.get('lot', 1)
+        if lot > 1:
+            nom += f' (lot de {lot})'
+        revente.append((nom, montant(pr.get('vente')), ico))
+    revente.sort(key=lambda x: ga.tri_cle(x[0]) if hasattr(ga, 'tri_cle') else x[0].lower())
+    if revente:
+        corps = '\n'.join(f'| {img(ico)} {n} | {v} |' for n, v, ico in revente)
+        (OUT / 'revente.md').write_text(f'''---
+title: "Objets rachetés"
+description: "Objets que les boutiques rachètent sans les proposer à l'achat."
+sidebar:
+  label: "Objets rachetés"
+  order: {len(boutiques) + 1}
+---
+
+<!-- Page générée par generators/gen_boutiques.py depuis les fichiers de boutique : ne pas modifier à la main. -->
+
+Ces objets n'apparaissent dans aucune boutique et ne s'achètent pas, mais les boutiques les rachètent. Pour les vendre, utilisez <code>/sellgui</code>, <code>/sellall</code> ou <code>/sellhand</code>. **{len(revente)} objets.**
+
+Prix de vente de référence en émeraudes, pour un objet ou pour le lot indiqué.
+
+| Objet | Vente |
+| --- | ---: |
+{corps}
+''', encoding='utf-8')
+        print(f'Objets rachetés : {len(revente)}')
+
     tab = '\n'.join(f'| {img(ico)} [{t}](/boutiques/{b}/) | {de} | {n} |' for b, t, de, n, ico in index)
     total = sum(x[3] for x in index)
+    lien_revente = ('\n\nCertains objets courants (fleurs, petites plantes…) ne sont proposés dans aucune boutique mais se '
+                    'revendent quand même avec ces commandes : voir les [objets rachetés](/boutiques/revente/).'
+                    if revente else '')
     (OUT / 'index.md').write_text(f'''---
 title: "Boutiques"
 description: "Les boutiques de Fritecraft : fonctionnement, prix, stocks et limites de vente."
@@ -174,13 +213,15 @@ Pour vendre sans passer par les menus :
 | <code>/sellhand</code> | Vend la pile que vous tenez en main. |
 | <code>/plafond</code> | Affiche vos ventes du jour et ce qu'il vous reste à vendre. |
 
-Hors des menus, chaque objet est vendu à la boutique qui le paie le mieux. Seuls les objets « neufs » se vendent : ni renommés, ni enchantés, ni abîmés.
+Hors des menus, chaque objet est vendu à la boutique qui le paie le mieux. Seuls les objets « neufs » se vendent : ni renommés, ni enchantés, ni abîmés.{lien_revente}
 
 ## Des prix qui suivent le stock
 
-Chaque objet a un **stock commun à tous les joueurs** et à tous les mondes. Ce que les joueurs vendent remplit le stock, ce qu'ils achètent le vide, et il revient doucement vers sa valeur normale avec le temps.
+Les stocks sont **communs à tous les joueurs** et à tous les mondes. Ce que les joueurs vendent remplit le stock, ce qu'ils achètent le vide, et il revient doucement vers sa valeur normale avec le temps.
 
-Le prix suit ce stock : au stock normal, l'objet est au **prix de référence** indiqué dans ce wiki. Quand le stock se vide, le prix monte, jusqu'au double ; quand il déborde, il baisse, jusqu'à la moitié. Le prix du moment et sa tendance sont affichés dans la description de l'objet. Acheter pour revendre plus tard n'est donc pas une source de profit. Quelques objets ont un prix fixe.
+Les objets fabriqués n'ont pas de stock à eux : ils utilisent celui de leurs **matériaux**. Une torche est faite de charbon et d'un peu de bois, un bloc d'or de neuf lingots d'or : acheter un bloc d'or retire neuf lingots du stock, en vendre un en rajoute neuf. La description de l'objet en jeu indique de quoi il est fait et le stock de chaque matériau. Les matériaux d'une même vente sont additionnés avant d'être rajoutés au stock : un bâton vendu seul ne suffit pas à rajouter une bûche, mais une pile entière, si.
+
+Le prix suit ce stock : au stock normal, l'objet est au **prix de référence** indiqué dans ce wiki. Quand le stock se vide, le prix monte, jusqu'au double ; quand il est bien rempli, il baisse, jusqu'à la moitié. Un objet fait de plusieurs matériaux suit surtout le stock de son matériau le plus précieux. Le prix du moment et sa tendance sont affichés dans la description de l'objet. Acheter pour revendre plus tard n'est donc pas une source de profit. Quelques objets ont un prix fixe.
 
 Les **butins rares** (disques, têtes, butins de monstres rares…) ne se fabriquent pas : leur stock part de zéro, et on ne peut les acheter que si des joueurs en ont vendu.
 

@@ -9,18 +9,19 @@ Les émeraudes se gagnent surtout en vendant ses butins dans les [boutiques](/bo
 
 ## Ce que valent les émeraudes
 
-Quelques prix de référence des boutiques, pour se faire une idée :
+Une émeraude a de la valeur : les boutiques paient à peu près ce que paierait un villageois, un peu plus pour récompenser l'effort (par exemple un villageois donne une émeraude pour quatre lingots de fer, la boutique en donne deux). Quelques prix de référence, pour se faire une idée :
 
 | Objet | Achat | Vente |
 | --- | ---: | ---: |
-| <img class="shop-ico" src="/boutiques/icones/diamond.png" alt="" width="32" height="32" loading="lazy"> Diamant | 64 | 16 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_ingot.png" alt="" width="32" height="32" loading="lazy"> Lingot de netherite | 640 | 180 |
-| <img class="shop-ico" src="/boutiques/icones/gold_ingot.png" alt="" width="32" height="32" loading="lazy"> Lingot d'or | 32 | 8 |
-| <img class="shop-ico" src="/boutiques/icones/iron_ingot.png" alt="" width="32" height="32" loading="lazy"> Lingot de fer | 16 | 4 |
-| <img class="shop-ico" src="/boutiques/icones/lapis_lazuli.png" alt="" width="32" height="32" loading="lazy"> Lapis-lazuli | 8 | 1 |
-| <img class="shop-ico" src="/boutiques/icones/redstone.png" alt="" width="32" height="32" loading="lazy"> Poudre de redstone (lot de 64) | 64 | 10 |
-| <img class="shop-ico" src="/boutiques/icones/music_disc_cat.png" alt="" width="32" height="32" loading="lazy"> Disque de musique | 576 | 32 |
-| <img class="shop-ico" src="/boutiques/icones/carrot.png" alt="" width="32" height="32" loading="lazy"> Carotte | 0,5 | 0,13 |
+| <img class="shop-ico" src="/boutiques/icones/diamond.png" alt="" width="32" height="32" loading="lazy"> Diamant | 8 | 2 |
+| <img class="shop-ico" src="/boutiques/icones/netherite_ingot.png" alt="" width="32" height="32" loading="lazy"> Lingot de netherite | 106,67 | 30 |
+| <img class="shop-ico" src="/boutiques/icones/gold_ingot.png" alt="" width="32" height="32" loading="lazy"> Lingot d'or | 2,67 | 0,66 |
+| <img class="shop-ico" src="/boutiques/icones/coal.png" alt="" width="32" height="32" loading="lazy"> Charbon | 0,8 | 0,2 |
+| <img class="shop-ico" src="/boutiques/icones/iron_ingot.png" alt="" width="32" height="32" loading="lazy"> Lingot de fer | 2 | 0,5 |
+| <img class="shop-ico" src="/boutiques/icones/lapis_lazuli.png" alt="" width="32" height="32" loading="lazy"> Lapis-lazuli | 1 | 0,25 |
+| <img class="shop-ico" src="/boutiques/icones/redstone.png" alt="" width="32" height="32" loading="lazy"> Poudre de redstone (lot de 64) | 32 | 8 |
+| <img class="shop-ico" src="/boutiques/icones/music_disc_cat.png" alt="" width="32" height="32" loading="lazy"> Disque de musique | 96 | 5,33 |
+| <img class="shop-ico" src="/boutiques/icones/carrot.png" alt="" width="32" height="32" loading="lazy"> Carotte | 0,35 | 0,09 |
 
 Un objet se revend en général environ **quatre fois moins cher** qu'il ne s'achète : mieux vaut chercher ses ressources soi-même que les acheter. Les objets rares qui ne se fabriquent pas (disques, têtes…) s'achètent très cher, pour que les trouver reste une vraie récompense.
 
