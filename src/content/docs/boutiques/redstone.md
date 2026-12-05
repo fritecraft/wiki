@@ -29,7 +29,7 @@ Prix de référence en émeraudes, pour un objet ou pour le lot indiqué. En jeu
 | <img class="shop-ico" src="/boutiques/icones/redstone_lamp.png" alt="" width="32" height="32" loading="lazy"> Lampe à redstone | 10,16 | 1,26 |  |
 | <img class="shop-ico" src="/boutiques/icones/lever.png" alt="" width="32" height="32" loading="lazy"> Levier (lot de 2) | 6,7 | 0,16 |  |
 | <img class="shop-ico" src="/boutiques/icones/observer.png" alt="" width="32" height="32" loading="lazy"> Observateur | 8,51 | 1,06 |  |
-| <img class="shop-ico" src="/boutiques/icones/lightning_rod.png" alt="" width="32" height="32" loading="lazy"> Paratonnerre | 6,84 | 1,5 |  |
+| <img class="shop-ico" src="/boutiques/icones/lightning_rod.png" alt="" width="32" height="32" loading="lazy"> Paratonnerre | 2,15 | 0,3 |  |
 | <img class="shop-ico" src="/boutiques/icones/piston.png" alt="" width="32" height="32" loading="lazy"> Piston | 4,9 | 1,39 |  |
 | <img class="shop-ico" src="/boutiques/icones/sticky_piston.png" alt="" width="32" height="32" loading="lazy"> Piston collant | 6,16 | 1,59 |  |
 | <img class="shop-ico" src="/boutiques/icones/oak_pressure_plate.png" alt="" width="32" height="32" loading="lazy"> Plaque de pression en chêne (lot de 2) | 4,8 | 0,08 |  |

@@ -35,7 +35,7 @@ Prix de référence en émeraudes, pour un objet ou pour le lot indiqué. En jeu
 | <img class="shop-ico" src="/boutiques/icones/diamond_axe.png" alt="" width="32" height="32" loading="lazy"> Hache en diamant | 24,09 | 2,38 |  |
 | <img class="shop-ico" src="/boutiques/icones/netherite_axe.png" alt="" width="32" height="32" loading="lazy"> Hache en netherite | 138,67 | 20,83 |  |
 | <img class="shop-ico" src="/boutiques/icones/vine.png" alt="" width="32" height="32" loading="lazy"> Lianes | 0,4 | — |  |
-| <img class="shop-ico" src="/boutiques/icones/copper_ingot.png" alt="" width="32" height="32" loading="lazy"> Lingot de cuivre | 2,17 | 0,83 |  |
+| <img class="shop-ico" src="/boutiques/icones/copper_ingot.png" alt="" width="32" height="32" loading="lazy"> Lingot de cuivre | 0,68 | 0,17 |  |
 | <img class="shop-ico" src="/boutiques/icones/brown_bed.png" alt="" width="32" height="32" loading="lazy"> Lit marron | 3,58 | 1,79 |  |
 | <img class="shop-ico" src="/boutiques/icones/acacia_sapling.png" alt="" width="32" height="32" loading="lazy"> Pousse d'acacia | 1,2 | 0,4 | Limite du jour : pousses d'arbres |
 | <img class="shop-ico" src="/boutiques/icones/jungle_sapling.png" alt="" width="32" height="32" loading="lazy"> Pousse d'acajou | 0,8 | 0,2 | Limite du jour : pousses d'arbres |

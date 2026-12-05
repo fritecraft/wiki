@@ -16,7 +16,7 @@ Prix de référence en émeraudes, pour un objet ou pour le lot indiqué. En jeu
 | --- | ---: | ---: | --- |
 | <img class="shop-ico" src="/boutiques/icones/blaze_rod.png" alt="" width="32" height="32" loading="lazy"> Bâton de Blaze | 5,21 | 0,62 | Butin rare ; Limite du jour : monstres rares |
 | <img class="shop-ico" src="/boutiques/icones/gold_block.png" alt="" width="32" height="32" loading="lazy"> Bloc d'or | 24,17 | 6,08 |  |
-| <img class="shop-ico" src="/boutiques/icones/raw_gold_block.png" alt="" width="32" height="32" loading="lazy"> Bloc d'or brut | 50 | 11,66 |  |
+| <img class="shop-ico" src="/boutiques/icones/raw_gold_block.png" alt="" width="32" height="32" loading="lazy"> Bloc d'or brut | 24,03 | 3,96 |  |
 | <img class="shop-ico" src="/boutiques/icones/moss_block.png" alt="" width="32" height="32" loading="lazy"> Bloc de mousse | 0,4 | 0,1 |  |
 | <img class="shop-ico" src="/boutiques/icones/yellow_candle.png" alt="" width="32" height="32" loading="lazy"> Bougie jaune | 3 | 0,2 |  |
 | <img class="shop-ico" src="/boutiques/icones/slime_ball.png" alt="" width="32" height="32" loading="lazy"> Boule de slime | 1,05 | 0,26 | Limite du jour : slime |
@@ -41,7 +41,7 @@ Prix de référence en émeraudes, pour un objet ou pour le lot indiqué. En jeu
 | <img class="shop-ico" src="/boutiques/icones/yellow_bed.png" alt="" width="32" height="32" loading="lazy"> Lit jaune | 3,58 | 1,79 |  |
 | <img class="shop-ico" src="/boutiques/icones/grindstone.png" alt="" width="32" height="32" loading="lazy"> Meule | 6,11 | 0,5 |  |
 | <img class="shop-ico" src="/boutiques/icones/clock.png" alt="" width="32" height="32" loading="lazy"> Montre | 5,72 | 2,86 |  |
-| <img class="shop-ico" src="/boutiques/icones/raw_gold.png" alt="" width="32" height="32" loading="lazy"> Or brut | 5,67 | 1,25 |  |
+| <img class="shop-ico" src="/boutiques/icones/raw_gold.png" alt="" width="32" height="32" loading="lazy"> Or brut | 2,67 | 0,44 |  |
 | <img class="shop-ico" src="/boutiques/icones/bone.png" alt="" width="32" height="32" loading="lazy"> Os | 0,42 | 0,1 | Limite du jour : os et poudre d'os |
 | <img class="shop-ico" src="/boutiques/icones/mossy_cobblestone.png" alt="" width="32" height="32" loading="lazy"> Pierres moussues | 1,6 | 0,4 | Limite du jour : pierre et roches |
 | <img class="shop-ico" src="/boutiques/icones/apple.png" alt="" width="32" height="32" loading="lazy"> Pomme | 0,25 | 0,06 |  |

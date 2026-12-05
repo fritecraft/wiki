@@ -28,7 +28,7 @@ Prix de référence en émeraudes, pour un objet ou pour le lot indiqué. En jeu
 | <img class="shop-ico" src="/boutiques/icones/end_crystal.png" alt="" width="32" height="32" loading="lazy"> Cristal de l'End (lot de 2) | 114,06 | 28,51 |  |
 | <img class="shop-ico" src="/boutiques/icones/elytra.png" alt="" width="32" height="32" loading="lazy"> Élytres | 864 | 21,33 | Butin rare |
 | <img class="shop-ico" src="/boutiques/icones/purple_bed.png" alt="" width="32" height="32" loading="lazy"> Lit violet | 3,58 | 1,79 |  |
-| <img class="shop-ico" src="/boutiques/icones/spyglass.png" alt="" width="32" height="32" loading="lazy"> Longue-vue | 5,34 | 1,33 |  |
+| <img class="shop-ico" src="/boutiques/icones/spyglass.png" alt="" width="32" height="32" loading="lazy"> Longue-vue | 3,07 | 0,57 |  |
 | <img class="shop-ico" src="/boutiques/icones/phantom_membrane.png" alt="" width="32" height="32" loading="lazy"> Membrane de Phantom | 6,67 | 1,66 | Butin rare ; Limite du jour : monstres rares |
 | <img class="shop-ico" src="/boutiques/icones/bee_nest.png" alt="" width="32" height="32" loading="lazy"> Nid d'abeilles | 85,34 | 10,66 |  |
 | <img class="shop-ico" src="/boutiques/icones/melon.png" alt="" width="32" height="32" loading="lazy"> Pastèque | 3,2 | 0,4 | Limite du jour : melons |
