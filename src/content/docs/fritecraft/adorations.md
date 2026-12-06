@@ -53,7 +53,7 @@ Chaque divinité a ses talents favoris : ce sont eux qui profitent de votre ador
 
 | Divinité | Talents favoris |
 | --- | --- |
-| [Fritegirl](/adorations/fritegirl/) | Épées, Alchimie, Herboristerie |
+| [Fritegirl](/adorations/fritegirl/) | Épées, Alchimie, Herboristerie, Minage |
 | [Hamburgirl](/adorations/hamburgirl/) | Masses, Excavation, Réparation, Fonderie |
 | [Nuggetsgirl](/adorations/nuggetsgirl/) | Acrobaties, Herboristerie, Bûcheronnage, Excavation |
 | [Soupegirl](/adorations/soupegirl/) | Haches, Réparation, Fonderie, Minage |
