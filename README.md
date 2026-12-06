@@ -3,7 +3,8 @@
 Wiki public du serveur Minecraft Fritecraft : https://wiki.fritecraft.fr
 
 - Site statique [Astro Starlight](https://starlight.astro.build) : pages Markdown dans `src/content/docs/`.
-- Les sections générées (objets, armes, adorations, rangs, boutiques, progrès) viennent des scripts de `generators/`, lancés en local : leurs pages et icônes sont commitées.
+- Les sections générées (objets, armes, adorations, rangs, talents, boutiques, progrès) viennent des scripts de `generators/`, lancés en local : leurs pages et icônes sont commitées.
+- `generators/gen_talents.py` : section « Talents » (présentation, 17 pages de talents, XP au combat), lue dans la **config mcMMO du serveur Test** (`experience.yml`, `skillranks.yml`, `advanced.yml`, `potions.yml`, trésors ; variable `MCMMO_DIR` pour un autre dossier) et dans `code/adorations/adorations.yml` (favoris des divinités). À relancer après toute modification de la config mcMMO ou des favoris, puis commit + push. Les noms, descriptions et icônes de talents sont dans le script.
 - `generators/gen_monde_ressources.py` : page « Ressources du monde » (minerais, générateurs, butin, structures), en **brouillon** (`draft: true`, absente du site) jusqu'à validation du monde mesuré ; données : `generators/data/stats_monde_ressources.json`, produites par `code/worldgen/stats_monde.py`. Publier : relancer avec `--publier`.
 
 ## Hébergement

@@ -17,6 +17,8 @@ export default defineConfig({
     '/packs/raretés': '/packs/raretes',
     // Ancienne page des rangs (29/11/2026 : remplacée par la section Rangs)
     '/fritecraft/rangs': '/rangs/presentation/',
+    // Ancienne page « Les Talents » (06/12/2026 : remplacée par la section Talents)
+    '/fritecraft/talents': '/talents/',
     // Ancienne page « Boutique » (01/12/2026 : remplacée par la présentation de la section Boutiques)
     '/fritecraft/shop': '/boutiques/',
     // Fringirl renommée Hollowgirl (01/12/2026)
@@ -56,6 +58,15 @@ export default defineConfig({
         { label: 'Accueil', link: '/', attrs: { class: 'fc-accueil' } },
         { label: 'Fritecraft', autogenerate: { directory: 'fritecraft' } },
         { label: 'Rangs', autogenerate: { directory: 'rangs' } },
+        {
+          label: 'Talents',
+          items: [
+            { label: 'Présentation', link: '/talents/' },
+            { label: 'Combat', autogenerate: { directory: 'talents/combat' } },
+            { label: 'Récolte', autogenerate: { directory: 'talents/recolte' } },
+            { label: 'Artisanat', autogenerate: { directory: 'talents/artisanat' } },
+          ],
+        },
         { label: 'Aventures', autogenerate: { directory: 'aventures' } },
         { label: 'Lore', autogenerate: { directory: 'lore' } },
         { label: 'Adorations', autogenerate: { directory: 'adorations' } },

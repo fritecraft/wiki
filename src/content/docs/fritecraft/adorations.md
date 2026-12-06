@@ -66,7 +66,7 @@ Chaque divinité a ses talents favoris : ce sont eux qui profitent de votre ador
 ## À quoi servent les adorations
 
 - **Les rangs** : pour monter dans le [clergé](/rangs/presentation/), il faut atteindre un certain niveau dans au moins une adoration, et un certain total en additionnant les neuf.
-- **Les talents** : plus vous progressez auprès d'une divinité, plus ses [talents](/fritecraft/talents/) favoris gagnent de l'expérience vite (voir [les talents favoris](#les-talents-favoris)). Le détail des bonus niveau par niveau sera publié avant l'ouverture du serveur.
+- **Les talents** : plus vous progressez auprès d'une divinité, plus ses [talents](/talents/) favoris gagnent de l'expérience vite (voir [les talents favoris](#les-talents-favoris)). Le détail des bonus niveau par niveau sera publié avant l'ouverture du serveur.
 - **Les boutiques** : certains objets ne s'achètent qu'à partir d'un niveau d'adoration, comme l'épée en netherite chez Fritegirl (voir les [boutiques](/boutiques/)).
 
 ## Commandes

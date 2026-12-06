@@ -90,6 +90,7 @@ header.header {
 /* Chaque section est reconnue à ses liens (/armes/…), sans dépendre de l'ordre du menu. */
 .top-level > li:has(> details a[href^='/fritecraft/']) { --fc-ico: url('/theme/menu/fritecraft.png'); }
 .top-level > li:has(> details a[href^='/rangs/']) { --fc-ico: url('/theme/menu/rangs.png'); }
+.top-level > li:has(> details a[href^='/talents/']) { --fc-ico: url('/theme/menu/talents.png'); }
 .top-level > li:has(> details a[href^='/aventures/']) { --fc-ico: url('/theme/menu/aventures.png'); }
 .top-level > li:has(> details a[href^='/lore/']) { --fc-ico: url('/theme/menu/lore.png'); }
 .top-level > li:has(> details a[href^='/adorations/']) { --fc-ico: url('/theme/menu/adorations.png'); }

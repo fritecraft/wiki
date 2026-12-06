@@ -28,7 +28,7 @@ Un rang ne vous rend pas plus fort au combat : il apporte du <b>confort</b> (hom
 
 Chaque rang demande de réunir plusieurs conditions :
 
-- un <b>niveau total de talents</b> : la somme des niveaux de tous vos [talents](/fritecraft/talents/) ;
+- un <b>niveau total de talents</b> : la somme des niveaux de tous vos [talents](/talents/) ;
 - un <b>temps de jeu</b> minimum ;
 - à partir du Moine, une <b>adoration</b> arrivée à un certain niveau (n'importe laquelle des neuf : suivez votre divinité préférée) ; à partir du Diacre, s'ajoute un <b>total</b> pour les neuf adorations réunies (voir [Adorations](/fritecraft/adorations/)) ;
 - un <b>exploit</b> propre au rang (parcourir le monde, pêcher, vaincre un boss…) ;
