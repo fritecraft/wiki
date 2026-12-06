@@ -47,10 +47,26 @@ En gagnant de l'expérience, une adoration monte de niveau. Les dix premiers niv
 
 Après Illuminé, l'adoration continue de progresser : chaque niveau demande un peu plus d'expérience que le précédent.
 
+## Les talents favoris
+
+Chaque divinité a ses talents favoris : ce sont eux qui profitent de votre adoration.
+
+| Divinité | Talents favoris |
+| --- | --- |
+| [Fritegirl](/adorations/fritegirl/) | Alchimie, Herboristerie, Épées |
+| [Hamburgirl](/adorations/hamburgirl/) | Masses, Excavation, Réparation, Fonderie |
+| [Nuggetsgirl](/adorations/nuggetsgirl/) | Acrobaties, Herboristerie, Bûcheronnage |
+| [Soupegirl](/adorations/soupegirl/) | Haches, Alchimie, Réparation, Fonderie |
+| [Chocogirl](/adorations/chocogirl/) | Acrobaties, Archerie, Bûcheronnage |
+| [Candygirl](/adorations/candygirl/) | Acrobaties, Herboristerie, Lances |
+| [Sodagirl](/adorations/sodagirl/) | Alchimie, Pêche, Tridents |
+| [Flurrygirl](/adorations/flurrygirl/) | Excavation, Minage, Arbalètes |
+| [Hollowgirl](/adorations/hollowgirl/) | Aucun |
+
 ## À quoi servent les adorations
 
 - **Les rangs** : pour monter dans le [clergé](/rangs/presentation/), il faut atteindre un certain niveau dans au moins une adoration, et un certain total en additionnant les neuf.
-- **Les talents** : les adorations donnent des bonus aux [talents](/fritecraft/talents/) liés à chaque divinité. Leur détail est en cours de révision et sera publié avant l'ouverture du serveur.
+- **Les talents** : plus vous progressez auprès d'une divinité, plus ses [talents](/fritecraft/talents/) favoris gagnent de l'expérience vite (voir [les talents favoris](#les-talents-favoris)). Le détail des bonus niveau par niveau sera publié avant l'ouverture du serveur.
 - **Les boutiques** : certains objets ne s'achètent qu'à partir d'un niveau d'adoration, comme l'épée en netherite chez Fritegirl (voir les [boutiques](/boutiques/)).
 
 ## Commandes
