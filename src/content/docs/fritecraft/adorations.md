@@ -53,14 +53,14 @@ Chaque divinité a ses talents favoris : ce sont eux qui profitent de votre ador
 
 | Divinité | Talents favoris |
 | --- | --- |
-| [Fritegirl](/adorations/fritegirl/) | Alchimie, Herboristerie, Épées |
+| [Fritegirl](/adorations/fritegirl/) | Épées, Alchimie, Herboristerie |
 | [Hamburgirl](/adorations/hamburgirl/) | Masses, Excavation, Réparation, Fonderie |
-| [Nuggetsgirl](/adorations/nuggetsgirl/) | Acrobaties, Herboristerie, Bûcheronnage |
-| [Soupegirl](/adorations/soupegirl/) | Haches, Alchimie, Réparation, Fonderie |
-| [Chocogirl](/adorations/chocogirl/) | Acrobaties, Archerie, Bûcheronnage |
-| [Candygirl](/adorations/candygirl/) | Acrobaties, Herboristerie, Lances |
-| [Sodagirl](/adorations/sodagirl/) | Alchimie, Pêche, Tridents |
-| [Flurrygirl](/adorations/flurrygirl/) | Excavation, Minage, Arbalètes |
+| [Nuggetsgirl](/adorations/nuggetsgirl/) | Acrobaties, Herboristerie, Bûcheronnage, Excavation |
+| [Soupegirl](/adorations/soupegirl/) | Haches, Réparation, Fonderie, Minage |
+| [Chocogirl](/adorations/chocogirl/) | Archerie, Bûcheronnage, Herboristerie, Fonderie |
+| [Candygirl](/adorations/candygirl/) | Lances, Herboristerie, Excavation, Alchimie |
+| [Sodagirl](/adorations/sodagirl/) | Tridents, Pêche, Alchimie, Bûcheronnage |
+| [Flurrygirl](/adorations/flurrygirl/) | Arbalètes, Minage, Excavation, Fonderie |
 | [Hollowgirl](/adorations/hollowgirl/) | Aucun |
 
 ## À quoi servent les adorations
