@@ -742,8 +742,8 @@ def page_xp_combat():
     mobs = EXP['Experience_Values']['Combat']['Multiplier']
     lignes = []
     for k, v in mobs.items():
-        if k == 'Animals':
-            continue
+        if k == 'Animals' or v <= 0:
+            continue          # multiplicateur 0 : aucune expérience (villageois, golems, bonhomme de neige…)
         lignes.append((nom_mob(k), v * 10))
     lignes.sort(key=lambda t: (-t[1], ga.tri_cle(t[0])))
     out = ['---', 'title: "Expérience au combat"',

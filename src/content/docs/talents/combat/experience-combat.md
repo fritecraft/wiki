@@ -48,7 +48,6 @@ Les animaux d'élevage rapportent 10 XP par point de vie. Les créatures issues 
 | Cube de soufre | 20 |
 | Embourbé | 20 |
 | Endermite | 20 |
-| Golem de fer | 20 |
 | Ours blanc | 20 |
 | Piglin | 20 |
 | Pillard | 20 |
@@ -82,11 +81,9 @@ Les animaux d'élevage rapportent 10 XP par point de vie. Les créatures issues 
 | Enderman | 10 |
 | Gardien | 10 |
 | Ghast joyeux | 10 |
-| Golem de cuivre | 10 |
 | Lama | 10 |
 | Lama de marchand | 10 |
 | Lapin | 10 |
-| Marchand ambulant | 10 |
 | Mouton | 10 |
 | Mule | 10 |
 | Noyé | 10 |
@@ -97,12 +94,8 @@ Les animaux d'élevage rapportent 10 XP par point de vie. Les créatures issues 
 | Poulpe | 10 |
 | Renard | 10 |
 | Vache | 10 |
-| Villageois | 10 |
 | Wither | 10 |
 | Ghastling | 5 |
 | Allay | 2 |
 | Têtard | 2 |
 | Sorcière | 1 |
-| Golem de neige | 0 |
-| Mannequin | 0 |
-| Porte-armure | 0 |
