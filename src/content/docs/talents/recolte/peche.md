@@ -99,84 +99,84 @@ Chaque prise rapporte de l’expérience selon le poisson ; les trésors remont�
 
 | Prise | XP |
 | --- | ---: |
-| Poisson tropical | 10000 |
-| Poisson-globe | 2400 |
-| Saumon cru | 600 |
-| Morue crue | 100 |
-| Secousse (objet obtenu sur un monstre) | 50 |
+| Poisson tropical | 9000 |
+| Poisson-globe | 2160 |
+| Saumon cru | 540 |
+| Morue crue | 90 |
+| Secousse (objet obtenu sur un monstre) | 45 |
 
 ### Trésors de pêche
 
 | Objet | Quantité | Rareté | XP |
 | --- | ---: | --- | ---: |
-| Bottes en cuir | 1 | Commun | 200 |
-| Bottes en cuivre | 1 | Commun | 200 |
-| Casque en cuivre | 1 | Commun | 200 |
-| Chapeau en cuir | 1 | Commun | 200 |
-| Épée en bois | 1 | Commun | 200 |
-| Hache en bois | 1 | Commun | 200 |
-| Houe en bois | 1 | Commun | 200 |
-| Jambières en cuivre | 1 | Commun | 200 |
-| Lapis-lazuli | 20 | Commun | 200 |
-| Pantalon en cuir | 1 | Commun | 200 |
-| Pelle en bois | 1 | Commun | 200 |
-| Pioche en bois | 1 | Commun | 200 |
-| Plastron en cuivre | 1 | Commun | 200 |
-| Tunique en cuir | 1 | Commun | 200 |
-| Bottes en or | 1 | Peu commun | 200 |
-| Casque en or | 1 | Peu commun | 200 |
-| Épée en cuivre | 1 | Peu commun | 200 |
-| Épée en or | 1 | Peu commun | 200 |
-| Épée en pierre | 1 | Peu commun | 200 |
-| Hache en cuivre | 1 | Peu commun | 200 |
-| Hache en or | 1 | Peu commun | 200 |
-| Hache en pierre | 1 | Peu commun | 200 |
-| Houe en cuivre | 1 | Peu commun | 200 |
-| Houe en or | 1 | Peu commun | 200 |
-| Houe en pierre | 1 | Peu commun | 200 |
-| Jambières en or | 1 | Peu commun | 200 |
-| Lingot d'or | 5 | Peu commun | 200 |
-| Lingot de fer | 5 | Peu commun | 200 |
-| Pelle en cuivre | 1 | Peu commun | 200 |
-| Pelle en or | 1 | Peu commun | 200 |
-| Pelle en pierre | 1 | Peu commun | 200 |
-| Pioche en cuivre | 1 | Peu commun | 200 |
-| Pioche en or | 1 | Peu commun | 200 |
-| Pioche en pierre | 1 | Peu commun | 200 |
-| Plastron en or | 1 | Peu commun | 200 |
-| Arc | 1 | Rare | 200 |
-| Bâton de Blaze | 1 | Rare | 200 |
-| Épée en fer | 1 | Rare | 200 |
-| Étiquette | 1 | Rare | 200 |
-| Hache en fer | 1 | Rare | 200 |
-| Houe en fer | 1 | Rare | 200 |
-| Pelle en fer | 1 | Rare | 200 |
-| Perle de l'Ender | 1 | Rare | 200 |
-| Pioche en fer | 1 | Rare | 200 |
-| Bottes en fer | 1 | Épique | 200 |
-| Casque en fer | 1 | Épique | 200 |
-| Diamant | 5 | Épique | 200 |
-| Jambières en fer | 1 | Épique | 200 |
-| Larme de Ghast | 1 | Épique | 200 |
-| Plastron en fer | 1 | Épique | 200 |
-| Bottes en diamant | 1 | Légendaire | 200 |
-| Casque en diamant | 1 | Légendaire | 200 |
-| Coquille de nautile | 1 | Légendaire | 200 |
-| Épée en diamant | 1 | Légendaire | 200 |
-| Fragments de netherite | 1 | Légendaire | 400 |
-| Hache en diamant | 1 | Légendaire | 200 |
-| Houe en diamant | 1 | Légendaire | 200 |
-| Jambières en diamant | 1 | Légendaire | 200 |
-| Livre enchanté | 1 | Légendaire | 400 |
-| Pelle en diamant | 1 | Légendaire | 200 |
-| Pioche en diamant | 1 | Légendaire | 200 |
-| Plastron en diamant | 1 | Légendaire | 200 |
-| Bottes en netherite | 1 | Mythique | 200 |
-| Casque en netherite | 1 | Mythique | 200 |
-| Épée en netherite | 1 | Mythique | 200 |
-| Hache en netherite | 1 | Mythique | 200 |
-| Houe en netherite | 1 | Mythique | 200 |
-| Jambières en netherite | 1 | Mythique | 200 |
-| Pelle en netherite | 1 | Mythique | 200 |
-| Pioche en netherite | 1 | Mythique | 200 |
-| Plastron en netherite | 1 | Mythique | 200 |
+| Bottes en cuir | 1 | Commun | 180 |
+| Bottes en cuivre | 1 | Commun | 180 |
+| Casque en cuivre | 1 | Commun | 180 |
+| Chapeau en cuir | 1 | Commun | 180 |
+| Épée en bois | 1 | Commun | 180 |
+| Hache en bois | 1 | Commun | 180 |
+| Houe en bois | 1 | Commun | 180 |
+| Jambières en cuivre | 1 | Commun | 180 |
+| Lapis-lazuli | 20 | Commun | 180 |
+| Pantalon en cuir | 1 | Commun | 180 |
+| Pelle en bois | 1 | Commun | 180 |
+| Pioche en bois | 1 | Commun | 180 |
+| Plastron en cuivre | 1 | Commun | 180 |
+| Tunique en cuir | 1 | Commun | 180 |
+| Bottes en or | 1 | Peu commun | 180 |
+| Casque en or | 1 | Peu commun | 180 |
+| Épée en cuivre | 1 | Peu commun | 180 |
+| Épée en or | 1 | Peu commun | 180 |
+| Épée en pierre | 1 | Peu commun | 180 |
+| Hache en cuivre | 1 | Peu commun | 180 |
+| Hache en or | 1 | Peu commun | 180 |
+| Hache en pierre | 1 | Peu commun | 180 |
+| Houe en cuivre | 1 | Peu commun | 180 |
+| Houe en or | 1 | Peu commun | 180 |
+| Houe en pierre | 1 | Peu commun | 180 |
+| Jambières en or | 1 | Peu commun | 180 |
+| Lingot d'or | 5 | Peu commun | 180 |
+| Lingot de fer | 5 | Peu commun | 180 |
+| Pelle en cuivre | 1 | Peu commun | 180 |
+| Pelle en or | 1 | Peu commun | 180 |
+| Pelle en pierre | 1 | Peu commun | 180 |
+| Pioche en cuivre | 1 | Peu commun | 180 |
+| Pioche en or | 1 | Peu commun | 180 |
+| Pioche en pierre | 1 | Peu commun | 180 |
+| Plastron en or | 1 | Peu commun | 180 |
+| Arc | 1 | Rare | 180 |
+| Bâton de Blaze | 1 | Rare | 180 |
+| Épée en fer | 1 | Rare | 180 |
+| Étiquette | 1 | Rare | 180 |
+| Hache en fer | 1 | Rare | 180 |
+| Houe en fer | 1 | Rare | 180 |
+| Pelle en fer | 1 | Rare | 180 |
+| Perle de l'Ender | 1 | Rare | 180 |
+| Pioche en fer | 1 | Rare | 180 |
+| Bottes en fer | 1 | Épique | 180 |
+| Casque en fer | 1 | Épique | 180 |
+| Diamant | 5 | Épique | 180 |
+| Jambières en fer | 1 | Épique | 180 |
+| Larme de Ghast | 1 | Épique | 180 |
+| Plastron en fer | 1 | Épique | 180 |
+| Bottes en diamant | 1 | Légendaire | 180 |
+| Casque en diamant | 1 | Légendaire | 180 |
+| Coquille de nautile | 1 | Légendaire | 180 |
+| Épée en diamant | 1 | Légendaire | 180 |
+| Fragments de netherite | 1 | Légendaire | 360 |
+| Hache en diamant | 1 | Légendaire | 180 |
+| Houe en diamant | 1 | Légendaire | 180 |
+| Jambières en diamant | 1 | Légendaire | 180 |
+| Livre enchanté | 1 | Légendaire | 360 |
+| Pelle en diamant | 1 | Légendaire | 180 |
+| Pioche en diamant | 1 | Légendaire | 180 |
+| Plastron en diamant | 1 | Légendaire | 180 |
+| Bottes en netherite | 1 | Mythique | 180 |
+| Casque en netherite | 1 | Mythique | 180 |
+| Épée en netherite | 1 | Mythique | 180 |
+| Hache en netherite | 1 | Mythique | 180 |
+| Houe en netherite | 1 | Mythique | 180 |
+| Jambières en netherite | 1 | Mythique | 180 |
+| Pelle en netherite | 1 | Mythique | 180 |
+| Pioche en netherite | 1 | Mythique | 180 |
+| Plastron en netherite | 1 | Mythique | 180 |

@@ -42,8 +42,8 @@ L’expérience gagnée est proportionnelle aux dégâts évités ou subis :
 
 | Action | XP par point de dégât |
 | --- | ---: |
-| Roulade | 600 |
-| Chute (sans roulade, sans mourir) | 600 |
-| Esquive en combat | 800 |
+| Roulade | 240 |
+| Chute (sans roulade, sans mourir) | 240 |
+| Esquive en combat | 320 |
 
 Des bottes enchantées de Chute amortie multiplient l'expérience de chute par 2.

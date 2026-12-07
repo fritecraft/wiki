@@ -53,7 +53,7 @@ Chances de garder les enchantements de l’objet réparé, et de les voir diminu
 
 ## Expérience
 
-Expérience gagnée = part de solidité rendue (de 0 à 1) × 1000 × coefficient du matériau × coefficient de l’objet (de 0,16 à 8 selon l’objet : plus l’objet est conséquent, plus il rapporte). Pour une réparation complète d’une pioche en fer : 2500 XP.
+Expérience gagnée = part de solidité rendue (de 0 à 1) × 3500 × coefficient du matériau × coefficient de l’objet (de 0,16 à 8 selon l’objet : plus l’objet est conséquent, plus il rapporte). Pour une réparation complète d’une pioche en fer : 8750 XP.
 
 | Matériau | Coefficient |
 | --- | ---: |

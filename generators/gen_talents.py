@@ -597,15 +597,16 @@ PROG = {'epees': prog_epees, 'haches': prog_haches, 'masses': prog_masses, 'lanc
 
 
 # ---------------------------------------------------------------- tableaux d'expérience
-def tab_tresors(section, cle_niveau='Level_Requirement'):
+def tab_tresors(section, cle_niveau='Level_Requirement', talent=None):
+    m = mult_xp(talent or section)
     lignes = []
     for ident, v in TREASURES[section].items():
         niv = v[cle_niveau]['Standard_Mode']
-        lignes.append((niv, ga.tri_cle(nom_bloc(ident)), nom_bloc(ident), v['Amount'], v['Drop_Chance'], v['XP'],
+        lignes.append((niv, ga.tri_cle(nom_bloc(ident)), nom_bloc(ident), v['Amount'], v['Drop_Chance'], v['XP'] * m,
                        ', '.join(sorted((nom_bloc(b) for b in v['Drops_From']), key=ga.tri_cle))))
     lignes.sort()
     return tableau(['Trouvaille', 'Quantité', 'Niveau requis', 'Chance (%)', 'XP', 'Trouvée dans'],
-                   [[n, a, niv, fmt(ch), xp, d] for niv, _, n, a, ch, xp, d in lignes], droite=(1, 2, 3, 4))
+                   [[n, a, niv, fmt(ch), fmt(xp), d] for niv, _, n, a, ch, xp, d in lignes], droite=(1, 2, 3, 4))
 
 
 def tab_tresors_peche():
@@ -614,10 +615,10 @@ def tab_tresors_peche():
     ordre = list(rar_nom)
     lignes = []
     for ident, v in FISHING['Fishing'].items():
-        lignes.append((ordre.index(v['Rarity']), ga.tri_cle(nom_bloc(ident)), nom_bloc(ident), v['Amount'], v['XP'],
-                       rar_nom[v['Rarity']]))
+        lignes.append((ordre.index(v['Rarity']), ga.tri_cle(nom_bloc(ident)), nom_bloc(ident), v['Amount'],
+                       v['XP'] * mult_xp('Fishing'), rar_nom[v['Rarity']]))
     lignes.sort()
-    return tableau(['Objet', 'Quantité', 'Rareté', 'XP'], [[n, a, r, xp] for _, _, n, a, xp, r in lignes], droite=(1, 3))
+    return tableau(['Objet', 'Quantité', 'Rareté', 'XP'], [[n, a, r, fmt(xp)] for _, _, n, a, xp, r in lignes], droite=(1, 3))
 
 
 def xp_section(slug):
@@ -636,11 +637,15 @@ def xp_section(slug):
                     'La chance est celle de chaque bloc cassé.', tab_tresors('Excavation')]
         if slug == 'herboristerie':
             out += ["### Trouvailles de la Chance d'Hylian",
-                    'Objets trouvés en coupant l’herbe, les fleurs ou les buissons.', tab_tresors('Hylian_Luck')]
+                    'Objets trouvés en coupant l’herbe, les fleurs ou les buissons.', tab_tresors('Hylian_Luck', talent='Herbalism')]
     elif slug == 'fonderie':
         out.append("Fonderie est un talent dérivé : l'expérience gagnée en cuisant est répartie à parts égales entre "
                    '**Minage** et **Réparation**. Voici l’expérience rapportée par chaque cuisson (par objet cuit) :')
-        out.append(tab_xp_blocs('Smelting', 'Objet cuit'))
+        mm, mr = mult_xp('Mining'), mult_xp('Repair')
+        sm = sorted(((k, v) for k, v in EV['Smelting'].items() if isinstance(v, (int, float)) and v > 0),
+                    key=lambda kv: (-kv[1], ga.tri_cle(nom_bloc(kv[0]))))
+        out.append(tableau(['Objet cuit', 'XP Minage', 'XP Réparation'],
+                           [[nom_bloc(k), fmt(v / 2 * mm), fmt(v / 2 * mr)] for k, v in sm], droite=(1, 2)))
     elif slug == 'recyclage':
         out.append("Recyclage est un talent dérivé : il n'a pas d'expérience propre. Son niveau est la moyenne de vos "
                    'niveaux de **Réparation** et de **Pêche**.')
@@ -674,14 +679,13 @@ def xp_section(slug):
                             ['Esquive en combat', fmt(a['Dodge'] * m)]], droite=(1,)))
         out.append(f"Des bottes enchantées de Chute amortie multiplient l'expérience de chute par {fmt(a['FeatherFall_Multiplier'])}.")
     else:  # talents de combat
-        out.append('Chaque coup qui touche une créature rapporte de l’expérience : **points de vie enlevés × '
-                   'multiplicateur de la créature × 10**. Le détail par créature est sur la page '
+        out.append('Chaque coup qui touche une créature rapporte de l’expérience : **points de vie enlevés × XP par '
+                   'point de vie de la créature**. Le détail par créature est sur la page '
                    '[Expérience au combat](/talents/combat/experience-combat/).')
         if slug == 'archerie':
             out.append(f"Pour l'archerie, l'expérience augmente aussi avec la distance de tir ({fmt(EV['Archery']['Distance_Multiplier'] * 100)} % "
                        'par bloc de distance).')
-        out.append('Les créatures issues d’un générateur de monstres, d’un œuf de ponte ou d’un portail du Nether ne '
-                   'rapportent aucune expérience.')
+        out.append('Les créatures issues d’un œuf de poule ou d’un portail du Nether ne rapportent aucune expérience.')
     return '\n\n'.join(out)
 
 
@@ -744,7 +748,7 @@ def page_xp_combat():
     for k, v in mobs.items():
         if k == 'Animals' or v <= 0:
             continue          # multiplicateur 0 : aucune expérience (villageois, golems, bonhomme de neige…)
-        lignes.append((nom_mob(k), v * 10))
+        lignes.append((nom_mob(k), v * 10 * mult_xp('Swords')))
     lignes.sort(key=lambda t: (-t[1], ga.tri_cle(t[0])))
     out = ['---', 'title: "Expérience au combat"',
            'description: "Combien d\'expérience rapporte chaque créature pour les talents de combat : épées, haches, masses, lances, tridents, archerie et arbalètes."',
@@ -754,12 +758,13 @@ def page_xp_combat():
            '[Masses](/talents/combat/masses/), [Lances](/talents/combat/lances/), [Tridents](/talents/combat/tridents/), '
            '[Archerie](/talents/combat/archerie/) et [Arbalètes](/talents/combat/arbaletes/)) gagnent leur expérience de la '
            'même façon : chaque coup qui touche une créature rapporte',
-           '', '> **points de vie enlevés × multiplicateur de la créature × 10**', '',
-           "Les points de vie enlevés ne dépassent jamais la vie restante de la créature. Un zombie (multiplicateur 2) vous "
-           'rapporte donc 20 XP par point de vie : le tuer, avec ses 20 points de vie, rapporte 400 XP dans le talent de '
-           "l'arme utilisée.", '',
-           f"Les animaux d'élevage rapportent {fmt(mobs['Animals'] * 10)} XP par point de vie. Les créatures issues d'un "
-           "générateur de monstres, d'un œuf de ponte ou d'un portail du Nether ne rapportent aucune expérience.", '',
+           '', '> **points de vie enlevés × XP par point de vie de la créature**', '',
+           "Les points de vie enlevés ne dépassent jamais la vie restante de la créature. Un zombie rapporte "
+           f"{fmt(mobs['Zombie'] * 10 * mult_xp('Swords'))} XP par point de vie : le tuer, avec ses 20 points de vie, rapporte "
+           f"{fmt(20 * mobs['Zombie'] * 10 * mult_xp('Swords'))} XP dans le talent de l'arme utilisée.", '',
+           f"Les animaux d'élevage rapportent {fmt(mobs['Animals'] * 10 * mult_xp('Swords'))} XP par point de vie. Les créatures "
+           "issues d'un œuf de poule ou d'un portail du Nether ne rapportent aucune expérience ; celles des générateurs "
+           "de monstres (spawners) en rapportent.", '',
            '## Expérience par point de vie', '',
            tableau(['Créature', 'XP par point de vie'], [[n, fmt(x)] for n, x in lignes], droite=(1,)), '']
     return '\n'.join(out)
@@ -813,7 +818,7 @@ Pour passer du niveau N au niveau N+1, il faut {fr(f['base'] * 10 + f['multiplie
 
 {tableau(['Niveau atteint', 'XP pour passer au niveau', 'XP total depuis le début'], rows, droite=(0, 1, 2))}
 
-L'expérience gagnée par action est détaillée sur la page de chaque talent. Les actions bénéficient des bonus de vos [adorations](/fritecraft/adorations/#les-talents-favoris) : jusqu'à ×3 pour les talents favoris d'une divinité.
+L'expérience gagnée par action est détaillée sur la page de chaque talent. Pour éviter les fermes abusives, l'XP diminue progressivement (jusqu'à 5 % de sa valeur) quand vous en gagnez beaucoup dans un même talent en 10 minutes ; elle revient à la normale dès que le rythme baisse. Les fermes automatiques ne rapportent rien : seules vos propres actions comptent. Les actions bénéficient des bonus de vos [adorations](/fritecraft/adorations/#les-talents-favoris) : jusqu'à ×3 pour les talents favoris d'une divinité.
 
 ## Compétences actives
 

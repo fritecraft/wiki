@@ -59,7 +59,7 @@ Pour passer du niveau N au niveau N+1, il faut 11 300 points d'expérience (XP
 | 90 | 189 300 | 9 027 000 |
 | 100 | 209 300 | 11 030 000 |
 
-L'expérience gagnée par action est détaillée sur la page de chaque talent. Les actions bénéficient des bonus de vos [adorations](/fritecraft/adorations/#les-talents-favoris) : jusqu'à ×3 pour les talents favoris d'une divinité.
+L'expérience gagnée par action est détaillée sur la page de chaque talent. Pour éviter les fermes abusives, l'XP diminue progressivement (jusqu'à 5 % de sa valeur) quand vous en gagnez beaucoup dans un même talent en 10 minutes ; elle revient à la normale dès que le rythme baisse. Les fermes automatiques ne rapportent rien : seules vos propres actions comptent. Les actions bénéficient des bonus de vos [adorations](/fritecraft/adorations/#les-talents-favoris) : jusqu'à ×3 pour les talents favoris d'une divinité.
 
 ## Compétences actives
 

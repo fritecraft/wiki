@@ -66,6 +66,6 @@ Tous les 10 niveaux, vos coups font un peu plus de dégâts **contre les joueurs
 
 ## Expérience
 
-Chaque coup qui touche une créature rapporte de l’expérience : **points de vie enlevés × multiplicateur de la créature × 10**. Le détail par créature est sur la page [Expérience au combat](/talents/combat/experience-combat/).
+Chaque coup qui touche une créature rapporte de l’expérience : **points de vie enlevés × XP par point de vie de la créature**. Le détail par créature est sur la page [Expérience au combat](/talents/combat/experience-combat/).
 
-Les créatures issues d’un générateur de monstres, d’un œuf de ponte ou d’un portail du Nether ne rapportent aucune expérience.
+Les créatures issues d’un œuf de poule ou d’un portail du Nether ne rapportent aucune expérience.

@@ -67,22 +67,22 @@ Chaque bloc cassé rapporte l'expérience indiquée dans Excavation (la plupart 
 
 | Bloc | XP |
 | --- | ---: |
-| Racines de palétuvier boueuses | 90 |
-| Boue | 80 |
-| <img class="shop-ico" src="/boutiques/icones/rooted_dirt.png" alt="" width="32" height="32" loading="lazy"> Terre racineuse | 60 |
-| <img class="shop-ico" src="/boutiques/icones/clay.png" alt="" width="32" height="32" loading="lazy"> Argile | 40 |
-| Bloc d'herbe | 40 |
-| Bloc de neige | 40 |
-| <img class="shop-ico" src="/boutiques/icones/gravel.png" alt="" width="32" height="32" loading="lazy"> Gravier | 40 |
-| <img class="shop-ico" src="/boutiques/icones/mycelium.png" alt="" width="32" height="32" loading="lazy"> Mycélium | 40 |
-| <img class="shop-ico" src="/boutiques/icones/podzol.png" alt="" width="32" height="32" loading="lazy"> Podzol | 40 |
-| <img class="shop-ico" src="/boutiques/icones/sand.png" alt="" width="32" height="32" loading="lazy"> Sable | 40 |
-| Sable des âmes | 40 |
-| <img class="shop-ico" src="/boutiques/icones/red_sand.png" alt="" width="32" height="32" loading="lazy"> Sable rouge | 40 |
-| <img class="shop-ico" src="/boutiques/icones/dirt.png" alt="" width="32" height="32" loading="lazy"> Terre | 40 |
-| Terre des âmes | 40 |
-| <img class="shop-ico" src="/boutiques/icones/coarse_dirt.png" alt="" width="32" height="32" loading="lazy"> Terre stérile | 40 |
-| Neige | 20 |
+| Racines de palétuvier boueuses | 16,5 |
+| Boue | 13,75 |
+| <img class="shop-ico" src="/boutiques/icones/rooted_dirt.png" alt="" width="32" height="32" loading="lazy"> Terre racineuse | 11 |
+| <img class="shop-ico" src="/boutiques/icones/clay.png" alt="" width="32" height="32" loading="lazy"> Argile | 6,6 |
+| Bloc d'herbe | 6,6 |
+| Bloc de neige | 6,6 |
+| <img class="shop-ico" src="/boutiques/icones/gravel.png" alt="" width="32" height="32" loading="lazy"> Gravier | 6,6 |
+| <img class="shop-ico" src="/boutiques/icones/mycelium.png" alt="" width="32" height="32" loading="lazy"> Mycélium | 6,6 |
+| <img class="shop-ico" src="/boutiques/icones/podzol.png" alt="" width="32" height="32" loading="lazy"> Podzol | 6,6 |
+| <img class="shop-ico" src="/boutiques/icones/sand.png" alt="" width="32" height="32" loading="lazy"> Sable | 6,6 |
+| Sable des âmes | 6,6 |
+| <img class="shop-ico" src="/boutiques/icones/red_sand.png" alt="" width="32" height="32" loading="lazy"> Sable rouge | 6,6 |
+| <img class="shop-ico" src="/boutiques/icones/dirt.png" alt="" width="32" height="32" loading="lazy"> Terre | 6,6 |
+| Terre des âmes | 6,6 |
+| <img class="shop-ico" src="/boutiques/icones/coarse_dirt.png" alt="" width="32" height="32" loading="lazy"> Terre stérile | 6,6 |
+| Neige | 3,3 |
 
 ### Trésors
 
@@ -90,31 +90,31 @@ Les trésors se trouvent en creusant certains blocs, à partir d’un niveau don
 
 | Trouvaille | Quantité | Niveau requis | Chance (%) | XP | Trouvée dans |
 | --- | ---: | ---: | ---: | ---: | --- |
-| Bâton | 2 | 1 | 2 | 50 | Boue, Racines de palétuvier boueuses |
-| Plume | 3 | 5 | 1 | 100 | Boue |
-| Poudre lumineuse | 1 | 5 | 5 | 80 | Bloc d'herbe, Mycélium, Podzol, Sable, Sable rouge, Terre, Terre stérile |
-| Longue-vue | 1 | 7 | 0,1 | 500 | Boue, Terre |
-| Pomme de terre | 1 | 10 | 3 | 50 | Boue, Terre |
-| Poudre à canon | 1 | 10 | 10 | 30 | Gravier |
-| Boule de slime | 1 | 15 | 5 | 100 | Argile |
-| Os | 1 | 20 | 10 | 30 | Boue, Gravier |
-| Disque de musique | 1 | 25 | 0,01 | 3000 | Argile, Bloc d'herbe, Gravier, Mycélium, Podzol, Sable, Sable des âmes, Sable rouge, Terre, Terre des âmes, Terre stérile |
-| Disque de musique | 1 | 25 | 0,05 | 3000 | Argile, Bloc d'herbe, Gravier, Mycélium, Podzol, Sable, Sable des âmes, Sable rouge, Terre, Terre des âmes, Terre stérile |
-| Disque de musique | 1 | 25 | 0,05 | 3000 | Argile, Bloc d'herbe, Gravier, Mycélium, Podzol, Sable, Sable des âmes, Sable rouge, Terre, Terre des âmes, Terre stérile |
-| Étiquette | 1 | 25 | 0,05 | 3000 | Argile, Bloc d'herbe, Gravier, Mycélium, Podzol, Sable, Sable des âmes, Sable rouge, Terre, Terre des âmes, Terre stérile |
-| Ficelle | 1 | 25 | 5 | 200 | Argile |
-| Oeuf | 1 | 25 | 1 | 100 | Bloc d'herbe |
-| Pomme | 1 | 25 | 0,1 | 100 | Bloc d'herbe, Mycélium |
-| Diamant | 1 | 35 | 0,13 | 1000 | Argile, Bloc d'herbe, Boue, Gravier, Mycélium, Podzol, Sable, Sable des âmes, Sable rouge, Terre, Terre des âmes, Terre stérile |
-| Fèves de cacao | 1 | 35 | 1,33 | 100 | Bloc d'herbe, Boue, Mycélium, Podzol, Terre, Terre stérile |
-| Trident | 1 | 40 | 0,02 | 100 | Argile, Boue, Racines de palétuvier boueuses |
-| Champignon brun | 1 | 50 | 0,5 | 80 | Bloc d'herbe, Boue, Mycélium, Podzol, Terre, Terre stérile |
-| Champignon rouge | 1 | 50 | 0,5 | 80 | Bloc d'herbe, Boue, Mycélium, Podzol, Terre, Terre stérile |
-| Montre | 1 | 50 | 0,1 | 100 | Argile |
-| Seau | 1 | 50 | 0,1 | 100 | Argile |
-| Sable des âmes | 1 | 65 | 0,5 | 80 | Sable, Sable rouge |
-| Gâteau | 1 | 75 | 0,05 | 3000 | Argile, Bloc d'herbe, Gravier, Mycélium, Podzol, Sable, Sable des âmes, Sable rouge, Terre, Terre des âmes, Terre stérile |
-| Toile d'araignée | 1 | 75 | 5 | 150 | Argile |
-| Netherrack | 1 | 85 | 0,5 | 30 | Gravier |
-| Quartz du Nether | 1 | 85 | 0,5 | 100 | Bloc d'herbe, Gravier, Mycélium, Podzol, Sable, Sable des âmes, Sable rouge, Terre, Terre des âmes, Terre stérile |
-| Coeur de la mer | 1 | 90 | 0,01 | 9999 | Boue |
+| Bâton | 2 | 1 | 2 | 27,5 | Boue, Racines de palétuvier boueuses |
+| Plume | 3 | 5 | 1 | 55 | Boue |
+| Poudre lumineuse | 1 | 5 | 5 | 44 | Bloc d'herbe, Mycélium, Podzol, Sable, Sable rouge, Terre, Terre stérile |
+| Longue-vue | 1 | 7 | 0,1 | 275 | Boue, Terre |
+| Pomme de terre | 1 | 10 | 3 | 27,5 | Boue, Terre |
+| Poudre à canon | 1 | 10 | 10 | 16,5 | Gravier |
+| Boule de slime | 1 | 15 | 5 | 55 | Argile |
+| Os | 1 | 20 | 10 | 16,5 | Boue, Gravier |
+| Disque de musique | 1 | 25 | 0,01 | 1650 | Argile, Bloc d'herbe, Gravier, Mycélium, Podzol, Sable, Sable des âmes, Sable rouge, Terre, Terre des âmes, Terre stérile |
+| Disque de musique | 1 | 25 | 0,05 | 1650 | Argile, Bloc d'herbe, Gravier, Mycélium, Podzol, Sable, Sable des âmes, Sable rouge, Terre, Terre des âmes, Terre stérile |
+| Disque de musique | 1 | 25 | 0,05 | 1650 | Argile, Bloc d'herbe, Gravier, Mycélium, Podzol, Sable, Sable des âmes, Sable rouge, Terre, Terre des âmes, Terre stérile |
+| Étiquette | 1 | 25 | 0,05 | 1650 | Argile, Bloc d'herbe, Gravier, Mycélium, Podzol, Sable, Sable des âmes, Sable rouge, Terre, Terre des âmes, Terre stérile |
+| Ficelle | 1 | 25 | 5 | 110 | Argile |
+| Oeuf | 1 | 25 | 1 | 55 | Bloc d'herbe |
+| Pomme | 1 | 25 | 0,1 | 55 | Bloc d'herbe, Mycélium |
+| Diamant | 1 | 35 | 0,13 | 550 | Argile, Bloc d'herbe, Boue, Gravier, Mycélium, Podzol, Sable, Sable des âmes, Sable rouge, Terre, Terre des âmes, Terre stérile |
+| Fèves de cacao | 1 | 35 | 1,33 | 55 | Bloc d'herbe, Boue, Mycélium, Podzol, Terre, Terre stérile |
+| Trident | 1 | 40 | 0,02 | 55 | Argile, Boue, Racines de palétuvier boueuses |
+| Champignon brun | 1 | 50 | 0,5 | 44 | Bloc d'herbe, Boue, Mycélium, Podzol, Terre, Terre stérile |
+| Champignon rouge | 1 | 50 | 0,5 | 44 | Bloc d'herbe, Boue, Mycélium, Podzol, Terre, Terre stérile |
+| Montre | 1 | 50 | 0,1 | 55 | Argile |
+| Seau | 1 | 50 | 0,1 | 55 | Argile |
+| Sable des âmes | 1 | 65 | 0,5 | 44 | Sable, Sable rouge |
+| Gâteau | 1 | 75 | 0,05 | 1650 | Argile, Bloc d'herbe, Gravier, Mycélium, Podzol, Sable, Sable des âmes, Sable rouge, Terre, Terre des âmes, Terre stérile |
+| Toile d'araignée | 1 | 75 | 5 | 82,5 | Argile |
+| Netherrack | 1 | 85 | 0,5 | 16,5 | Gravier |
+| Quartz du Nether | 1 | 85 | 0,5 | 55 | Bloc d'herbe, Gravier, Mycélium, Podzol, Sable, Sable des âmes, Sable rouge, Terre, Terre des âmes, Terre stérile |
+| Coeur de la mer | 1 | 90 | 0,01 | 5499,45 | Boue |

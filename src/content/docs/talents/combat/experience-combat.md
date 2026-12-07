@@ -9,93 +9,93 @@ sidebar:
 
 Les sept talents d'armes ([Épées](/talents/combat/epees/), [Haches](/talents/combat/haches/), [Masses](/talents/combat/masses/), [Lances](/talents/combat/lances/), [Tridents](/talents/combat/tridents/), [Archerie](/talents/combat/archerie/) et [Arbalètes](/talents/combat/arbaletes/)) gagnent leur expérience de la même façon : chaque coup qui touche une créature rapporte
 
-> **points de vie enlevés × multiplicateur de la créature × 10**
+> **points de vie enlevés × XP par point de vie de la créature**
 
-Les points de vie enlevés ne dépassent jamais la vie restante de la créature. Un zombie (multiplicateur 2) vous rapporte donc 20 XP par point de vie : le tuer, avec ses 20 points de vie, rapporte 400 XP dans le talent de l'arme utilisée.
+Les points de vie enlevés ne dépassent jamais la vie restante de la créature. Un zombie rapporte 9 XP par point de vie : le tuer, avec ses 20 points de vie, rapporte 180 XP dans le talent de l'arme utilisée.
 
-Les animaux d'élevage rapportent 10 XP par point de vie. Les créatures issues d'un générateur de monstres, d'un œuf de ponte ou d'un portail du Nether ne rapportent aucune expérience.
+Les animaux d'élevage rapportent 4,5 XP par point de vie. Les créatures issues d'un œuf de poule ou d'un portail du Nether ne rapportent aucune expérience ; celles des générateurs de monstres (spawners) en rapportent.
 
 ## Expérience par point de vie
 
 | Créature | XP par point de vie |
 | --- | ---: |
-| Warden | 60 |
-| Piglin barbare | 45 |
-| Breeze | 40 |
-| Creeper | 40 |
-| Géant | 40 |
-| Grand gardien | 40 |
-| Hoglin | 40 |
-| Phantom | 40 |
-| Ravageur | 40 |
-| Wither squelette | 40 |
-| Araignée venimeuse | 30 |
-| Blaze | 30 |
-| Évocateur | 30 |
-| Ghast | 30 |
-| Illusionniste | 30 |
-| Momifié | 30 |
-| Piglin zombifié | 30 |
-| Piglin zombifié | 30 |
-| Poisson d'argent | 30 |
-| Squelette | 30 |
-| Vindicateur | 30 |
-| Zombie pigman | 30 |
-| Desséché | 25 |
-| Zoglin | 25 |
-| Araignée | 20 |
-| Cube de magma | 20 |
-| Cube de soufre | 20 |
-| Embourbé | 20 |
-| Endermite | 20 |
-| Ours blanc | 20 |
-| Piglin | 20 |
-| Pillard | 20 |
-| Shulker | 20 |
-| Slime | 20 |
-| Vagabond | 20 |
-| Zombie | 20 |
-| Zombie-villageois | 20 |
-| Axolotl | 17,5 |
-| Grenouille | 17 |
-| Abeille | 15 |
-| Chèvre | 15 |
-| Poulpe luisant | 15 |
-| Dauphin | 13 |
-| Dromadaire momifié | 12,5 |
-| Arpenteur | 12 |
-| Cheval-zombie | 12 |
-| Dromadaire | 12 |
-| Mooshroom | 12 |
-| Renifleur | 11 |
-| Snifflet | 11 |
-| Tatou | 11 |
-| Tortue | 11 |
-| Âne | 10 |
-| Chat | 10 |
-| Chauve-souris | 10 |
-| Cheval | 10 |
-| Cheval-squelette | 10 |
-| Cochon | 10 |
-| Ender Dragon | 10 |
-| Enderman | 10 |
-| Gardien | 10 |
-| Ghast joyeux | 10 |
-| Lama | 10 |
-| Lama de marchand | 10 |
-| Lapin | 10 |
-| Mouton | 10 |
-| Mule | 10 |
-| Noyé | 10 |
-| Ocelot | 10 |
-| Panda | 10 |
-| Perroquet | 10 |
-| Poule | 10 |
-| Poulpe | 10 |
-| Renard | 10 |
-| Vache | 10 |
-| Wither | 10 |
-| Ghastling | 5 |
-| Allay | 2 |
-| Têtard | 2 |
-| Sorcière | 1 |
+| Warden | 27 |
+| Piglin barbare | 20,25 |
+| Breeze | 18 |
+| Creeper | 18 |
+| Géant | 18 |
+| Grand gardien | 18 |
+| Hoglin | 18 |
+| Phantom | 18 |
+| Ravageur | 18 |
+| Wither squelette | 18 |
+| Araignée venimeuse | 13,5 |
+| Blaze | 13,5 |
+| Ender Dragon | 13,5 |
+| Évocateur | 13,5 |
+| Ghast | 13,5 |
+| Illusionniste | 13,5 |
+| Momifié | 13,5 |
+| Piglin zombifié | 13,5 |
+| Piglin zombifié | 13,5 |
+| Poisson d'argent | 13,5 |
+| Squelette | 13,5 |
+| Vindicateur | 13,5 |
+| Wither | 13,5 |
+| Zombie pigman | 13,5 |
+| Desséché | 11,25 |
+| Zoglin | 11,25 |
+| Araignée | 9 |
+| Cube de magma | 9 |
+| Cube de soufre | 9 |
+| Embourbé | 9 |
+| Endermite | 9 |
+| Ours blanc | 9 |
+| Piglin | 9 |
+| Pillard | 9 |
+| Shulker | 9 |
+| Slime | 9 |
+| Vagabond | 9 |
+| Zombie | 9 |
+| Zombie-villageois | 9 |
+| Axolotl | 7,88 |
+| Grenouille | 7,65 |
+| Abeille | 6,75 |
+| Chèvre | 6,75 |
+| Poulpe luisant | 6,75 |
+| Dauphin | 5,85 |
+| Dromadaire momifié | 5,62 |
+| Arpenteur | 5,4 |
+| Cheval-zombie | 5,4 |
+| Dromadaire | 5,4 |
+| Mooshroom | 5,4 |
+| Renifleur | 4,95 |
+| Snifflet | 4,95 |
+| Tatou | 4,95 |
+| Tortue | 4,95 |
+| Âne | 4,5 |
+| Chat | 4,5 |
+| Chauve-souris | 4,5 |
+| Cheval | 4,5 |
+| Cheval-squelette | 4,5 |
+| Cochon | 4,5 |
+| Enderman | 4,5 |
+| Gardien | 4,5 |
+| Ghast joyeux | 4,5 |
+| Lama | 4,5 |
+| Lama de marchand | 4,5 |
+| Lapin | 4,5 |
+| Mouton | 4,5 |
+| Mule | 4,5 |
+| Noyé | 4,5 |
+| Ocelot | 4,5 |
+| Panda | 4,5 |
+| Perroquet | 4,5 |
+| Poule | 4,5 |
+| Poulpe | 4,5 |
+| Renard | 4,5 |
+| Vache | 4,5 |
+| Ghastling | 2,25 |
+| Allay | 0,9 |
+| Têtard | 0,9 |
+| Sorcière | 0,45 |

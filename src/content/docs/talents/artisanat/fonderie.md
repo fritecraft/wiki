@@ -67,30 +67,30 @@ Multiplie l’expérience vanilla récupérée en cuisant (minerais, nourriture�
 
 Fonderie est un talent dérivé : l'expérience gagnée en cuisant est répartie à parts égales entre **Minage** et **Réparation**. Voici l’expérience rapportée par chaque cuisson (par objet cuit) :
 
-| Objet cuit | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/ancient_debris.png" alt="" width="32" height="32" loading="lazy"> Débris antiques | 200 |
-| <img class="shop-ico" src="/boutiques/icones/deepslate_diamond_ore.png" alt="" width="32" height="32" loading="lazy"> Minerai de diamant des abîmes | 140 |
-| <img class="shop-ico" src="/boutiques/icones/deepslate_emerald_ore.png" alt="" width="32" height="32" loading="lazy"> Minerai d'émeraude des abîmes | 110 |
-| <img class="shop-ico" src="/boutiques/icones/emerald_ore.png" alt="" width="32" height="32" loading="lazy"> Minerai d'émeraude | 100 |
-| <img class="shop-ico" src="/boutiques/icones/diamond_ore.png" alt="" width="32" height="32" loading="lazy"> Minerai de diamant | 75 |
-| Deepslate lapis lazuli ore | 60 |
-| <img class="shop-ico" src="/boutiques/icones/deepslate_gold_ore.png" alt="" width="32" height="32" loading="lazy"> Minerai d'or des abîmes | 50 |
-| Lapis lazuli ore | 40 |
-| <img class="shop-ico" src="/boutiques/icones/deepslate_iron_ore.png" alt="" width="32" height="32" loading="lazy"> Minerai de fer des abîmes | 40 |
-| <img class="shop-ico" src="/boutiques/icones/lapis_ore.png" alt="" width="32" height="32" loading="lazy"> Minerai de lapis-lazuli | 40 |
-| <img class="shop-ico" src="/boutiques/icones/gold_ore.png" alt="" width="32" height="32" loading="lazy"> Minerai d'or | 35 |
-| Minerai d'or du Nether | 35 |
-| <img class="shop-ico" src="/boutiques/icones/raw_gold.png" alt="" width="32" height="32" loading="lazy"> Or brut | 35 |
-| <img class="shop-ico" src="/boutiques/icones/deepslate_redstone_ore.png" alt="" width="32" height="32" loading="lazy"> Minerai de redstone des abîmes | 30 |
-| <img class="shop-ico" src="/boutiques/icones/raw_iron.png" alt="" width="32" height="32" loading="lazy"> Fer brut | 25 |
-| <img class="shop-ico" src="/boutiques/icones/deepslate_copper_ore.png" alt="" width="32" height="32" loading="lazy"> Minerai de cuivre des abîmes | 25 |
-| <img class="shop-ico" src="/boutiques/icones/iron_ore.png" alt="" width="32" height="32" loading="lazy"> Minerai de fer | 25 |
-| <img class="shop-ico" src="/boutiques/icones/nether_quartz_ore.png" alt="" width="32" height="32" loading="lazy"> Minerai de quartz du Nether | 25 |
-| <img class="shop-ico" src="/boutiques/icones/deepslate_coal_ore.png" alt="" width="32" height="32" loading="lazy"> Minerai de charbon des abîmes | 20 |
-| <img class="shop-ico" src="/boutiques/icones/raw_copper.png" alt="" width="32" height="32" loading="lazy"> Cuivre brut | 15 |
-| <img class="shop-ico" src="/boutiques/icones/copper_ore.png" alt="" width="32" height="32" loading="lazy"> Minerai de cuivre | 15 |
-| <img class="shop-ico" src="/boutiques/icones/redstone_ore.png" alt="" width="32" height="32" loading="lazy"> Minerai de redstone | 15 |
-| <img class="shop-ico" src="/boutiques/icones/copper_nugget.png" alt="" width="32" height="32" loading="lazy"> Pépite de cuivre | 15 |
-| <img class="shop-ico" src="/boutiques/icones/coal_ore.png" alt="" width="32" height="32" loading="lazy"> Minerai de charbon | 10 |
-| <img class="shop-ico" src="/boutiques/icones/cobbled_deepslate.png" alt="" width="32" height="32" loading="lazy"> Pierres des abîmes | 5 |
+| Objet cuit | XP Minage | XP Réparation |
+| --- | ---: | ---: |
+| Débris antiques | 50 | 100 |
+| Minerai de diamant des abîmes | 35 | 70 |
+| Minerai d'émeraude des abîmes | 27,5 | 55 |
+| Minerai d'émeraude | 25 | 50 |
+| Minerai de diamant | 18,75 | 37,5 |
+| Deepslate lapis lazuli ore | 15 | 30 |
+| Minerai d'or des abîmes | 12,5 | 25 |
+| Lapis lazuli ore | 10 | 20 |
+| Minerai de fer des abîmes | 10 | 20 |
+| Minerai de lapis-lazuli | 10 | 20 |
+| Minerai d'or | 8,75 | 17,5 |
+| Minerai d'or du Nether | 8,75 | 17,5 |
+| Or brut | 8,75 | 17,5 |
+| Minerai de redstone des abîmes | 7,5 | 15 |
+| Fer brut | 6,25 | 12,5 |
+| Minerai de fer | 6,25 | 12,5 |
+| Minerai de quartz du Nether | 6,25 | 12,5 |
+| Minerai de charbon des abîmes | 5 | 10 |
+| Minerai de redstone | 3,75 | 7,5 |
+| Minerai de cuivre des abîmes | 3,25 | 6,5 |
+| Minerai de charbon | 2,5 | 5 |
+| Cuivre brut | 2 | 4 |
+| Minerai de cuivre | 2 | 4 |
+| Pépite de cuivre | 2 | 4 |
+| Pierres des abîmes | 0,75 | 1,5 |

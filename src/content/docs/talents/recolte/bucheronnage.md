@@ -66,57 +66,57 @@ Chaque bloc cassé rapporte l'expérience indiquée dans Bûcheronnage (la plupa
 
 | Bloc | XP |
 | --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/pale_oak_log.png" alt="" width="32" height="32" loading="lazy"> Bûche de chêne pâle | 130 |
-| Bûche de chêne pâle écorcée | 130 |
-| Bois de chêne pâle | 110 |
-| Bûche de palétuvier écorcée | 110 |
-| Bois de cerisier | 105 |
-| <img class="shop-ico" src="/boutiques/icones/cherry_log.png" alt="" width="32" height="32" loading="lazy"> Bûche de cerisier | 105 |
-| Bûche de cerisier écorcée | 105 |
-| Bois d'acajou écorcé | 100 |
-| <img class="shop-ico" src="/boutiques/icones/jungle_log.png" alt="" width="32" height="32" loading="lazy"> Bûche d'acajou | 100 |
-| Bûche d'acajou écorcée | 100 |
-| <img class="shop-ico" src="/boutiques/icones/shroomlight.png" alt="" width="32" height="32" loading="lazy"> Champilampe | 100 |
-| <img class="shop-ico" src="/boutiques/icones/mangrove_log.png" alt="" width="32" height="32" loading="lazy"> Bûche de palétuvier | 95 |
-| <img class="shop-ico" src="/boutiques/icones/poplar_log.png" alt="" width="32" height="32" loading="lazy"> Bûche de peuplier | 95 |
-| Bûche de peuplier écorcée | 95 |
-| Bois d'acacia écorcé | 90 |
-| Bois de bouleau écorcé | 90 |
-| Bois de chêne noir écorcé | 90 |
-| Bois de chêne pâle écorcé | 90 |
-| <img class="shop-ico" src="/boutiques/icones/acacia_log.png" alt="" width="32" height="32" loading="lazy"> Bûche d'acacia | 90 |
-| Bûche d'acacia écorcée | 90 |
-| <img class="shop-ico" src="/boutiques/icones/birch_log.png" alt="" width="32" height="32" loading="lazy"> Bûche de bouleau | 90 |
-| Bûche de bouleau écorcée | 90 |
-| <img class="shop-ico" src="/boutiques/icones/dark_oak_log.png" alt="" width="32" height="32" loading="lazy"> Bûche de chêne noir | 90 |
-| Bûche de chêne noir écorcée | 90 |
-| Bois de peuplier | 85 |
-| Bois de peuplier écorcé | 85 |
-| Bois de palétuvier | 80 |
-| Bois de sapin écorcé | 80 |
-| <img class="shop-ico" src="/boutiques/icones/spruce_log.png" alt="" width="32" height="32" loading="lazy"> Bûche de sapin | 80 |
-| Bûche de sapin écorcée | 80 |
-| <img class="shop-ico" src="/boutiques/icones/mushroom_stem.png" alt="" width="32" height="32" loading="lazy"> Tige de champignon | 80 |
-| <img class="shop-ico" src="/boutiques/icones/brown_mushroom_block.png" alt="" width="32" height="32" loading="lazy"> Bloc de champignon brun | 70 |
-| <img class="shop-ico" src="/boutiques/icones/red_mushroom_block.png" alt="" width="32" height="32" loading="lazy"> Bloc de champignon rouge | 70 |
-| Bois d'acacia | 70 |
-| Bois d'acajou | 70 |
-| Bois de bouleau | 70 |
-| Bois de cerisier écorcé | 70 |
-| Bois de chêne | 70 |
-| Bois de chêne écorcé | 70 |
-| Bois de chêne noir | 70 |
-| Bois de sapin | 70 |
-| <img class="shop-ico" src="/boutiques/icones/oak_log.png" alt="" width="32" height="32" loading="lazy"> Bûche de chêne | 70 |
-| Bûche de chêne écorcée | 70 |
-| Hyphes biscornues | 50 |
-| Hyphes biscornues dénudées | 50 |
-| Hyphes carmin | 50 |
-| Hyphes carmin dénudées | 50 |
-| Tige biscornue dénudée | 50 |
-| Tige carmin dénudée | 50 |
-| <img class="shop-ico" src="/boutiques/icones/warped_stem.png" alt="" width="32" height="32" loading="lazy"> Tige biscornue | 35 |
-| <img class="shop-ico" src="/boutiques/icones/crimson_stem.png" alt="" width="32" height="32" loading="lazy"> Tige carmin | 35 |
-| <img class="shop-ico" src="/boutiques/icones/mangrove_roots.png" alt="" width="32" height="32" loading="lazy"> Racines de palétuvier | 10 |
-| Bloc de verrues biscornues | 1 |
-| Bloc de verrues du Nether | 1 |
+| <img class="shop-ico" src="/boutiques/icones/pale_oak_log.png" alt="" width="32" height="32" loading="lazy"> Bûche de chêne pâle | 260 |
+| Bûche de chêne pâle écorcée | 260 |
+| Bois de chêne pâle | 220 |
+| Bûche de palétuvier écorcée | 220 |
+| Bois de cerisier | 210 |
+| <img class="shop-ico" src="/boutiques/icones/cherry_log.png" alt="" width="32" height="32" loading="lazy"> Bûche de cerisier | 210 |
+| Bûche de cerisier écorcée | 210 |
+| Bois d'acajou écorcé | 200 |
+| <img class="shop-ico" src="/boutiques/icones/jungle_log.png" alt="" width="32" height="32" loading="lazy"> Bûche d'acajou | 200 |
+| Bûche d'acajou écorcée | 200 |
+| <img class="shop-ico" src="/boutiques/icones/shroomlight.png" alt="" width="32" height="32" loading="lazy"> Champilampe | 200 |
+| <img class="shop-ico" src="/boutiques/icones/mangrove_log.png" alt="" width="32" height="32" loading="lazy"> Bûche de palétuvier | 190 |
+| <img class="shop-ico" src="/boutiques/icones/poplar_log.png" alt="" width="32" height="32" loading="lazy"> Bûche de peuplier | 190 |
+| Bûche de peuplier écorcée | 190 |
+| Bois d'acacia écorcé | 180 |
+| Bois de bouleau écorcé | 180 |
+| Bois de chêne noir écorcé | 180 |
+| Bois de chêne pâle écorcé | 180 |
+| <img class="shop-ico" src="/boutiques/icones/acacia_log.png" alt="" width="32" height="32" loading="lazy"> Bûche d'acacia | 180 |
+| Bûche d'acacia écorcée | 180 |
+| <img class="shop-ico" src="/boutiques/icones/birch_log.png" alt="" width="32" height="32" loading="lazy"> Bûche de bouleau | 180 |
+| Bûche de bouleau écorcée | 180 |
+| <img class="shop-ico" src="/boutiques/icones/dark_oak_log.png" alt="" width="32" height="32" loading="lazy"> Bûche de chêne noir | 180 |
+| Bûche de chêne noir écorcée | 180 |
+| Bois de peuplier | 170 |
+| Bois de peuplier écorcé | 170 |
+| Bois de palétuvier | 160 |
+| Bois de sapin écorcé | 160 |
+| <img class="shop-ico" src="/boutiques/icones/spruce_log.png" alt="" width="32" height="32" loading="lazy"> Bûche de sapin | 160 |
+| Bûche de sapin écorcée | 160 |
+| <img class="shop-ico" src="/boutiques/icones/mushroom_stem.png" alt="" width="32" height="32" loading="lazy"> Tige de champignon | 160 |
+| <img class="shop-ico" src="/boutiques/icones/brown_mushroom_block.png" alt="" width="32" height="32" loading="lazy"> Bloc de champignon brun | 140 |
+| <img class="shop-ico" src="/boutiques/icones/red_mushroom_block.png" alt="" width="32" height="32" loading="lazy"> Bloc de champignon rouge | 140 |
+| Bois d'acacia | 140 |
+| Bois d'acajou | 140 |
+| Bois de bouleau | 140 |
+| Bois de cerisier écorcé | 140 |
+| Bois de chêne | 140 |
+| Bois de chêne écorcé | 140 |
+| Bois de chêne noir | 140 |
+| Bois de sapin | 140 |
+| <img class="shop-ico" src="/boutiques/icones/oak_log.png" alt="" width="32" height="32" loading="lazy"> Bûche de chêne | 140 |
+| Bûche de chêne écorcée | 140 |
+| Hyphes biscornues | 100 |
+| Hyphes biscornues dénudées | 100 |
+| Hyphes carmin | 100 |
+| Hyphes carmin dénudées | 100 |
+| Tige biscornue dénudée | 100 |
+| Tige carmin dénudée | 100 |
+| <img class="shop-ico" src="/boutiques/icones/warped_stem.png" alt="" width="32" height="32" loading="lazy"> Tige biscornue | 70 |
+| <img class="shop-ico" src="/boutiques/icones/crimson_stem.png" alt="" width="32" height="32" loading="lazy"> Tige carmin | 70 |
+| <img class="shop-ico" src="/boutiques/icones/mangrove_roots.png" alt="" width="32" height="32" loading="lazy"> Racines de palétuvier | 20 |
+| Bloc de verrues biscornues | 2 |
+| Bloc de verrues du Nether | 2 |

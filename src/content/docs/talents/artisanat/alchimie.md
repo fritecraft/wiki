@@ -62,7 +62,7 @@ Chaque étape de préparation d’une potion à l’alambic rapporte de l’exp�
 
 | Étape | XP |
 | --- | ---: |
-| Étape 1 | 22 |
-| Étape 2 | 37 |
-| Étape 3 | 58 |
-| Étape 4 | 75 |
+| Étape 1 | 5,5 |
+| Étape 2 | 9,25 |
+| Étape 3 | 14,5 |
+| Étape 4 | 18,75 |
