@@ -45,6 +45,7 @@ Explorer, combattre et chercher ce qui est caché.
 <a href="/aventures/donjons/" style="--fc-c:#b02e26"><img src="/pages/accueil/chest.png" alt="" width="48" height="48"><span><b>Donjons</b><small>Les donjons construits par les joueurs</small></span></a>
 <a href="/aventures/secrets/" style="--fc-c:#b02e26"><img src="/pages/accueil/skeleton_skull.png" alt="" width="48" height="48"><span><b>Secrets</b><small>Les zones cachées et leurs crânes</small></span></a>
 <a href="/aventures/spawners/" style="--fc-c:#b02e26"><img src="/pages/accueil/spawner.png" alt="" width="48" height="48"><span><b>Spawners et grimoires</b><small>Récupérer et revendre les spawners</small></span></a>
+<a href="/aventures/mort/" style="--fc-c:#b02e26"><img src="/pages/accueil/totem_of_undying.png" alt="" width="48" height="48"><span><b>La mort</b><small>Ce que l’on garde, ce que prend Hollowgirl</small></span></a>
 </nav>
 
 ## Collections
