@@ -64,6 +64,7 @@ Le catalogue des objets de Fritecraft.
 Son histoire et son fonctionnement.
 
 <nav class="fc-cartes" aria-label="Le serveur">
+<a href="/fritecraft/reglement/" style="--fc-c:#3ab3da"><img src="/pages/accueil/writable_book.png" alt="" width="48" height="48"><span><b>Règlement</b><small>Les règles du serveur et du Discord</small></span></a>
 <a href="/fritecraft/histoire/" style="--fc-c:#3ab3da"><img src="/pages/accueil/clock.png" alt="" width="48" height="48"><span><b>Histoire</b><small>L’évolution du serveur depuis 2012</small></span></a>
 <a href="/fritecraft/serveurs/" style="--fc-c:#3ab3da"><img src="/pages/accueil/compass.png" alt="" width="48" height="48"><span><b>Les mondes</b><small>Bouquenia, Survie et Ressources</small></span></a>
 <a href="/tutoriels/menu/" style="--fc-c:#3ab3da"><img src="/pages/accueil/lectern.png" alt="" width="48" height="48"><span><b>Menu</b><small>Le menu du serveur et ses raccourcis</small></span></a>
