@@ -19,7 +19,7 @@ Sur Fritecraft, chaque joueur honore les neuf divinités à la fois : chacune a 
 <a href="#sodagirl" style="--fc-c:#80c71f"><img class="fc-avatar" src="/pages/divinites/skins/sodagirl-tete.webp?v=a60dc80193" alt="" width="48" height="48" loading="lazy"><span><b>Sodagirl</b><small>L’eau, la mer et les potions</small></span></a>
 <a href="#candygirl" style="--fc-c:#8932b8"><img class="fc-avatar" src="/pages/divinites/skins/candygirl-tete.webp?v=9cabc028f2" alt="" width="48" height="48" loading="lazy"><span><b>Candygirl</b><small>Ruse et discrétion</small></span></a>
 <a href="#flurrygirl" style="--fc-c:#3ab3da"><img class="fc-avatar" src="/pages/divinites/skins/flurrygirl-tete.webp?v=0ae4254a72" alt="" width="48" height="48" loading="lazy"><span><b>Flurrygirl</b><small>Minage, explosifs et glace</small></span></a>
-<a href="#chocogirl" style="--fc-c:#835432"><img class="fc-avatar" src="/pages/divinites/skins/chocogirl-tete.webp?v=d61eb71c95" alt="" width="48" height="48" loading="lazy"><span><b>Chocogirl</b><small>Forêts, chasse et montures</small></span></a>
+<a href="#chocogirl" style="--fc-c:#835432"><img class="fc-avatar" src="/pages/divinites/skins/chocogirl-tete.webp?v=697b34f9f2" alt="" width="48" height="48" loading="lazy"><span><b>Chocogirl</b><small>Forêts, chasse et montures</small></span></a>
 <a href="#hollowgirl" style="--fc-c:#4b4452"><img class="fc-avatar" src="/pages/divinites/skins/hollowgirl-tete.webp?v=fb3158615d" alt="" width="48" height="48" loading="lazy"><span><b>Hollowgirl</b><small>La Faim, la mort, les malédictions</small></span></a>
 </nav>
 
@@ -216,7 +216,7 @@ Elle règne aussi sur le froid : la glace, la neige et les cavernes gelées où 
 <div><dt>Fidèles</dt><dd>Chasseurs, bûcherons, cavaliers, dresseurs</dd></div>
 </dl>
 </div>
-<img class="fc-portrait" src="/pages/divinites/skins/chocogirl.webp?v=6ac1437a67" alt="Chocogirl, en pied" title="Chocogirl" width="97" height="220" loading="lazy">
+<img class="fc-portrait" src="/pages/divinites/skins/chocogirl.webp?v=660a500d08" alt="Chocogirl, en pied" title="Chocogirl" width="97" height="220" loading="lazy">
 </div>
 
 Chocogirl est la gourmandise faite déesse. Le cacao pousse dans les jungles, et c'est là, entre les troncs immenses et les lianes, qu'elle a établi son royaume : elle est la déesse des forêts, du bois et de ceux qui les parcourent.
