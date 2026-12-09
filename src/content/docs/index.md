@@ -72,4 +72,5 @@ Son histoire et son fonctionnement.
 <a href="/fritecraft/infrastructure/" style="--fc-c:#3ab3da"><img src="/pages/accueil/comparator.png" alt="" width="48" height="48"><span><b>Les coulisses</b><small>Ce qui fait tourner le serveur</small></span></a>
 <a href="https://health.fritecraft.fr/" style="--fc-c:#3ab3da"><img src="/pages/accueil/redstone_lamp.png" alt="" width="48" height="48"><span><b>État des services</b><small>Le serveur, le site et le wiki sont-ils en ligne ?</small></span></a>
 <a href="/tutoriels/architectes/" style="--fc-c:#3ab3da"><img src="/pages/accueil/bricks.png" alt="" width="48" height="48"><span><b>Architectes</b><small>Commandes pour construire les donjons</small></span></a>
+<a href="/tutoriels/moderation/" style="--fc-c:#3ab3da"><img src="/pages/accueil/skeleton_skull.png" alt="" width="48" height="48"><span><b>Modération</b><small>Commandes pour sanctionner et enquêter</small></span></a>
 </nav>
