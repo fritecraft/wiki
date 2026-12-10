@@ -5,9 +5,9 @@ title: "Histoire de Fritecraft"
 L’idée du blog ayant été abandonnée au profit d’un channel #News dans Discord, voici un résumé des principales évolutions de Fritecraft depuis son ouverture.
 ## 2012
 - 14 Avril 2011 : création de Fritegirl
-- janvier 2012 : création d’un serveur privé vanilla.
+- janvier 2012 : création d’un serveur privé vanilla, hébergé sur un simple PC portable.
 - mars 2012 : le serveur migre sur Bukkit
-- 21 avril 2012 : le serveur est public
+- 21 avril 2012 : le serveur est public, et déménage chez un hébergeur low cost.
 - Quelques heures plus tard : premier grief
 - 10 mai 2012 : premier post sur le « blog » Fritecraft pour présenter la Dynmap. On reconnait plus ou moins la forme de Bouquenia !
 
@@ -19,7 +19,7 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 - 21 aout 2012 : la première vidéo de présentation, super moche
 - 18 novembre 2012 : Fritecraft V2, ce qui implique un changement d’hébergeur, version 1.4, réactivation du mode online, changement de monde.
 ## 2013
-- 12 mai 2013 : encore un changement d’hébergeur ! C’est à ce moment que Fritecraft a migré sur son fameux VPS Linux. Finis les panels de gestion, place à la ligne de commande !
+- 12 mai 2013 : encore un changement d’hébergeur ! C’est à ce moment que Fritecraft a migré sur son fameux VPS Linux, chez PulseHeberg. Finis les panels de gestion, place à la ligne de commande !
 - 15 mai 2013 : Des divinités ont été ajoutées pour rejoindre Fritegirl dans le délire. Il est interdit d’écrire leurs noms ridicules.
 ## 2014
 - Février 2014 : Le retour de Bouquenia (transformée grâce à une utilisation très intensive de WorldEdit). L’archipel devient presque une ile géante. Les 8 Déèsses actuelles sont officialisées, même si aucun élement de gameplay n’a encore été introduit. Apparition du premier pack de texture officiel, qui remplaçait les peintures uniquement.
@@ -43,6 +43,7 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 - 18 Septembre 2016 : Vidéo de présentation du nouveau monde Survie, avec ses magnifiques biomes uniques.
 - Décembre 2016 : Grand évenement de Noel, avec la création d’une nouvelle zone, des quêtes, des nouveaux items à collectionner. C’est l’apparition des nouveaux skins pour armes et outils, ainsi que de nouvelles recettes de construction.
 ## 2017
+- Courant 2017 : Fritecraft quitte son VPS pour un serveur physique, où il a sa propre machine virtuelle Linux, avec trois fois plus de ressources.
 - Janvier 2017 : Les armes légendaires font leur apparition. Les quêtes pour obtenir les précurseurs sont relativement simples … Les adorations donnent des bonus pour les talents, et la guilde des chasseurs est créée.
 - Février 2017 : les tout premiers skins pour elytres, à obtenir en farmant bien comme il faut.
 - Avril 2017 : Event pour l’anniversaire de Fritegirl et du Serveur, avec la création d’une nouvelle zone mythique, et plein d’objets fun à collectionner.
@@ -57,7 +58,7 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 - Début 2019 : le site est cassé suite à une mauvaise manip.
 - Février 2019 : sortie de la 1.13, une nouvelle version de Minecraft qui pose encore une fois beaucop de problèmes, notamment avec le pack d'items.
 ## 2020
-- Février 2020 : Projet de relance du serveur. L’infrastructure change pour un serveur physique avec plus du triple de ressources allouées. Le serveur unique devient un groupe de conteneurs Docker, en vue de la création d’un véritable « network ».
+- Février 2020 : Projet de relance du serveur. Les ressources triplent encore, et la machine virtuelle laisse place à un serveur « Bare Metal » sous Red Hat : le système est installé directement sur la machine physique. Le serveur unique devient un groupe de conteneurs Docker, en vue de la création d’un véritable « network ».
 - Mars 2020 : Le nouveau site est créé, toujours sur Wordpress. Il n'y a plus de blog sur le site, les nouveautés étant ajoutées directement sur le Discord. Le site ne sert donc que de vitrine et permet de trouver les différents services.
 - Juin 2020 : la mise à jour 1.15 a été très difficile pour le développeur d'Optifine, ce qui eu pour effet de rendre inutile le pack d'item, et donc beaucoup de fonctionnalités du serveur.
 ## 2021
@@ -68,6 +69,7 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 - Juin 2022 : passage en 1.18.2, avec plusieurs incompatibilités de plugins. Le plugin de quêtes est abandonné.
 - Août 2022 : début de la refonte du pack de ressources pour se passer d'OptiFine. Les modèles des objets sont désormais générés par des scripts, et les objets passent sur MMOItems.
 - Septembre 2022 : arrêt du serveur, faute de temps pour l'administrer. Le serveur est sauvegardé et archivé : rien n'est supprimé.
+- La même année : passage sur un autre serveur physique, encore plus puissant, mais Fritecraft n'y est pas relancé.
 ## 2023
 - Le travail sur le pack de ressources continue hors ligne, de janvier à décembre.
 - Des essais de passage en 1.19 sont menés, sans succès. À chaque mise à jour, il faut trouver une version compatible de chaque plugin, parfois sur des forks ou d'autres plateformes, et les erreurs s'accumulent. Difficile à corriger, le serveur est devenu trop complexe.
