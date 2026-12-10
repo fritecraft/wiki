@@ -21,6 +21,20 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 ## 2013
 - 12 mai 2013 : encore un changement d’hébergeur ! C’est à ce moment que Fritecraft a migré sur son fameux VPS Linux, chez PulseHeberg. Finis les panels de gestion, place à la ligne de commande !
 - 15 mai 2013 : Des divinités ont été ajoutées pour rejoindre Fritegirl dans le délire. Il est interdit d’écrire leurs noms ridicules.
+- Le serveur passe sur une nouvelle carte, avec une nouvelle mairie, la première cathédrale, la caserne de Fritegirl et la première crypte. Mais au final, c’est l’ancienne carte, Bouquenia, qui sera reprise.
+
+![La nouvelle mairie, de nuit, derrière sa place et sa fontaine](../../../assets/wiki/mairie-2013.webp)
+*La nouvelle mairie*
+
+![La façade de la première cathédrale, de nuit](../../../assets/wiki/cathedrale-2013.webp)
+*La première cathédrale*
+
+![La caserne de Fritegirl, un fort de pierre entouré de douves et surmonté d'un drapeau](../../../assets/wiki/caserne-fritegirl-2013.webp)
+*La caserne de Fritegirl*
+
+![L'entrée de la première crypte, au fond d'un cimetière](../../../assets/wiki/crypte-2013.webp)
+*La première crypte*
+
 ## 2014
 - Février 2014 : Le retour de Bouquenia (transformée grâce à une utilisation très intensive de WorldEdit). L’archipel devient presque une ile géante. Les 8 Déèsses actuelles sont officialisées, même si aucun élement de gameplay n’a encore été introduit. Apparition du premier pack de texture officiel, qui remplaçait les peintures uniquement.
 - Mars 2014 : le donjon de la fortune, qui représente le véritable premier « secret ». Localisé quelque part dans l’Ile Divine, il renfermait un coffre avec 108 loots possibles. Ce coffre est devenu l’actuel Coffre Divin, mais le secret existe toujours. Puis, la première Anomalie ! Elle était un peu bizarre, mais ne faisait pas réellement peur. Et les émissaires n’étaient pas si puissants. Enfin, le système de d’Adoration et Faveur Divine est créé, et l’Ile Divine prend tout son sens en tant que lieu de culte. La Faveur Divine remplace la monaie générique.
