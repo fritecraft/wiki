@@ -34,7 +34,7 @@ Les émeraudes et les boutiques.
 
 <nav class="fc-cartes" aria-label="Commerce">
 <a href="/boutiques/" style="--fc-c:#e0b000"><img src="/pages/accueil/barrel.png" alt="" width="48" height="48"><span><b>Boutiques</b><small>Acheter et vendre : prix, stocks et limites</small></span></a>
-<a href="/fritecraft/economie/" style="--fc-c:#e0b000"><img src="/pages/accueil/emerald.png" alt="" width="48" height="48"><span><b>Économie</b><small>Les émeraudes et ce qu’elles valent</small></span></a>
+<a href="/fritecraft/economie/" style="--fc-c:#e0b000"><img src="/pages/accueil/emerald.png" alt="" width="48" height="48"><span><b>Économie et banque</b><small>Les émeraudes, la banque et les paiements</small></span></a>
 </nav>
 
 ## Aventures
