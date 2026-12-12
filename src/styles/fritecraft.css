@@ -95,6 +95,7 @@ header.header {
 .top-level > li:has(> details a[href^='/lore/']) { --fc-ico: url('/theme/menu/lore.png'); }
 .top-level > li:has(> details a[href^='/adorations/']) { --fc-ico: url('/theme/menu/adorations.png'); }
 .top-level > li:has(> details a[href^='/tutoriels/']) { --fc-ico: url('/theme/menu/tutoriels.png'); }
+.top-level > li:has(> details a[href^='/plugins/']) { --fc-ico: url('/theme/menu/plugins.png'); }
 .top-level > li:has(> details a[href^='/packs/']) { --fc-ico: url('/theme/menu/packs.png'); }
 .top-level > li:has(> details a[href^='/boutiques/']) { --fc-ico: url('/theme/menu/boutiques.png'); }
 .top-level > li:has(> details a[href^='/objets/']) { --fc-ico: url('/theme/menu/objets.png'); }

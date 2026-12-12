@@ -68,6 +68,7 @@ Son histoire et son fonctionnement.
 <a href="/fritecraft/histoire/" style="--fc-c:#3ab3da"><img src="/pages/accueil/clock.png" alt="" width="48" height="48"><span><b>Histoire</b><small>L’évolution du serveur depuis 2012</small></span></a>
 <a href="/fritecraft/serveurs/" style="--fc-c:#3ab3da"><img src="/pages/accueil/compass.png" alt="" width="48" height="48"><span><b>Les mondes</b><small>Bouquenia, Survie et Ressources</small></span></a>
 <a href="/tutoriels/menu/" style="--fc-c:#3ab3da"><img src="/pages/accueil/lectern.png" alt="" width="48" height="48"><span><b>Menu</b><small>Le menu du serveur et ses raccourcis</small></span></a>
+<a href="/plugins/" style="--fc-c:#3ab3da"><img src="/pages/plugins/ender_eye.png" alt="" width="48" height="48"><span><b>Plugins Fritecraft</b><small>Les plugins écrits pour le serveur</small></span></a>
 <a href="/packs/datapack/" style="--fc-c:#3ab3da"><img src="/pages/accueil/knowledge_book.png" alt="" width="48" height="48"><span><b>Datapack</b><small>Les progrès personnalisés du serveur</small></span></a>
 <a href="/fritecraft/infrastructure/" style="--fc-c:#3ab3da"><img src="/pages/accueil/comparator.png" alt="" width="48" height="48"><span><b>Les coulisses</b><small>Ce qui fait tourner le serveur</small></span></a>
 <a href="https://health.fritecraft.fr/" style="--fc-c:#3ab3da"><img src="/pages/accueil/redstone_lamp.png" alt="" width="48" height="48"><span><b>État des services</b><small>Le serveur, le site et le wiki sont-ils en ligne ?</small></span></a>
