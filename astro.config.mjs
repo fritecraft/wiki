@@ -24,6 +24,8 @@ export default defineConfig({
     // Fringirl renommée Hollowgirl (01/12/2026)
     '/boutiques/fringirl': '/boutiques/hollowgirl/',
     '/adorations/fringirl': '/adorations/hollowgirl/',
+    // Plugin des îles renommé friteiles → fritelands (12/12/2026)
+    '/plugins/friteiles': '/plugins/fritelands/',
   },
   integrations: [
     starlight({

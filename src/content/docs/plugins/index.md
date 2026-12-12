@@ -26,5 +26,5 @@ Ces plugins sont en préparation pour la réouverture : certaines fonctions peuv
 <a href="/plugins/fritebank/" style="--fc-c:#e0b000"><img src="/pages/accueil/emerald.png" alt="" width="48" height="48"><span><b>fritebank</b><small>La banque d’émeraudes et les paiements entre joueurs</small></span></a>
 <a href="/plugins/fritequests/" style="--fc-c:#5e9e2b"><img src="/pages/plugins/bundle.png" alt="" width="48" height="48"><span><b>fritequests</b><small>Collections, Atlas, Bestiaire, Herbier et classements</small></span></a>
 <a href="/plugins/friteloot/" style="--fc-c:#c78bff"><img src="/pages/accueil/nether_star.png" alt="" width="48" height="48"><span><b>friteloot</b><small>La rareté et la description de tous les objets</small></span></a>
-<a href="/plugins/friteiles/" style="--fc-c:#5e9e2b"><img src="/pages/plugins/oak_sapling.png" alt="" width="48" height="48"><span><b>friteiles</b><small>Une île rien qu’à vous (en essai)</small></span></a>
+<a href="/plugins/fritelands/" style="--fc-c:#5e9e2b"><img src="/pages/plugins/oak_sapling.png" alt="" width="48" height="48"><span><b>fritelands</b><small>Une île rien qu’à vous (en essai)</small></span></a>
 </nav>

@@ -1,11 +1,11 @@
 ---
-title: "friteiles"
-description: "friteiles, en essai : chaque joueur reçoit sa propre île, découpée dans un vrai paysage, à construire seul ou à plusieurs."
+title: "fritelands"
+description: "fritelands, en essai : chaque joueur reçoit sa propre île, découpée dans un vrai paysage, à construire seul ou à plusieurs."
 sidebar:
   order: 6
 ---
 
-<!-- Page écrite à la main (12/12/2026). Source : code/friteiles (README). EN ESSAI : rester général, pas de nombres (relances, taille d'équipe) tant que rien n'est validé. -->
+<!-- Page écrite à la main (12/12/2026). Source : code/fritelands (README). EN ESSAI : rester général, pas de nombres (relances, taille d'équipe) tant que rien n'est validé. -->
 
 :::caution[En essai]
 Les îles sont en cours d'essai : leur fonctionnement peut encore beaucoup changer avant l'ouverture.
@@ -13,7 +13,7 @@ Les îles sont en cours d'essai : leur fonctionnement peut encore beaucoup chang
 
 <img src="/pages/plugins/oak_sapling.png" alt="Pousse de chêne" width="64" height="64" style="float: right; margin-left: 1rem;">
 
-**friteiles** donne à chaque joueur **sa propre île** : un morceau de vrai paysage, avec son relief, ses grottes, ses plages et ses falaises, entouré par la mer. C'est là que vous construisez votre base, à l'abri des autres.
+**fritelands** donne à chaque joueur **sa propre île** : un morceau de vrai paysage, avec son relief, ses grottes, ses plages et ses falaises, entouré par la mer. C'est là que vous construisez votre base, à l'abri des autres.
 
 ## Votre île
 

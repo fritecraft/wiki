@@ -1,18 +1,18 @@
 ---
 title: "Les mondes"
-description: "Les mondes de Fritecraft : Bouquenia, le monde Survie et le monde Ressources."
+description: "Les mondes de Fritecraft : Bouquenia, le monde Survie et ses îles de joueurs, et le monde Ressources."
 sidebar:
   label: "Les mondes"
 ---
 
 <!-- Page écrite à la main. Icônes dans public/pages/serveurs/. -->
 
-Fritecraft se joue sur trois mondes, chacun avec son rôle : **Bouquenia** pour l'aventure, le **monde Survie** pour construire sa base, et le **monde Ressources** pour explorer et récolter.
+Fritecraft se joue sur trois mondes, chacun avec son rôle : **Bouquenia** pour l'aventure, le **monde Survie** pour construire sa base sur sa propre île, et le **monde Ressources** pour explorer et récolter.
 
 | Monde | Construire | Remise à zéro | Nether et End |
 | --- | :---: | :---: | :---: |
 | [Bouquenia](#bouquenia) | Non | Non | Non |
-| [Survie](#le-monde-survie) | Oui, à protéger soi-même | Jamais | Non |
+| [Survie](#le-monde-survie) | Oui, sur votre île, protégée | Jamais | Non |
 | [Ressources](#le-monde-ressources) | Non | Régulière | Oui |
 
 ## Bouquenia
@@ -46,14 +46,21 @@ Bouquenia cache aussi des [donjons](/aventures/donjons/), en cours de mise à jo
 <div class="fc-fiche" style="--fc-c:#5e9e2b">
 <div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/serveurs/red_bed.png" alt="Lit rouge" title="Lit rouge" width="64" height="64"></div>
 <div class="fc-fiche-texte">
-<p class="fc-epithete">Le monde pour construire sa base, où l’on veut.</p>
+<p class="fc-epithete">Un archipel d’îles : une pour chaque joueur.</p>
 <dl>
-<div><dt>Pour</dt><dd>Construire, s’installer, vivre en survie</dd></div><div><dt>Remise à zéro</dt><dd>Jamais : les constructions restent</dd></div><div><dt>Protection</dt><dd>À la charge de chaque joueur</dd></div>
+<div><dt>Pour</dt><dd>Construire, s’installer, vivre en survie</dd></div><div><dt>Remise à zéro</dt><dd>Jamais : les constructions restent</dd></div><div><dt>Protection</dt><dd>Automatique : votre île est à vous</dd></div>
 </dl>
 </div>
 </div>
 
-Le monde Survie n'est jamais remis à zéro : c'est ici que les joueurs construisent leur base, à l'endroit de leur choix. Chacun est responsable de la **protection de ses constructions** : pensez à protéger votre terrain dès que vous vous installez.
+Le monde Survie est un **archipel** : chaque joueur y reçoit **sa propre île**, découpée dans un vrai paysage, avec son relief, ses grottes, ses plages et ses falaises. Vous choisissez le paysage (forêt, plaines, montagne, jungle, cerisiers… ou une surprise) avec la commande **`/ile`**, et vous construisez votre base où vous voulez sur votre île.
+
+- **Votre île est protégée** : personne ne peut y toucher sans votre accord. Elle est fermée aux visiteurs au départ ; vous pouvez l'ouvrir pour qu'on vienne l'admirer, sans rien pouvoir y casser.
+- **À plusieurs** : invitez des amis de confiance à construire chez vous, ou partagez une même île en équipe.
+- **Jamais remis à zéro** : vos constructions restent.
+- **Pas de minerai d'émeraude** sur les îles : il est remplacé par du charbon. Les émeraudes se gagnent ailleurs, en jouant et en commerçant.
+
+Les îles sont encore en essai : le détail et les commandes sont sur la page [fritelands](/plugins/fritelands/).
 
 ## Le monde Ressources
 
