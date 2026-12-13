@@ -17,6 +17,7 @@ La commande **`/menu`** ouvre le **menu du serveur**, depuis n'importe où. Il r
 - **Voyager** : les warps de Bouquenia et les autres serveurs.
 - **Utilitaires** : les outils pratiques que vous avez débloqués.
 - **Règlement et wiki** : le lien de ce wiki et le [règlement](/fritecraft/reglement/).
+- **Paramètres** : vos réglages personnels (voir plus bas).
 
 Les textes du menu se mettent à jour pendant qu'il est ouvert : votre solde ou vos niveaux changent sous vos yeux.
 
@@ -30,6 +31,7 @@ Chaque menu s'ouvre depuis le menu principal ou avec sa propre commande. La flè
 | `/adorations` | Adorations | Les neuf divinités, leurs domaines et leurs talents favoris, avec votre niveau d'adoration. Clic gauche : les actions récompensées ; clic droit : le classement des fidèles. |
 | `/warps` | Warps | Les stations de Bouquenia. Chaque voyage coûte quelques émeraudes, prises sur votre compte en banque ; si le lieu n'est pas accessible depuis votre monde, rien n'est payé. |
 | `/serveurs` | Serveurs | Changer de serveur sur le réseau Fritecraft, gratuitement. |
+| `/parametres` | Paramètres | Vos réglages : le tableau de scores et ses lignes, les messages privés et les sons du tchat, les demandes de téléportation, les messages des talents… Un clic active ou désactive ; vos choix vous suivent sur tous les serveurs. |
 | `/utilitaires` | Utilitaires | Le Coffre du Néant à distance, l'établi portable et le choix de votre titre. Un outil pas encore débloqué apparaît grisé, avec la façon de l'obtenir. |
 
 On ne peut rien prendre ni déposer dans un menu : c'est un tableau de boutons, pas un coffre.

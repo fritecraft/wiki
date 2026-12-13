@@ -1,6 +1,6 @@
 ---
 title: "fritecore"
-description: "fritecore réunit les petites fonctionnalités de Fritecraft : menus, Coffre du Néant, parchemins et grimoires, spawners scellés, pénalité de mort, accueil et mini-jeux."
+description: "fritecore réunit les petites fonctionnalités de Fritecraft : menus, paramètres, tableau de scores, Coffre du Néant, parchemins et grimoires, spawners scellés, pénalité de mort, accueil et mini-jeux."
 sidebar:
   order: 1
 ---
@@ -23,6 +23,15 @@ La commande **`/menu`** ouvre le **menu du serveur** : votre fiche (rang, émera
 | `/warps` | les stations de Bouquenia |
 | `/serveurs` | changer de monde sur le réseau |
 | `/utilitaires` | les outils pratiques débloqués |
+| `/parametres` | vos paramètres |
+
+## Vos paramètres
+
+Le bouton **Paramètres** du menu (ou **`/parametres`**) ouvre un écran d'interrupteurs : un clic active ou désactive. Vos choix vous suivent sur tous les serveurs.
+
+- **Le tableau de scores**, à droite de l'écran : l'afficher ou non, et choisir ses lignes (rang, émeraudes en banque, niveau de puissance des talents, niveaux d'adoration, temps de jeu).
+- **Le tchat** : recevoir ou non les messages privés, le son des messages privés, le son quand on écrit votre pseudo, les demandes de téléportation et les messages de mort des autres joueurs.
+- **Les talents** : les messages des compétences dans le tchat, le son de montée de niveau, et la préparation des compétences d'un clic droit avec l'outil.
 
 ## Le Coffre du Néant
 
