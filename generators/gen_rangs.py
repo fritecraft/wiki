@@ -137,7 +137,7 @@ def presentation(doc, L):
     out += [
         "", "## Comment monter de rang", "",
         "Chaque rang demande de réunir plusieurs conditions :", "",
-        "- un <b>niveau total de talents</b> : la somme des niveaux de tous vos [talents](/fritecraft/talents/) ;",
+        "- un <b>niveau total de talents</b> : la somme des niveaux de tous vos [talents](/talents/) ;",
         "- un <b>temps de jeu</b> minimum ;",
         "- à partir du Moine, une <b>adoration</b> arrivée à un certain niveau (n'importe laquelle des neuf : "
         "suivez votre divinité préférée) ; à partir du Diacre, s'ajoute un <b>total</b> pour les neuf adorations "
