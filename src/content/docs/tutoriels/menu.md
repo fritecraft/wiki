@@ -12,7 +12,7 @@ La commande **`/menu`** ouvre le **menu du serveur**, depuis n'importe où. Il r
 ## Le menu principal
 
 - **Votre fiche** : votre rang, vos émeraudes en banque, votre niveau de puissance et votre temps de jeu. Clic gauche : votre prochain rang ; clic droit : choisir le titre affiché devant votre nom.
-- **Progresser** : [Talents](/talents/), [Adorations](/fritecraft/adorations/), Quêtes et [Collections](/plugins/fritequests/).
+- **Progresser** : [Talents](/talents/), [Adorations](/fritecraft/adorations/), [Quêtes](/plugins/fritequests/#les-quêtes-des-déesses) et [Collections](/plugins/fritequests/#les-collections).
 - **Commerce** : les [Boutiques](/boutiques/), la vente rapide et la [Banque](/fritecraft/economie/).
 - **Voyager** : les warps de Bouquenia et les autres serveurs.
 - **Utilitaires** : les outils pratiques que vous avez débloqués.
