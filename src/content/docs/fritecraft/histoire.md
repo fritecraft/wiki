@@ -96,6 +96,11 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 ![Un grand coffre rempli de fruits et de plats aux textures personnalisées](../../../assets/wiki/objets-2016-nourriture.webp)
 *Des fruits et des plats, eux aussi aux nouvelles textures*
 
+- Courant 2016 : un système de quêtes est en place. Il faut notamment parler avec divers PNJ situés un peu partout sur l’archipel de Bouquenia. Les quêtes apportent du lore en plus, et des récompenses uniques.
+
+![Un villageois derrière un comptoir de bois, avec « Maire de Chocotown » écrit au-dessus de lui](../../../assets/wiki/quetes-2016-maire-chocotown.webp)
+*Le maire de Chocotown, l’un des PNJ à rencontrer*
+
 - Mai 2016 : Création du système d’émeraudes pour les échanges. La Faveur Divine change pour être un système de récompense.
 - Aout 2016 : Création du serveur Discord ! Dès le début, le channel de discussion discord était relié au tchat in-game.
 - Septembdre 2016 : L’ère des Mini-Jeux, parmis lesquel le très populaire Cube Runner.
