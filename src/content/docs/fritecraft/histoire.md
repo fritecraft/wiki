@@ -239,4 +239,15 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
   - datapack refait, avec des progrès répartis entre les divinités ;
   - lore enrichi : chaque divinité a désormais sa légende ;
   - nouveau wiki (celui-ci) et nouveau site vitrine.
+- Courant 2026 : un nouveau monde de ressources, avec de magnifiques biomes et de nouvelles méga structures. De nouveaux donjons sont à découvrir en explorant, avec les nouveaux Trial Spawners.
+
+![Une immense structure pourpre suspendue dans un ciel étoilé, faite de tours et de passerelles](../../../assets/wiki/monde-ressources-2026-megastructure.webp)
+*Une méga structure du nouveau monde de ressources*
+
+![Une forteresse sombre bâtie au bord d'un lac de lave, sous un plafond de roche rougeoyant](../../../assets/wiki/monde-ressources-2026-nether.webp)
+*Une autre méga structure, au bord d’un lac de lave*
+
+![Une grande salle de donjon éclairée par des lanternes, avec une fosse grillagée et un Trial Spawner](../../../assets/wiki/monde-ressources-2026-donjon.webp)
+*Un des nouveaux donjons, et son Trial Spawner*
+
 - Décembre 2026 : Fringirl, la déesse de la faim, est renommée Hollowgirl.
