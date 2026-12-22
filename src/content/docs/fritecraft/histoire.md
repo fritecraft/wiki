@@ -174,7 +174,11 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 ![Un joueur en armure de diamant affronte un groupe de Squelettes Wither autour de spawners](../../../assets/wiki/megadonjon-2018-combat.webp)
 *Le test des spawners : un joueur face à une horde de Squelettes Wither*
 
-- Aout 2018 : Changement majeur pour le système de loot, qui deviennent aléatoire, donnant ainsi plus de valeurs aux skins rares. Deux immenses donjons font leur apparition pour l’occasion. Compter environ 1H pour les explorer.
+- Aout 2018 : Changement majeur pour le système de loot, qui deviennent aléatoire, donnant ainsi plus de valeurs aux skins rares. Deux immenses donjons font leur apparition pour l’occasion. Compter environ 1H pour les explorer. Dans les donjons, un nouveau système de loot apparaît : de petits coffres, parfois bien cachés, que les joueurs peuvent ouvrir chaque jour.
+
+![Un joueur en armure de diamant, une pioche à la main, devant un petit coffre doré posé sur un bloc lumineux dans une salle de briques](../../../assets/wiki/donjon-2018-coffre-quotidien.webp)
+*Un petit coffre de donjon, à ouvrir une fois par jour*
+
 ## 2019
 - Début 2019 : le site est cassé suite à une mauvaise manip.
 - Février 2019 : sortie de la 1.13, une nouvelle version de Minecraft qui pose encore une fois beaucop de problèmes, notamment avec le pack d'items.
