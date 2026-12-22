@@ -105,7 +105,14 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 - Aout 2016 : Création du serveur Discord ! Dès le début, le channel de discussion discord était relié au tchat in-game.
 - Septembdre 2016 : L’ère des Mini-Jeux, parmis lesquel le très populaire Cube Runner.
 - 18 Septembre 2016 : Vidéo de présentation du nouveau monde Survie, avec ses magnifiques biomes uniques.
-- Décembre 2016 : Grand évenement de Noel, avec la création d’une nouvelle zone, des quêtes, des nouveaux items à collectionner. C’est l’apparition des nouveaux skins pour armes et outils, ainsi que de nouvelles recettes de construction.
+- Décembre 2016 : Grand évenement de Noel, avec la création d’une nouvelle zone, des quêtes, des nouveaux items à collectionner. C’est l’apparition des nouveaux skins pour armes et outils, ainsi que de nouvelles recettes de construction. L’event proposait aussi des crafts, des loots, de nouveaux mobs, une map parkour et un miniboss.
+
+![Deux bonhommes de neige près d'un mur de cadres et d'un bassin gelé, sous le titre « Monde des Merveilles »](../../../assets/wiki/noel-2016-monde-des-merveilles.webp)
+*Le « Monde des Merveilles », la zone enneigée de l’event, et ses bonhommes de neige*
+
+![Un grand sapin décoré au milieu d'une plaine enneigée, entouré de cadeaux et de cannes en sucre géantes](../../../assets/wiki/noel-2016-sapin.webp)
+*Le sapin de Noël, entouré de cadeaux et de cannes en sucre*
+
 ## 2017
 - Courant 2017 : Fritecraft quitte son VPS pour un serveur physique, où il a sa propre machine virtuelle Linux, avec trois fois plus de ressources.
 - Janvier 2017 : Les armes légendaires font leur apparition. Les quêtes pour obtenir les précurseurs sont relativement simples … Les adorations donnent des bonus pour les talents.
