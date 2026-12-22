@@ -313,6 +313,9 @@ starlight-theme-select label {
 	box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55);
 }
 .sl-markdown-content figure.fc-polaroid { margin-block: 2.5rem 1.5rem; }
+/* Petite image cliquable (page Histoire) : taille réduite, l'image entière s'ouvre au clic */
+.sl-markdown-content figure.fc-vignette { margin: 1rem auto; max-width: 28rem; }
+.sl-markdown-content figure.fc-vignette img { display: block; width: 100%; height: auto; margin: 0; border: 1px solid var(--fc-bord); border-radius: 2px; }
 /* Image de groupe (page Divinités) : toute la largeur du texte */
 .sl-markdown-content figure.fc-groupe { margin: 1.5rem 0; }
 .sl-markdown-content figure.fc-groupe img {

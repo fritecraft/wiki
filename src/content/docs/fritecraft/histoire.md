@@ -5,7 +5,13 @@ title: "Histoire de Fritecraft"
 L’idée du blog ayant été abandonnée au profit d’un channel #News dans Discord, voici un résumé des principales évolutions de Fritecraft depuis son ouverture.
 ## 2012
 - 14 Avril 2011 : création de Fritegirl
-- janvier 2012 : création d’un serveur privé vanilla, hébergé sur un simple PC portable.
+- janvier 2012 : création d’un serveur privé vanilla, hébergé sur un simple PC portable. Le tout premier démarrage a lieu le 2 janvier 2012, sur un vieux portable doté de 512 Mo de RAM, en version 1.0.1 de Minecraft.
+
+<figure class="fc-vignette">
+<a href="/pages/histoire/premier-demarrage-2012.webp?v=de4733b1dd" target="_blank" rel="noopener"><img src="/pages/histoire/premier-demarrage-2012.webp?v=de4733b1dd" alt="Les journaux du tout premier démarrage du serveur, le 2 janvier 2012, avec l'avertissement « NOT ENOUGH RAM! »" width="1405" height="765" loading="lazy"></a>
+<figcaption>Les journaux du tout premier démarrage, le 2 janvier 2012 : le serveur râle déjà de ne pas avoir assez de RAM (cliquer pour agrandir)</figcaption>
+</figure>
+
 - mars 2012 : le serveur migre sur Bukkit
 - 21 avril 2012 : le serveur est public, et déménage chez un hébergeur low cost.
 - Quelques heures plus tard : premier grief
