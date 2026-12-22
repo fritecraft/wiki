@@ -65,6 +65,10 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 
 - Février 2014 : Le retour de Bouquenia (transformée grâce à une utilisation très intensive de WorldEdit). L’archipel devient presque une ile géante. Les 8 Déèsses actuelles sont officialisées, même si aucun élement de gameplay n’a encore été introduit. Apparition du premier pack de texture officiel, qui remplaçait les peintures uniquement.
 - Mars 2014 : le donjon de la fortune, qui représente le véritable premier « secret ». Localisé quelque part dans l’Ile Divine, il renfermait un coffre avec 108 loots possibles. Ce coffre est devenu l’actuel Coffre Divin, mais le secret existe toujours. Puis, la première Anomalie ! Elle était un peu bizarre, mais ne faisait pas réellement peur. Et les émissaires n’étaient pas si puissants. Enfin, le système de d’Adoration et Faveur Divine est créé, et l’Ile Divine prend tout son sens en tant que lieu de culte. La Faveur Divine remplace la monaie générique.
+
+![Une salle de pierre claire où des blocs aux couleurs des déesses bordent un bassin sombre, sous une plaque « Donjon de la Fortune »](../../../assets/wiki/donjon-fortune-2014.webp)
+*L’Ile Divine cachait de petits secrets, comme ce système de coffres pour obtenir du loot bonus. On y voit aussi le premier pack de textures officiel du serveur, au look réaliste.*
+
 - 20 avril 2014 : la 2ème vidéo de présentation du serveur, qui montre la nouvelle face de Bouquenia et les constructions des joueurs.
 - 12 décembre 2014 : Adieu CraftBukkit, bonjour Spigot ! Pour la petite histoire, le développement de Bukkit n’était plus légal, le projet a été plus ou moins réinventé en gardant l’API CraftBukkit pour les plugins, mais sans distribution de fichier .jar, il fallait le compiler sois-même.
 ## 2015
