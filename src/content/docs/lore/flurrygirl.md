@@ -9,7 +9,7 @@ sidebar:
 <!-- Page écrite à la main. Fiche et légende reprises de l'ancienne page « Divinités » ; la commande /lore du bot Discord lit cette page (code/discord/outils/extraire_lore.py) : garder la fiche (classe fc-fiche) et le premier paragraphe de légende juste après. -->
 
 <figure class="fc-baroque">
-<img src="/pages/divinites/illustrations/flurrygirl-portrait.webp?v=7e9bd2aa57" alt="Portrait baroque de Flurrygirl" width="1000" height="1000">
+<img src="/pages/divinites/illustrations/flurrygirl-portrait.webp?v=48ed2d7ed0" alt="Portrait baroque de Flurrygirl" width="1000" height="1000">
 </figure>
 
 <div class="fc-fiche" style="--fc-c:#3ab3da">

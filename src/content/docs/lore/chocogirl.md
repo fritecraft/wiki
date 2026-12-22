@@ -9,7 +9,7 @@ sidebar:
 <!-- Page écrite à la main. Fiche et légende reprises de l'ancienne page « Divinités » ; la commande /lore du bot Discord lit cette page (code/discord/outils/extraire_lore.py) : garder la fiche (classe fc-fiche) et le premier paragraphe de légende juste après. -->
 
 <figure class="fc-baroque">
-<img src="/pages/divinites/illustrations/chocogirl-portrait.webp?v=1205c0418e" alt="Portrait baroque de Chocogirl" width="1000" height="1000">
+<img src="/pages/divinites/illustrations/chocogirl-portrait.webp?v=a2c870e993" alt="Portrait baroque de Chocogirl" width="1000" height="1000">
 </figure>
 
 <div class="fc-fiche" style="--fc-c:#835432">
