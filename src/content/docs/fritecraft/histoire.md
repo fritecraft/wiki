@@ -111,6 +111,14 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 
 - Mai 2016 : Création du système d’émeraudes pour les échanges. La Faveur Divine change pour être un système de récompense.
 - Aout 2016 : Création du serveur Discord ! Dès le début, le channel de discussion discord était relié au tchat in-game.
+- Courant 2016 : un nouveau plugin pour les mini-jeux fait son apparition : le Dé à Coudre. Des arènes sont construites pour les divinités.
+
+![Un joueur au milieu d'une arène du Dé à Coudre, un bassin d'eau sombre entouré de champignons géants rouges](../../../assets/wiki/de-a-coudre-2016-arene-champignon.webp)
+*Une arène du Dé à Coudre, au milieu des champignons*
+
+![Un joueur au bord d'une arène du Dé à Coudre, dont le bassin contient déjà des blocs posés, entre de grands arbres](../../../assets/wiki/de-a-coudre-2016-arene-joueur.webp)
+*Une autre arène : les blocs posés par les sauts se voient dans le bassin*
+
 - Septembdre 2016 : L’ère des Mini-Jeux, parmis lesquel le très populaire Cube Runner.
 - 18 Septembre 2016 : Vidéo de présentation du nouveau monde Survie, avec ses magnifiques biomes uniques.
 - Décembre 2016 : Grand évenement de Noel, avec la création d’une nouvelle zone, des quêtes, des nouveaux items à collectionner. C’est l’apparition des nouveaux skins pour armes et outils, ainsi que de nouvelles recettes de construction. L’event proposait aussi des crafts, des loots, de nouveaux mobs, une map parkour et un miniboss.
