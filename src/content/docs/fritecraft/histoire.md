@@ -109,6 +109,11 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 ## 2017
 - Courant 2017 : Fritecraft quitte son VPS pour un serveur physique, où il a sa propre machine virtuelle Linux, avec trois fois plus de ressources.
 - Janvier 2017 : Les armes légendaires font leur apparition. Les quêtes pour obtenir les précurseurs sont relativement simples … Les adorations donnent des bonus pour les talents, et la guilde des chasseurs est créée.
+- Début 2017 : les premiers crafts personnalisés, avec de nouveaux objets.
+
+![Un établi où huit pièces entourent un lingot d'or pour fabriquer un lingot violet](../../../assets/wiki/craft-2017-lingot.webp)
+*Un des premiers crafts personnalisés : huit pièces autour d’un lingot d’or donnent un lingot violet*
+
 - Février 2017 : les tout premiers skins pour elytres, à obtenir en farmant bien comme il faut.
 - Avril 2017 : Event pour l’anniversaire de Fritegirl et du Serveur, avec la création d’une nouvelle zone mythique, et plein d’objets fun à collectionner.
 - Mai 2017 : le système de rareté de loot est créé.
