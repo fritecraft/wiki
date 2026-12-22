@@ -219,6 +219,11 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 ## 2022
 - Juin 2022 : passage en 1.18.2, avec plusieurs incompatibilités de plugins. Le plugin de quêtes est abandonné.
 - Août 2022 : début de la refonte du pack de ressources pour se passer d'OptiFine. Les modèles des objets sont désormais générés par des scripts, et les objets passent sur MMOItems.
+- Août 2022 : tests de génération d’un nouveau monde de ressources, avec des biomes personnalisés.
+
+![Un canyon aux parois de pierre, traversé de cascades, entre des forêts et des prairies fleuries](../../../assets/wiki/monde-ressources-2022-canyon.webp)
+*Un essai de génération du nouveau monde de ressources : un canyon et ses cascades*
+
 - Septembre 2022 : arrêt du serveur, faute de temps pour l'administrer. Le serveur est sauvegardé et archivé : rien n'est supprimé.
 - La même année : passage sur un autre serveur physique, encore plus puissant, mais Fritecraft n'y est pas relancé.
 ## 2023
