@@ -8,6 +8,10 @@ sidebar:
 
 <!-- Page écrite à la main. Fiche et légende reprises de l'ancienne page « Divinités » ; la commande /lore du bot Discord lit cette page (code/discord/outils/extraire_lore.py) : garder la fiche (classe fc-fiche) et le premier paragraphe de légende juste après. -->
 
+<figure class="fc-baroque">
+<img src="/pages/divinites/illustrations/hamburgirl-portrait.webp?v=ee403d7466" alt="Portrait baroque de Hamburgirl" width="1000" height="1000">
+</figure>
+
 <div class="fc-fiche" style="--fc-c:#b02e26">
 <div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/divinites/red_candle.png" alt="Bougie rouge" title="Bougie rouge" width="64" height="64" loading="lazy"><span><img src="/pages/divinites/cooked_beef.png" alt="Steak" title="Steak" width="48" height="48" loading="lazy"><img src="/pages/divinites/iron_axe.png" alt="Hache en fer" title="Hache en fer" width="48" height="48" loading="lazy"><img src="/pages/divinites/redstone.png" alt="Poudre de redstone" title="Poudre de redstone" width="48" height="48" loading="lazy"></span></div>
 <div class="fc-fiche-texte">

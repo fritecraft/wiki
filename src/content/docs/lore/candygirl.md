@@ -8,6 +8,10 @@ sidebar:
 
 <!-- Page écrite à la main. Fiche et légende reprises de l'ancienne page « Divinités » ; la commande /lore du bot Discord lit cette page (code/discord/outils/extraire_lore.py) : garder la fiche (classe fc-fiche) et le premier paragraphe de légende juste après. -->
 
+<figure class="fc-baroque">
+<img src="/pages/divinites/illustrations/candygirl-portrait.webp?v=059c3f3505" alt="Portrait baroque de Candygirl" width="1000" height="1000">
+</figure>
+
 <div class="fc-fiche" style="--fc-c:#8932b8">
 <div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/divinites/purple_candle.png" alt="Bougie violette" title="Bougie violette" width="64" height="64" loading="lazy"><span><img src="/pages/divinites/sugar.png" alt="Sucre" title="Sucre" width="48" height="48" loading="lazy"><img src="/pages/divinites/ender_pearl.png" alt="Perle de l’Ender" title="Perle de l’Ender" width="48" height="48" loading="lazy"><img src="/pages/divinites/honey_bottle.png" alt="Fiole de miel" title="Fiole de miel" width="48" height="48" loading="lazy"></span></div>
 <div class="fc-fiche-texte">

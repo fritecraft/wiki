@@ -8,6 +8,10 @@ sidebar:
 
 <!-- Page écrite à la main. Fiche et légende reprises de l'ancienne page « Divinités » ; la commande /lore du bot Discord lit cette page (code/discord/outils/extraire_lore.py) : garder la fiche (classe fc-fiche) et le premier paragraphe de légende juste après. -->
 
+<figure class="fc-baroque">
+<img src="/pages/divinites/illustrations/chocogirl-portrait.webp?v=1205c0418e" alt="Portrait baroque de Chocogirl" width="1000" height="1000">
+</figure>
+
 <div class="fc-fiche" style="--fc-c:#835432">
 <div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/divinites/brown_candle.png" alt="Bougie marron" title="Bougie marron" width="64" height="64" loading="lazy"><span><img src="/pages/divinites/cocoa_beans.png" alt="Fèves de cacao" title="Fèves de cacao" width="48" height="48" loading="lazy"><img src="/pages/divinites/bow.png" alt="Arc" title="Arc" width="48" height="48" loading="lazy"><img src="/pages/divinites/saddle.png" alt="Selle" title="Selle" width="48" height="48" loading="lazy"></span></div>
 <div class="fc-fiche-texte">

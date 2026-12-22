@@ -8,6 +8,10 @@ sidebar:
 
 <!-- Page écrite à la main. Fiche et légende reprises de l'ancienne page « Divinités » ; la commande /lore du bot Discord lit cette page (code/discord/outils/extraire_lore.py) : garder la fiche (classe fc-fiche) et le premier paragraphe de légende juste après. -->
 
+<figure class="fc-baroque">
+<img src="/pages/divinites/illustrations/fritegirl-portrait.webp?v=44d8267384" alt="Portrait baroque de Fritegirl" width="1000" height="1000">
+</figure>
+
 <div class="fc-fiche" style="--fc-c:#fed83d">
 <div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/divinites/yellow_candle.png" alt="Bougie jaune" title="Bougie jaune" width="64" height="64" loading="lazy"><span><img src="/pages/divinites/baked_potato.png" alt="Pomme de terre cuite" title="Pomme de terre cuite" width="48" height="48" loading="lazy"><img src="/pages/divinites/golden_sword.png" alt="Épée en or" title="Épée en or" width="48" height="48" loading="lazy"><img src="/pages/divinites/gold_ingot.png" alt="Lingot d’or" title="Lingot d’or" width="48" height="48" loading="lazy"></span></div>
 <div class="fc-fiche-texte">

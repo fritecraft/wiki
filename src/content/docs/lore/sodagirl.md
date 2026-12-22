@@ -8,6 +8,10 @@ sidebar:
 
 <!-- Page écrite à la main. Fiche et légende reprises de l'ancienne page « Divinités » ; la commande /lore du bot Discord lit cette page (code/discord/outils/extraire_lore.py) : garder la fiche (classe fc-fiche) et le premier paragraphe de légende juste après. -->
 
+<figure class="fc-baroque">
+<img src="/pages/divinites/illustrations/sodagirl-portrait.webp?v=dfb3c60d0a" alt="Portrait baroque de Sodagirl" width="1000" height="1000">
+</figure>
+
 <div class="fc-fiche" style="--fc-c:#80c71f">
 <div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/divinites/lime_candle.png" alt="Bougie vert clair" title="Bougie vert clair" width="64" height="64" loading="lazy"><span><img src="/pages/divinites/potion.png" alt="Potion" title="Potion" width="48" height="48" loading="lazy"><img src="/pages/divinites/fishing_rod.png" alt="Canne à pêche" title="Canne à pêche" width="48" height="48" loading="lazy"><img src="/pages/divinites/trident.png" alt="Trident" title="Trident" width="48" height="48" loading="lazy"></span></div>
 <div class="fc-fiche-texte">

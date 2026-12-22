@@ -8,6 +8,10 @@ sidebar:
 
 <!-- Page écrite à la main. Fiche et légende reprises de l'ancienne page « Divinités » ; la commande /lore du bot Discord lit cette page (code/discord/outils/extraire_lore.py) : garder la fiche (classe fc-fiche) et le premier paragraphe de légende juste après. -->
 
+<figure class="fc-baroque">
+<img src="/pages/divinites/illustrations/soupegirl-portrait.webp?v=80502f6ae6" alt="Portrait baroque de Soupegirl" width="1000" height="1000">
+</figure>
+
 <div class="fc-fiche" style="--fc-c:#f9801d">
 <div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/divinites/orange_candle.png" alt="Bougie orange" title="Bougie orange" width="64" height="64" loading="lazy"><span><img src="/pages/divinites/mushroom_stew.png" alt="Ragoût de champignons" title="Ragoût de champignons" width="48" height="48" loading="lazy"><img src="/pages/divinites/lava_bucket.png" alt="Seau de lave" title="Seau de lave" width="48" height="48" loading="lazy"><img src="/pages/divinites/netherite_ingot.png" alt="Lingot de netherite" title="Lingot de netherite" width="48" height="48" loading="lazy"></span></div>
 <div class="fc-fiche-texte">

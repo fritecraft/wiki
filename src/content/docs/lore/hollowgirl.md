@@ -8,6 +8,10 @@ sidebar:
 
 <!-- Page écrite à la main. Fiche et légende reprises de l'ancienne page « Divinités » ; la commande /lore du bot Discord lit cette page (code/discord/outils/extraire_lore.py) : garder la fiche (classe fc-fiche) et le premier paragraphe de légende juste après. -->
 
+<figure class="fc-baroque">
+<img src="/pages/divinites/illustrations/hollowgirl-portrait.webp?v=13cf30495e" alt="Portrait baroque de Hollowgirl" width="1000" height="1000">
+</figure>
+
 <div class="fc-fiche" style="--fc-c:#4b4452">
 <div class="fc-fiche-icones"><img class="fc-bougie" src="/pages/divinites/black_candle.png" alt="Bougie noire" title="Bougie noire" width="64" height="64" loading="lazy"><span><img src="/pages/divinites/rotten_flesh.png" alt="Chair putréfiée" title="Chair putréfiée" width="48" height="48" loading="lazy"><img src="/pages/divinites/bone.png" alt="Os" title="Os" width="48" height="48" loading="lazy"><img src="/pages/divinites/wither_skeleton_skull.png" alt="Crâne de wither squelette" title="Crâne de wither squelette" width="48" height="48" loading="lazy"></span></div>
 <div class="fc-fiche-texte">
