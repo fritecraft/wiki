@@ -13,7 +13,17 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 
 ![La Dynmap de Bouquenia en 2012](../../../assets/wiki/dynmap-2012-05.jpg)
 
-- Mai 2012 : le premier Event du serveur, la nuit des morts-vivants ! Pendant la nuit perpétuelle pendant 3 jours, les spawns de squelettes et zombies étaient autorisés dans le village.
+- Mai 2012 : le premier Event du serveur, la nuit des morts-vivants ! Pendant la nuit perpétuelle pendant 3 jours, les spawns de squelettes et zombies étaient autorisés et augmentés dans le village. Les joueurs pouvaient récolter le tout premier objet personnalisé du serveur : des « jetons ». Il y a eu beaucoup de morts, et chaque joueur qui mourait laissait derrière lui une pancarte en guise de pierre tombale.
+
+![Une rue du village en pleine nuit des morts-vivants](../../../assets/wiki/morts-vivants-2012-rue.webp)
+*Dans le village, pendant la nuit perpétuelle*
+
+![Le village vu d'en haut, plongé dans la nuit](../../../assets/wiki/morts-vivants-2012-village.webp)
+*Le village vu d'en haut*
+
+![Une pancarte plantée dans l'herbe, avec la mention RIP, la date et l'heure de la mort](../../../assets/wiki/morts-vivants-2012-pancarte.webp)
+*Une pierre tombale : chaque mort laissait sa pancarte (le pseudo du joueur est masqué)*
+
 - Juin 2012 : premier concours créatif, la construction d’un Phare pour Bouquenia.
 - 12 aout 2012 : Souffrances avec le passage en 1.3, seuls 4 des 12 « plugins indispensables » sont encore utilisés par le serveurs. Parmi les 8 autres, on retrouve Essentials, LWC ou encore PermissionsEx
 - 21 aout 2012 : la première vidéo de présentation, super moche
