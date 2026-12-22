@@ -51,8 +51,8 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 ![L'Ile Divine, de nuit, au pied de ses falaises](../../../assets/wiki/ile-divine-2014-nuit.webp)
 *L’Ile Divine, de nuit*
 
-![La statue de Nuggetgirl, bleue, sur son socle sombre](../../../assets/wiki/ile-divine-2014-nuggetgirl.webp)
-*La statue de Nuggetgirl*
+![La statue de Nuggetsgirl, bleue, sur son socle sombre](../../../assets/wiki/ile-divine-2014-nuggetgirl.webp)
+*La statue de Nuggetsgirl*
 
 ![La statue de Fritegirl, dorée, sur son socle sombre](../../../assets/wiki/ile-divine-2014-fritegirl.webp)
 *La statue de Fritegirl*
@@ -141,6 +141,11 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 - Avril 2017 : Event pour l’anniversaire de Fritegirl et du Serveur, avec la création d’une nouvelle zone mythique, et plein d’objets fun à collectionner.
 - Mai 2017 : le système de rareté de loot est créé.
 - Juin 2017 : Event du Festival, l’ile qui ouvre pendant les vacances d’été avec le max d’activité ! C’est aussi l’occasion de revoir le système d’adorations, afin de renforcer l’idendité avec chaque Déèsse : les actions à réaliser sont maintenant en lien thématique avec la Déèsse, et les boosts de talents sont repensés. « Fritecraft V6 » est lancé.
+- Juin 2017 : création de la citadelle de Nuggetsgirl, un lieu qui permet de créer de nouvelles quêtes.
+
+![La citadelle de Nuggetsgirl : un grand château de style japonais, aux toits étagés, dominant un jardin](../../../assets/wiki/citadelle-nuggetgirl-2017.webp)
+*La citadelle de Nuggetsgirl*
+
 - Aout 2017 : Nouveau système de loot pour les Boss, qui est maintenant plus dynamique et aléatoire (sacs de loots). Le sytème de rang a été repensé : le clergé actuel est créé.
 - Décembre 2017 : Les mines de Flurrygirl sont relookés pour accueillir les festivités de Noel, avec un marché de Noel, du Parkour, un labyrinthe, des quêtes, et des objets à collectionner.
 ## 2018
