@@ -108,11 +108,19 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 - Décembre 2016 : Grand évenement de Noel, avec la création d’une nouvelle zone, des quêtes, des nouveaux items à collectionner. C’est l’apparition des nouveaux skins pour armes et outils, ainsi que de nouvelles recettes de construction.
 ## 2017
 - Courant 2017 : Fritecraft quitte son VPS pour un serveur physique, où il a sa propre machine virtuelle Linux, avec trois fois plus de ressources.
-- Janvier 2017 : Les armes légendaires font leur apparition. Les quêtes pour obtenir les précurseurs sont relativement simples … Les adorations donnent des bonus pour les talents, et la guilde des chasseurs est créée.
+- Janvier 2017 : Les armes légendaires font leur apparition. Les quêtes pour obtenir les précurseurs sont relativement simples … Les adorations donnent des bonus pour les talents.
 - Début 2017 : les premiers crafts personnalisés, avec de nouveaux objets.
 
 ![Un établi où huit pièces entourent un lingot d'or pour fabriquer un lingot violet](../../../assets/wiki/craft-2017-lingot.webp)
 *Un des premiers crafts personnalisés : huit pièces autour d’un lingot d’or donnent un lingot violet*
+
+- Début 2017 : création de la guilde des chasseurs. Il s’agissait d’un plugin qui comptait les kills de mobs de chaque joueur et permettait d’afficher des statistiques. La guilde servait de panthéon des meilleurs chasseurs de mobs du serveur.
+
+![L'entrée en bois et en pierre de la Guilde des Chasseurs, avec son nom écrit au-dessus de la porte](../../../assets/wiki/guilde-chasseurs-2017-entree.webp)
+*L’entrée de la Guilde des Chasseurs*
+
+![Le panthéon : des statues de joueurs alignées sur une estrade, avec une plaque indiquant leur rang et leur nombre de kills](../../../assets/wiki/guilde-chasseurs-2017-pantheon.webp)
+*Le panthéon des meilleurs chasseurs : une statue par joueur, avec son rang et son nombre de kills*
 
 - Février 2017 : les tout premiers skins pour elytres, à obtenir en farmant bien comme il faut.
 - Avril 2017 : Event pour l’anniversaire de Fritegirl et du Serveur, avec la création d’une nouvelle zone mythique, et plein d’objets fun à collectionner.
