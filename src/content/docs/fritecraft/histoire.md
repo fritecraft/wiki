@@ -34,13 +34,13 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 
 - Juin 2012 : premier concours créatif, la construction d’un Phare pour Bouquenia.
 - 12 aout 2012 : Souffrances avec le passage en 1.3, seuls 4 des 12 « plugins indispensables » sont encore utilisés par le serveurs. Parmi les 8 autres, on retrouve Essentials, LWC ou encore PermissionsEx
-- 21 aout 2012 : la première vidéo de présentation, super moche. Elle est très mal réalisée, avec des animations pourries. Elle montre qu’à l’époque, le serveur avait un mode PVP et que les joueurs pouvaient construire sur Bouquenia. Il y avait une warp room, et le grand donjon des ruines de Fritegirl était déjà présent.
+- 21 aout 2012 : la première vidéo de présentation, super moche. Elle est très mal réalisée, avec des animations pourries. Elle montre qu’à l’époque, le serveur avait un mode PVP et que les joueurs pouvaient construire sur Bouquenia. Il y avait une warp room, et le grand donjon des ruines de Fritegirl était déjà présent. On y découvre aussi le plugin antigrief et le spawn.
 
 ![Une salle aux murs de bouleau et au plafond de bois, avec des blocs de TNT et un joueur au fond](../../../assets/wiki/video-2012-salle.webp)
-*Une image de la vidéo : une salle aménagée, avec ses blocs de TNT*
+*Le plugin antigrief, présenté dans la vidéo*
 
-![L'intérieur d'un donjon de pierre moussue, avec un arbre, des bibliothèques et des toiles d'araignée](../../../assets/wiki/video-2012-donjon-interieur.webp)
-*Une image de la vidéo : l’intérieur d’un donjon*
+![Le spawn : une salle de pierre moussue avec un arbre, des bibliothèques et des toiles d'araignée](../../../assets/wiki/video-2012-donjon-interieur.webp)
+*Le spawn, tel qu’on le voit dans la vidéo*
 
 ![Les ruines de pierre du grand donjon, au milieu des collines, sous le texte « Un donjon géant. Plus de 25 niveaux, tous uniques »](../../../assets/wiki/video-2012-donjon-geant.webp)
 *Le grand donjon des ruines de Fritegirl : « plus de 25 niveaux, tous uniques »*
