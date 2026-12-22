@@ -256,7 +256,7 @@ def main():
                   f'description: "Les actions qui rapportent de l\'XP d\'adoration à {nomdiv}."\n'
                   f'sidebar:\n  label: "{nomdiv}"\n  order: {ordre}\n---\n\n'
                   '<!-- Page générée par generators/gen_adorations.py depuis adorations.yml : ne pas modifier à la main. -->\n\n')
-        intro = (f"{theme} Retrouvez la déesse dans la page [Divinités](/lore/divinites/) et le fonctionnement des niveaux dans la page "
+        intro = (f"{theme} Retrouvez la déesse sur [sa page](/lore/{nomdiv.lower()}/) et le fonctionnement des niveaux dans la page "
                  f"[Adorations](/fritecraft/adorations/).\n\n"
                  f"Chaque action ci-dessous fait gagner de l'XP d'adoration à **{nomdiv}**. **{total} actions** au total.\n\n")
         (OUT / f'{nomdiv.lower()}.md').write_text(entete + intro + '\n'.join(corps), encoding='utf-8')

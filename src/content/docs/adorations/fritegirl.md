@@ -8,7 +8,7 @@ sidebar:
 
 <!-- Page générée par generators/gen_adorations.py depuis adorations.yml : ne pas modifier à la main. -->
 
-Or, butins de monstres, exploration, épées. Retrouvez la déesse dans la page [Divinités](/lore/divinites/) et le fonctionnement des niveaux dans la page [Adorations](/fritecraft/adorations/).
+Or, butins de monstres, exploration, épées. Retrouvez la déesse sur [sa page](/lore/fritegirl/) et le fonctionnement des niveaux dans la page [Adorations](/fritecraft/adorations/).
 
 Chaque action ci-dessous fait gagner de l'XP d'adoration à **Fritegirl**. **69 actions** au total.
 
