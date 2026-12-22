@@ -66,6 +66,10 @@ Les albums se remplissent par **découvertes** : une case par biome, créature, 
 - L'**Atlas** et le **Bestiaire** ne se remplissent que dans les mondes d'exploration (Survie et Ressources) ; l'**Exploration des structures**, dans le monde Ressources, son Nether et son End.
 - Les albums d'objets se remplissent quand vous **ramassez** ou **fabriquez** l'objet, ou quand vous le trouvez dans un **coffre au trésor** que vous êtes le premier à ouvrir.
 
+## L'album de polaroïds
+
+Les [photos rares des neuf divinités](/aventures/polaroids/), trouvées dans les coffres, se collent dans un album à part.
+
 ## Règles du jeu
 
 - Votre progression est **la même dans tous les mondes** de survie : rien ne se recommence en changeant de monde.
@@ -80,6 +84,7 @@ Les albums se remplissent par **découvertes** : une case par biome, créature, 
 | `/quetes` | ouvre les quêtes des déesses (aussi `/offrandes`) |
 | `/collections` | ouvre les collections |
 | `/atlas` | ouvre l'Atlas de l'archipel |
+| `/polaroids` | ouvre l'album de polaroïds (aussi `/album`) |
 | `/structures` | ouvre l'Exploration des structures |
 | `/bestiaire` | ouvre le Bestiaire |
 | `/herbier` | ouvre l'Herbier |
