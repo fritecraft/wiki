@@ -301,6 +301,19 @@ starlight-theme-select label {
 	.sl-markdown-content .fc-fiche img.fc-portrait { order: -1; height: 180px; margin: 0; }
 }
 
+/* Illustrations des pages de divinités (public/pages/divinites/illustrations/) :
+   portrait baroque en haut de page (.fc-baroque), polaroïd en bas de page (.fc-polaroid). */
+.sl-markdown-content :is(figure.fc-baroque, figure.fc-polaroid) { margin: 2rem auto; max-width: 30rem; }
+.sl-markdown-content :is(figure.fc-baroque, figure.fc-polaroid) img {
+	display: block;
+	width: 100%;
+	height: auto;
+	margin: 0;
+	border-radius: 3px;
+	box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55);
+}
+.sl-markdown-content figure.fc-polaroid { margin-block: 2.5rem 1.5rem; }
+
 /* ---------- Pages à fiches : légende des couleurs (Talents) ---------- */
 .sl-markdown-content .fc-legende { display: flex; flex-wrap: wrap; gap: 1rem; font-size: var(--sl-text-sm); color: var(--sl-color-gray-3); }
 .fc-legende span::before {

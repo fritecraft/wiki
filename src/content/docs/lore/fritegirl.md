@@ -46,4 +46,8 @@ Quand vous progressez auprès de Fritegirl, ses talents favoris gagnent de l'exp
 
 Ses [progrès](/progres/fritegirl/) : des épées, des monstres, des potions et de l'exploration. Dans le menu des collections, son lieu s'appelle **Arène de Fritegirl** et sa collection **Lame et magie** : elle compte les monstres vaincus, les objets enchantés. Chaque jour, Fritegirl vous demande aussi une offrande, et chaque semaine une quête (voir [les quêtes des déesses](/plugins/fritequests/#les-quêtes-des-déesses)).
 
+<figure class="fc-polaroid">
+<img src="/pages/divinites/illustrations/fritegirl-polaroid.webp?v=4cc7372ca5" alt="Polaroïd de Fritegirl, dans une cathédrale en ruines, appuyée sur une épée dorée" width="1000" height="1105" loading="lazy">
+</figure>
+
 Retour à la page des [divinités](/lore/divinites/).
