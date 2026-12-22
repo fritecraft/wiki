@@ -46,6 +46,23 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 *La première crypte*
 
 ## 2014
+- Courant 2014 : création de l’Ile Divine, pour rendre hommage aux 8 déesses. Une île avec des statues à leur effigie, décorée pour lui donner un côté mystique.
+
+![L'Ile Divine, de nuit, au pied de ses falaises](../../../assets/wiki/ile-divine-2014-nuit.webp)
+*L’Ile Divine, de nuit*
+
+![La statue de Nuggetgirl, bleue, sur son socle sombre](../../../assets/wiki/ile-divine-2014-nuggetgirl.webp)
+*La statue de Nuggetgirl*
+
+![La statue de Fritegirl, dorée, sur son socle sombre](../../../assets/wiki/ile-divine-2014-fritegirl.webp)
+*La statue de Fritegirl*
+
+![La statue de Hamburgirl, rouge, sur son socle sombre](../../../assets/wiki/ile-divine-2014-hamburgirl.webp)
+*La statue de Hamburgirl*
+
+![La statue de Sodagirl, verte, sur son socle sombre](../../../assets/wiki/ile-divine-2014-sodagirl.webp)
+*La statue de Sodagirl*
+
 - Février 2014 : Le retour de Bouquenia (transformée grâce à une utilisation très intensive de WorldEdit). L’archipel devient presque une ile géante. Les 8 Déèsses actuelles sont officialisées, même si aucun élement de gameplay n’a encore été introduit. Apparition du premier pack de texture officiel, qui remplaçait les peintures uniquement.
 - Mars 2014 : le donjon de la fortune, qui représente le véritable premier « secret ». Localisé quelque part dans l’Ile Divine, il renfermait un coffre avec 108 loots possibles. Ce coffre est devenu l’actuel Coffre Divin, mais le secret existe toujours. Puis, la première Anomalie ! Elle était un peu bizarre, mais ne faisait pas réellement peur. Et les émissaires n’étaient pas si puissants. Enfin, le système de d’Adoration et Faveur Divine est créé, et l’Ile Divine prend tout son sens en tant que lieu de culte. La Faveur Divine remplace la monaie générique.
 - 20 avril 2014 : la 2ème vidéo de présentation du serveur, qui montre la nouvelle face de Bouquenia et les constructions des joueurs.
