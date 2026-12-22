@@ -24,6 +24,14 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 ![Une pancarte plantée dans l'herbe, avec la mention RIP, la date et l'heure de la mort](../../../assets/wiki/morts-vivants-2012-pancarte.webp)
 *Une pierre tombale : chaque mort laissait sa pancarte*
 
+- Mai 2012 : un mois après l’ouverture du serveur, création de la toute première boutique. Bien sûr, le système d’économie était très rudimentaire et absolument pas équilibré.
+
+![Un couloir de pierre avec des comptoirs en bois, où des outils et des armes sont exposés au-dessus de panneaux de prix](../../../assets/wiki/boutique-2012-interieur.webp)
+*L’intérieur de la toute première boutique : un panneau « Buy » et un prix sous chaque objet*
+
+![Le bâtiment de la boutique vu de l'extérieur : un long toit plat en pierre, de grandes baies vitrées et deux lampadaires](../../../assets/wiki/boutique-2012-exterieur.webp)
+*La toute première boutique, vue de l’extérieur*
+
 - Juin 2012 : premier concours créatif, la construction d’un Phare pour Bouquenia.
 - 12 aout 2012 : Souffrances avec le passage en 1.3, seuls 4 des 12 « plugins indispensables » sont encore utilisés par le serveurs. Parmi les 8 autres, on retrouve Essentials, LWC ou encore PermissionsEx
 - 21 aout 2012 : la première vidéo de présentation, super moche
