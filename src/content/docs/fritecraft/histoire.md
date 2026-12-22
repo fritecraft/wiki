@@ -82,6 +82,20 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 ## 2016
 - Mars 2016 : Abandon du subreddit, création de l’ancien site web avec WordPress. Le site est alors hébergé sur le même serveur Linux que le serveur de jeu.
 - Avril 2016 : Un nouveau pack de texture est construit pour le serveur, gardant les textures des items, mais qui remplace les blocs par des textures du pack Conquest.
+- Courant 2016 : le pack de ressources propose maintenant des objets avec de nouvelles textures. Il faut utiliser OptiFine pour les afficher sur les objets. Les objets sont ajoutés petit à petit dans les systèmes du serveur, notamment via des trocs avec les PNJ ou lors des events (Halloween, Noël, festival de l’été, anniversaire).
+
+![Un personnage en costume tient une épée aux textures personnalisées devant une ruine de pierre de Bouquenia](../../../assets/wiki/objets-2016-epee.webp)
+*Une épée aux nouvelles textures*
+
+![Le même personnage tient une pioche aux textures personnalisées](../../../assets/wiki/objets-2016-pioche.webp)
+*Une pioche aux nouvelles textures*
+
+![Un grand coffre rempli d'objets d'Halloween : sucettes, bonbons et costumes](../../../assets/wiki/objets-2016-halloween.webp)
+*Des objets d’Halloween : sucettes, bonbons, costumes…*
+
+![Un grand coffre rempli de fruits et de plats aux textures personnalisées](../../../assets/wiki/objets-2016-nourriture.webp)
+*Des fruits et des plats, eux aussi aux nouvelles textures*
+
 - Mai 2016 : Création du système d’émeraudes pour les échanges. La Faveur Divine change pour être un système de récompense.
 - Aout 2016 : Création du serveur Discord ! Dès le début, le channel de discussion discord était relié au tchat in-game.
 - Septembdre 2016 : L’ère des Mini-Jeux, parmis lesquel le très populaire Cube Runner.
