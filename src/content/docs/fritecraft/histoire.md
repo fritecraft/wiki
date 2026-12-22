@@ -101,6 +101,14 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 ![Un villageois derrière un comptoir de bois, avec « Maire de Chocotown » écrit au-dessus de lui](../../../assets/wiki/quetes-2016-maire-chocotown.webp)
 *Le maire de Chocotown, l’un des PNJ à rencontrer*
 
+- Courant 2016 : création d’un skin pour représenter Fritegirl. Un PNJ Fritegirl pouvait faire son apparition à un endroit symbolique de l’archipel, et proposait de transformer des pommes de terre en frites.
+
+![Le skin de Fritegirl, un personnage en tailleur sombre, au milieu de particules sur un fond noir](../../../assets/wiki/fritegirl-2016-skin.webp)
+*Le skin de Fritegirl*
+
+![Le PNJ Fritegirl sur une estrade en bois, entre un gâteau et un cadeau rouge](../../../assets/wiki/fritegirl-2016-pnj.webp)
+*Le PNJ Fritegirl, prêt à transformer les pommes de terre en frites*
+
 - Mai 2016 : Création du système d’émeraudes pour les échanges. La Faveur Divine change pour être un système de récompense.
 - Aout 2016 : Création du serveur Discord ! Dès le début, le channel de discussion discord était relié au tchat in-game.
 - Septembdre 2016 : L’ère des Mini-Jeux, parmis lesquel le très populaire Cube Runner.
