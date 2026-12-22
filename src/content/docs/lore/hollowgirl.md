@@ -50,4 +50,8 @@ Hollowgirl n'a aucun talent favori : son adoration ne fait progresser aucun [tal
 
 Hollowgirl n'a pas de page de progrès, et ne demande ni offrande ni quête : elle ne vit que dans le menu des collections. Son lieu, **Les deux visages de Hollowgirl**, propose trois collections : la combattre (**Veilleur de la nuit** : les morts-vivants vaincus) ou la servir (**Tribut à Hollowgirl** : les bêtes sacrifiées ; **La faim est une prière** : chaque point de faim perdu). Voir [les collections](/plugins/fritequests/#une-collection-par-déesse).
 
+<figure class="fc-polaroid">
+<img src="/pages/divinites/illustrations/hollowgirl-polaroid.webp?v=bfa25a71d7" alt="Polaroïd de Hollowgirl, à genoux dans une grotte sombre, un crâne entre les mains" width="1000" height="1105" loading="lazy">
+</figure>
+
 Retour à la page des [divinités](/lore/divinites/).

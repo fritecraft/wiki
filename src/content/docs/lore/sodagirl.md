@@ -50,4 +50,8 @@ Quand vous progressez auprès de Sodagirl, ses talents favoris gagnent de l'exp�
 
 Ses [progrès](/progres/sodagirl/) : de l'eau, des poissons et des tridents. Dans le menu des collections, son lieu s'appelle **Côtes de Sodagirl** et sa collection **Marées et alambics** : elle compte les potions préparées, la distance parcourue à la nage, les algues et les cornichons de mer. Chaque jour, Sodagirl vous demande aussi une offrande, et chaque semaine une quête (voir [les quêtes des déesses](/plugins/fritequests/#les-quêtes-des-déesses)).
 
+<figure class="fc-polaroid">
+<img src="/pages/divinites/illustrations/sodagirl-polaroid.webp?v=3da052dbc1" alt="Polaroïd de Sodagirl, assise au bord d'un lagon, une fiole dans une main et un trident dans l'autre" width="1000" height="1105" loading="lazy">
+</figure>
+
 Retour à la page des [divinités](/lore/divinites/).

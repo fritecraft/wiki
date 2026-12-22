@@ -50,4 +50,8 @@ Quand vous progressez auprès de Chocogirl, ses talents favoris gagnent de l'exp
 
 Ses [progrès](/progres/chocogirl/) : du bois, des arcs et du chocolat. Dans le menu des collections, son lieu s'appelle **Bois de Chocogirl** et sa collection **Flèches et forêts** : elle compte les flèches qui touchent leur cible, les bûches coupées, les pousses plantées, les feuillages coupés. Chaque jour, Chocogirl vous demande aussi une offrande, et chaque semaine une quête (voir [les quêtes des déesses](/plugins/fritequests/#les-quêtes-des-déesses)).
 
+<figure class="fc-polaroid">
+<img src="/pages/divinites/illustrations/chocogirl-polaroid.webp?v=abb0537e98" alt="Polaroïd de Chocogirl, en forêt, un arc dans le dos, une cabosse de cacao à la main" width="1000" height="1105" loading="lazy">
+</figure>
+
 Retour à la page des [divinités](/lore/divinites/).

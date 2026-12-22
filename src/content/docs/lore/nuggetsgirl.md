@@ -50,4 +50,8 @@ Quand vous progressez auprès de Nuggetsgirl, ses talents favoris gagnent de l'e
 
 Ses [progrès](/progres/nuggetsgirl/) : des animaux, des cultures et des décorations. Dans le menu des collections, son lieu s'appelle **Champs de Nuggetsgirl** et sa collection **Ferme paisible** : elle compte les animaux qui ont un petit, les moutons tondus, les cactus et les bambous, les blocs suspects dégagés au pinceau. Chaque jour, Nuggetsgirl vous demande aussi une offrande, et chaque semaine une quête (voir [les quêtes des déesses](/plugins/fritequests/#les-quêtes-des-déesses)).
 
+<figure class="fc-polaroid">
+<img src="/pages/divinites/illustrations/nuggetsgirl-polaroid.webp?v=f81bcd676f" alt="Polaroïd de Nuggetsgirl, dans un champ de blé, un nugget à la main et un bol de nuggets" width="1000" height="1105" loading="lazy">
+</figure>
+
 Retour à la page des [divinités](/lore/divinites/).

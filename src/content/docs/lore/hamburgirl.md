@@ -50,4 +50,8 @@ Quand vous progressez auprès de Hamburgirl, ses talents favoris gagnent de l'ex
 
 Ses [progrès](/progres/hamburgirl/) : de la viande, de la redstone, des armures et des pelles. Dans le menu des collections, son lieu s'appelle **Terres de Hamburgirl** et sa collection **Terre et fonderie** : elle compte la terre, le sable, le gravier, l'argile et la boue creusés, les lingots fondus. Chaque jour, Hamburgirl vous demande aussi une offrande, et chaque semaine une quête (voir [les quêtes des déesses](/plugins/fritequests/#les-quêtes-des-déesses)).
 
+<figure class="fc-polaroid">
+<img src="/pages/divinites/illustrations/hamburgirl-polaroid.webp?v=5d2734d520" alt="Polaroïd de Hamburgirl, assise près d'une enclume, une masse sur l'épaule" width="1000" height="1105" loading="lazy">
+</figure>
+
 Retour à la page des [divinités](/lore/divinites/).

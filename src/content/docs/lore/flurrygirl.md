@@ -50,4 +50,8 @@ Quand vous progressez auprès de Flurrygirl, ses talents favoris gagnent de l'ex
 
 Ses [progrès](/progres/flurrygirl/) : de la neige, des cavernes et des minerais. Dans le menu des collections, son lieu s'appelle **Mines de Flurrygirl** et sa collection **Neiges et cristaux** : elle compte la neige creusée, les amas d'améthyste, les vagabonds vaincus. Chaque jour, Flurrygirl vous demande aussi une offrande, et chaque semaine une quête (voir [les quêtes des déesses](/plugins/fritequests/#les-quêtes-des-déesses)).
 
+<figure class="fc-polaroid">
+<img src="/pages/divinites/illustrations/flurrygirl-polaroid.webp?v=f666abf547" alt="Polaroïd de Flurrygirl, accroupie dans une grotte de glace, une pioche en diamant et un diamant dans la main" width="1000" height="1105" loading="lazy">
+</figure>
+
 Retour à la page des [divinités](/lore/divinites/).
