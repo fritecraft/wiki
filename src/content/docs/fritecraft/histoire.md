@@ -160,6 +160,20 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 
 ## 2018
 - Juin 2018 : Une partie de la gestion de Fritecraft peut maintenant se faire depuis GitHub, une plateforme de développement OpenSource.
+- Mi 2018 : un nouveau méga donjon, construit par l’un des joueurs, est testé. On y trouve des leviers cachés, des énigmes, des pièges, des salles infestées de mobs, des secrets à trouver et un boss final. Le serveur dispose d’un système de spawners de mobs personnalisés, mais les valeurs ont besoin de quelques changements.
+
+![Un couloir de pierre violette, avec une fosse de lave, où avancent deux joueurs](../../../assets/wiki/megadonjon-2018-couloir.webp)
+*Dans les couloirs du méga donjon, entre pièges et lave*
+
+![Un Squelette Wither debout sur un sol de dalles, entre deux bassins d'eau](../../../assets/wiki/megadonjon-2018-wither.webp)
+*Un Squelette Wither*
+
+![Une salle longue remplie de Squelettes Wither, avec plusieurs spawners](../../../assets/wiki/megadonjon-2018-salle.webp)
+*Une salle infestée de Squelettes Wither, et ses spawners*
+
+![Un joueur en armure de diamant affronte un groupe de Squelettes Wither autour de spawners](../../../assets/wiki/megadonjon-2018-combat.webp)
+*Le test des spawners : un joueur face à une horde de Squelettes Wither*
+
 - Aout 2018 : Changement majeur pour le système de loot, qui deviennent aléatoire, donnant ainsi plus de valeurs aux skins rares. Deux immenses donjons font leur apparition pour l’occasion. Compter environ 1H pour les explorer.
 ## 2019
 - Début 2019 : le site est cassé suite à une mauvaise manip.
