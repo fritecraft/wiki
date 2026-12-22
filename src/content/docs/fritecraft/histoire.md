@@ -22,7 +22,7 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 *Le village vu d'en haut*
 
 ![Une pancarte plantée dans l'herbe, avec la mention RIP, la date et l'heure de la mort](../../../assets/wiki/morts-vivants-2012-pancarte.webp)
-*Une pierre tombale : chaque mort laissait sa pancarte (le pseudo du joueur est masqué)*
+*Une pierre tombale : chaque mort laissait sa pancarte*
 
 - Juin 2012 : premier concours créatif, la construction d’un Phare pour Bouquenia.
 - 12 aout 2012 : Souffrances avec le passage en 1.3, seuls 4 des 12 « plugins indispensables » sont encore utilisés par le serveurs. Parmi les 8 autres, on retrouve Essentials, LWC ou encore PermissionsEx
