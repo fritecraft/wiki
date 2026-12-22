@@ -147,7 +147,17 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
 *La citadelle de Nuggetsgirl*
 
 - Aout 2017 : Nouveau système de loot pour les Boss, qui est maintenant plus dynamique et aléatoire (sacs de loots). Le sytème de rang a été repensé : le clergé actuel est créé.
-- Décembre 2017 : Les mines de Flurrygirl sont relookés pour accueillir les festivités de Noel, avec un marché de Noel, du Parkour, un labyrinthe, des quêtes, et des objets à collectionner.
+- Décembre 2017 : Les mines de Flurrygirl sont relookées pour accueillir les festivités de Noël. Un nouvel event, proche du village de Flurrygirl, propose un nouveau parkour, des quêtes, des collections, un marché de Noël et des mobs « boules de Noël ». Il y a aussi un défi : le labyrinthe de glace, l’un des nouveaux donjons du serveur.
+
+![Des cadeaux et des cannes en sucre géantes au pied d'une montagne enneigée](../../../assets/wiki/noel-2017-cadeaux.webp)
+*Des cadeaux et des cannes en sucre géantes au pied de la montagne enneigée*
+
+![Le marché de Noël : des étals en bois ornés d'étoiles et de guirlandes, sous la neige](../../../assets/wiki/noel-2017-marche.webp)
+*Le marché de Noël*
+
+![L'entrée du labyrinthe de glace, une grille au pied d'une cascade gelée](../../../assets/wiki/noel-2017-labyrinthe-glace.webp)
+*L’entrée du labyrinthe de glace*
+
 ## 2018
 - Juin 2018 : Une partie de la gestion de Fritecraft peut maintenant se faire depuis GitHub, une plateforme de développement OpenSource.
 - Aout 2018 : Changement majeur pour le système de loot, qui deviennent aléatoire, donnant ainsi plus de valeurs aux skins rares. Deux immenses donjons font leur apparition pour l’occasion. Compter environ 1H pour les explorer.
