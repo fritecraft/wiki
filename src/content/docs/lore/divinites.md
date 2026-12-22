@@ -12,6 +12,10 @@ Fritecraft tient son nom de sa toute première déesse, **Fritegirl**. Très vit
 
 Sur Fritecraft, chaque joueur honore **les neuf divinités à la fois**. Chacune a sa page, avec sa légende, ses domaines et ce qu'elle apporte en jeu.
 
+<figure class="fc-groupe">
+<img src="/pages/divinites/illustrations/divinites-grille.webp?v=c27915f4f5" alt="Les neuf divinités de Bouquenia en portrait : Nuggetsgirl, Fritegirl, Hamburgirl, Soupegirl, Hollowgirl, Sodagirl, Candygirl, Flurrygirl et Chocogirl" width="1600" height="1125">
+</figure>
+
 <nav class="fc-pantheon" aria-label="Les neuf divinités">
 <a href="/lore/nuggetsgirl/" style="--fc-c:#3c44aa"><img class="fc-avatar" src="/pages/divinites/skins/nuggetsgirl-tete.webp?v=68ec64ba3c" alt="" width="48" height="48" loading="lazy"><span><b>Nuggetsgirl</b><small>Pacifisme et commerce</small></span></a>
 <a href="/lore/fritegirl/" style="--fc-c:#fed83d"><img class="fc-avatar" src="/pages/divinites/skins/fritegirl-tete.webp?v=6e89c8e77d" alt="" width="48" height="48" loading="lazy"><span><b>Fritegirl</b><small>Combat, force et magie</small></span></a>
