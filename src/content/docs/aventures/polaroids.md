@@ -9,11 +9,19 @@ Des **photos des neuf divinités** circulent dans Bouquenia. Elles sont **rares*
 
 ## Trouver un polaroïd
 
-Les polaroïds se trouvent dans les **coffres des structures** : donjons, temples, ruines, mines… Chaque trouvaille donne une des neuf divinités **au hasard**. Vous pouvez donc tomber sur une photo que vous avez déjà : gardez-la pour un échange.
+Les polaroïds se trouvent dans les **coffres des structures** : donjons, temples, ruines, mines… Chaque trouvaille donne une photo **au hasard**, toutes collections confondues. Vous pouvez donc tomber sur une photo que vous avez déjà : gardez-la pour un échange.
 
-<figure class="fc-vignette">
-<img src="/pages/polaroids/objet.webp?v=0998b2cd" alt="Fiche de l'objet Polaroïd de Hamburgirl, de rareté Épique" width="1340" height="263" loading="lazy">
-</figure>
+Chaque objet porte le nom de la divinité, et sa description indique sa **collection**.
+
+## Les collections
+
+Chaque collection réunit **neuf photos**, une par divinité, sur sa propre page de l'album.
+
+| Page | Collection | Ambiance |
+| --- | --- | --- |
+| 1 | **Portraits** | chaque divinité dans son univers |
+| 2 | **Jardinage** | les mains dans la terre, entre fleurs et potager |
+| 3 | **Voyage dans le Nether** | souvenirs de vacances au bord de la lave |
 
 ## L'album
 
@@ -23,6 +31,7 @@ La commande **`/polaroids`** (ou `/album`) ouvre votre album. On y accède aussi
 <img src="/pages/polaroids/album.webp?v=1863d0f9" alt="Album de polaroïds : six photos collées sur neuf, les autres remplacées par un point d'interrogation" width="1070" height="714" loading="lazy">
 </figure>
 
+- **Feuilleter** : les flèches sur les côtés passent d'une collection à l'autre.
 - **Coller** : album ouvert, cliquez sur un polaroïd de votre inventaire. Il quitte l'inventaire et prend sa place dans l'album.
 - **Admirer** : cliquez sur une photo collée pour la voir en grand.
 - **Retirer** : sur la photo en grand, les ciseaux vous la rendent, par exemple pour l'échanger. Il faut de la place dans votre inventaire.
@@ -36,6 +45,6 @@ La commande **`/polaroids`** (ou `/album`) ouvre votre album. On y accède aussi
 - Votre album est **le même dans tous les mondes** de survie.
 - Un même polaroïd ne se colle qu'**une fois** : les exemplaires en double restent dans votre inventaire.
 - L'album complet **ne donne pas de récompense** : c'est une collection pour le plaisir.
-- D'**autres séries** viendront : l'album gagnera alors des pages.
+- D'**autres collections** viendront : l'album gagnera alors des pages.
 
 Cette collection est en préparation pour la réouverture : certaines choses peuvent encore changer.
