@@ -23,6 +23,8 @@ Chaque collection réunit **neuf photos**, une par divinité, sur sa propre page
 | 2 | **Jardinage** | les mains dans la terre, entre fleurs et potager |
 | 3 | **Voyage dans le Nether** | souvenirs de vacances au bord de la lave |
 | 4 | **Hivernel** | neige, luge et veillées au coin du feu |
+| 5 | **Voyage dans l'End** | îles flottantes et souvenirs au bord du vide |
+| 6 | **Soirée Pyjama** | coussins, lanternes et fous rires |
 
 ## L'album
 
@@ -32,9 +34,10 @@ La commande **`/polaroids`** (ou `/album`) ouvre votre album. On y accède aussi
 <img src="/pages/polaroids/album.webp?v=1863d0f9" alt="Album de polaroïds : six photos collées sur neuf, les autres remplacées par un point d'interrogation" width="1070" height="714" loading="lazy">
 </figure>
 
+- **S'y retrouver** : l'album s'ouvre sur un **sommaire** ; cliquez sur une collection pour voir sa page. La flèche en haut à gauche y ramène.
 - **Feuilleter** : les flèches sur les côtés passent d'une collection à l'autre.
 - **Coller** : album ouvert, cliquez sur un polaroïd de votre inventaire. Il quitte l'inventaire et prend sa place dans l'album.
-- **Admirer** : cliquez sur une photo collée pour la voir en grand.
+- **Admirer** : cliquez sur une photo collée pour la voir en grand. Avec un polaroïd **en main**, un **clic droit** le montre aussi en grand, sans le coller.
 - **Retirer** : sur la photo en grand, les ciseaux vous la rendent, par exemple pour l'échanger. Il faut de la place dans votre inventaire.
 
 <figure class="fc-vignette">
