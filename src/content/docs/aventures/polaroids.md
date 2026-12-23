@@ -26,6 +26,40 @@ Chaque collection réunit **neuf photos**, une par divinité, sur sa propre page
 | 5 | **Voyage dans l'End** | îles flottantes et souvenirs au bord du vide |
 | 6 | **Soirée Pyjama** | coussins, lanternes et fous rires |
 
+## Les planches
+
+Les neuf photos des nouvelles collections. Cliquez sur une planche pour l'agrandir.
+
+### Jardinage
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-jardinage.webp?v=07145cd9" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-jardinage.webp?v=07145cd9" alt="Les neuf polaroïds de la collection Jardinage, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Voyage dans le Nether
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-nether.webp?v=1af2c3ee" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-nether.webp?v=1af2c3ee" alt="Les neuf polaroïds de la collection Voyage dans le Nether, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Hivernel
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-hivernel.webp?v=53eb41e0" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-hivernel.webp?v=53eb41e0" alt="Les neuf polaroïds de la collection Hivernel, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Voyage dans l'End
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-end.webp?v=e299680f" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-end.webp?v=e299680f" alt="Les neuf polaroïds de la collection Voyage dans l'End, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Soirée Pyjama
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-pyjama.webp?v=bc491b68" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-pyjama.webp?v=bc491b68" alt="Les neuf polaroïds de la collection Soirée Pyjama, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
 ## L'album
 
 La commande **`/polaroids`** (ou `/album`) ouvre votre album. On y accède aussi par le menu **`/collections`**.
