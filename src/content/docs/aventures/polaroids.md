@@ -22,6 +22,7 @@ Chaque collection réunit **neuf photos**, une par divinité, sur sa propre page
 | 1 | **Portraits** | chaque divinité dans son univers |
 | 2 | **Jardinage** | les mains dans la terre, entre fleurs et potager |
 | 3 | **Voyage dans le Nether** | souvenirs de vacances au bord de la lave |
+| 4 | **Hivernel** | neige, luge et veillées au coin du feu |
 
 ## L'album
 
