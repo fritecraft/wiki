@@ -46,9 +46,9 @@ Minerais, pierres et équipement d'exploration : charbon, diamant, ardoise des a
 
 Quand vous progressez auprès de Flurrygirl, ses talents favoris gagnent de l'expérience plus vite : [Arbalètes](/talents/combat/arbaletes/), [Minage](/talents/recolte/minage/), [Excavation](/talents/recolte/excavation/), [Fonderie](/talents/artisanat/fonderie/). Les [talents](/talents/) progressent tous en même temps ; l'adoration donne simplement un coup de pouce à ceux que la déesse préfère.
 
-### Progrès et collections
+### Succès et collections
 
-Ses [progrès](/progres/flurrygirl/) : de la neige, des cavernes et des minerais. Dans le menu des collections, son lieu s'appelle **Mines de Flurrygirl** et sa collection **Neiges et cristaux** : elle compte la neige creusée, les amas d'améthyste, les vagabonds vaincus. Chaque jour, Flurrygirl vous demande aussi une offrande, et chaque semaine une quête (voir [les quêtes des déesses](/plugins/fritequests/#les-quêtes-des-déesses)).
+Ses [succès](/succes/flurrygirl/) : de la neige, des cavernes, des minerais et des feux d'artifice. Dans le menu des collections, son lieu s'appelle **Mines de Flurrygirl** et sa collection **Neiges et cristaux** : elle compte la neige creusée, les amas d'améthyste, les vagabonds vaincus. Chaque jour, Flurrygirl vous demande aussi une offrande, et chaque semaine une quête (voir [les quêtes des déesses](/plugins/fritequests/#les-quêtes-des-déesses)).
 
 <figure class="fc-polaroid">
 <img src="/pages/divinites/illustrations/flurrygirl-polaroid.webp?v=f666abf547" alt="Polaroïd de Flurrygirl, accroupie dans une grotte de glace, une pioche en diamant et un diamant dans la main" width="1000" height="1105" loading="lazy">

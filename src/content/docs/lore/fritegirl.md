@@ -46,9 +46,9 @@ Butins d'exploration et de monstres, et objets en or : bâtons de Blaze, boules 
 
 Quand vous progressez auprès de Fritegirl, ses talents favoris gagnent de l'expérience plus vite : [Épées](/talents/combat/epees/), [Alchimie](/talents/artisanat/alchimie/), [Herboristerie](/talents/recolte/herboristerie/), [Minage](/talents/recolte/minage/). Les [talents](/talents/) progressent tous en même temps ; l'adoration donne simplement un coup de pouce à ceux que la déesse préfère.
 
-### Progrès et collections
+### Succès et collections
 
-Ses [progrès](/progres/fritegirl/) : des épées, des monstres, des potions et de l'exploration. Dans le menu des collections, son lieu s'appelle **Arène de Fritegirl** et sa collection **Lame et magie** : elle compte les monstres vaincus, les objets enchantés. Chaque jour, Fritegirl vous demande aussi une offrande, et chaque semaine une quête (voir [les quêtes des déesses](/plugins/fritequests/#les-quêtes-des-déesses)).
+Ses [succès](/succes/fritegirl/) : des combats, des raids, de la magie, de l'or et de l'exploration. Dans le menu des collections, son lieu s'appelle **Arène de Fritegirl** et sa collection **Lame et magie** : elle compte les monstres vaincus, les objets enchantés. Chaque jour, Fritegirl vous demande aussi une offrande, et chaque semaine une quête (voir [les quêtes des déesses](/plugins/fritequests/#les-quêtes-des-déesses)).
 
 <figure class="fc-polaroid">
 <img src="/pages/divinites/illustrations/fritegirl-polaroid.webp?v=4cc7372ca5" alt="Polaroïd de Fritegirl, dans une cathédrale en ruines, appuyée sur une épée dorée" width="1000" height="1105" loading="lazy">

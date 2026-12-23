@@ -46,9 +46,9 @@ Les objets du Nether : champignons, blocs de magma, briques du Nether, briquet e
 
 Quand vous progressez auprès de Soupegirl, ses talents favoris gagnent de l'expérience plus vite : [Haches](/talents/combat/haches/), [Réparation](/talents/artisanat/reparation/), [Fonderie](/talents/artisanat/fonderie/), [Minage](/talents/recolte/minage/). Les [talents](/talents/) progressent tous en même temps ; l'adoration donne simplement un coup de pouce à ceux que la déesse préfère.
 
-### Progrès et collections
+### Succès et collections
 
-Ses [progrès](/progres/soupegirl/) : de la soupe, des fours, du Nether et des choses bien chaudes. Dans le menu des collections, son lieu s'appelle **Forges de Soupegirl** et sa collection **Forge du Nether** : elle compte les minerais du Nether, les débris antiques, les objets forgés, les soupes et les ragoûts, la distance parcourue sur un arpenteur. Chaque jour, Soupegirl vous demande aussi une offrande, et chaque semaine une quête (voir [les quêtes des déesses](/plugins/fritequests/#les-quêtes-des-déesses)).
+Ses [succès](/succes/soupegirl/) : de la soupe, du feu, du Nether et de la netherite. Dans le menu des collections, son lieu s'appelle **Forges de Soupegirl** et sa collection **Forge du Nether** : elle compte les minerais du Nether, les débris antiques, les objets forgés, les soupes et les ragoûts, la distance parcourue sur un arpenteur. Chaque jour, Soupegirl vous demande aussi une offrande, et chaque semaine une quête (voir [les quêtes des déesses](/plugins/fritequests/#les-quêtes-des-déesses)).
 
 <figure class="fc-polaroid">
 <img src="/pages/divinites/illustrations/soupegirl-polaroid.webp?v=37ecdfb77e" alt="Polaroïd de Soupegirl, rieuse, une louche à la main devant un grand chaudron fumant" width="1000" height="1105" loading="lazy">

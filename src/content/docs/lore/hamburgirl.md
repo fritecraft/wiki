@@ -46,9 +46,9 @@ Protection, viandes, construction et terrain : armures en diamant, bouclier, via
 
 Quand vous progressez auprès de Hamburgirl, ses talents favoris gagnent de l'expérience plus vite : [Masses](/talents/combat/masses/), [Excavation](/talents/recolte/excavation/), [Réparation](/talents/artisanat/reparation/), [Fonderie](/talents/artisanat/fonderie/). Les [talents](/talents/) progressent tous en même temps ; l'adoration donne simplement un coup de pouce à ceux que la déesse préfère.
 
-### Progrès et collections
+### Succès et collections
 
-Ses [progrès](/progres/hamburgirl/) : de la viande, de la redstone, des armures et des pelles. Dans le menu des collections, son lieu s'appelle **Terres de Hamburgirl** et sa collection **Terre et fonderie** : elle compte la terre, le sable, le gravier, l'argile et la boue creusés, les lingots fondus. Chaque jour, Hamburgirl vous demande aussi une offrande, et chaque semaine une quête (voir [les quêtes des déesses](/plugins/fritequests/#les-quêtes-des-déesses)).
+Ses [succès](/succes/hamburgirl/) : de la viande, des armures, des boucliers, des masses et des pelles. Dans le menu des collections, son lieu s'appelle **Terres de Hamburgirl** et sa collection **Terre et fonderie** : elle compte la terre, le sable, le gravier, l'argile et la boue creusés, les lingots fondus. Chaque jour, Hamburgirl vous demande aussi une offrande, et chaque semaine une quête (voir [les quêtes des déesses](/plugins/fritequests/#les-quêtes-des-déesses)).
 
 <figure class="fc-polaroid">
 <img src="/pages/divinites/illustrations/hamburgirl-polaroid.webp?v=5d2734d520" alt="Polaroïd de Hamburgirl, assise près d'une enclume, une masse sur l'épaule" width="1000" height="1105" loading="lazy">

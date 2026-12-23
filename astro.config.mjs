@@ -24,6 +24,16 @@ export default defineConfig({
     // Fringirl renommée Hollowgirl (01/12/2026)
     '/boutiques/fringirl': '/boutiques/hollowgirl/',
     '/adorations/fringirl': '/adorations/hollowgirl/',
+    // Section Progrès remplacée par la section Succès (23/12/2026)
+    '/progres': '/succes/',
+    '/progres/nuggetsgirl': '/succes/nuggetsgirl/',
+    '/progres/fritegirl': '/succes/fritegirl/',
+    '/progres/hamburgirl': '/succes/hamburgirl/',
+    '/progres/soupegirl': '/succes/soupegirl/',
+    '/progres/sodagirl': '/succes/sodagirl/',
+    '/progres/candygirl': '/succes/candygirl/',
+    '/progres/flurrygirl': '/succes/flurrygirl/',
+    '/progres/chocogirl': '/succes/chocogirl/',
     // Plugin des îles renommé friteiles → fritelands (12/12/2026)
     '/plugins/friteiles': '/plugins/fritelands/',
   },
@@ -79,7 +89,7 @@ export default defineConfig({
         { label: 'Boutiques', autogenerate: { directory: 'boutiques' } },
         { label: 'Objets', autogenerate: { directory: 'objets' } },
         { label: 'Armes', autogenerate: { directory: 'armes' } },
-        { label: 'Progrès', autogenerate: { directory: 'progres' } },
+        { label: 'Succès', autogenerate: { directory: 'succes' } },
       ],
     }),
   ],

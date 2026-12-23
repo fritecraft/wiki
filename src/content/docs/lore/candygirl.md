@@ -46,9 +46,9 @@ Objets de l'End et nourritures sucrées : chorus, blocs de purpur, boîtes de Sh
 
 Quand vous progressez auprès de Candygirl, ses talents favoris gagnent de l'expérience plus vite : [Lances](/talents/combat/lances/), [Herboristerie](/talents/recolte/herboristerie/), [Excavation](/talents/recolte/excavation/), [Alchimie](/talents/artisanat/alchimie/). Les [talents](/talents/) progressent tous en même temps ; l'adoration donne simplement un coup de pouce à ceux que la déesse préfère.
 
-### Progrès et collections
+### Succès et collections
 
-Ses [progrès](/progres/candygirl/) : du sucre, des élytres et l'End. Dans le menu des collections, son lieu s'appelle **Confiserie de Candygirl** et sa collection **Douceurs de l'End** : elle compte les gâteaux, les tartes et les cookies, les citrouilles, les pastèques et la canne à sucre, les créatures de l'End vaincues, le vol en élytres. Chaque jour, Candygirl vous demande aussi une offrande, et chaque semaine une quête (voir [les quêtes des déesses](/plugins/fritequests/#les-quêtes-des-déesses)).
+Ses [succès](/succes/candygirl/) : du sucre, de la discrétion, des lances et l'End. Dans le menu des collections, son lieu s'appelle **Confiserie de Candygirl** et sa collection **Douceurs de l'End** : elle compte les gâteaux, les tartes et les cookies, les citrouilles, les pastèques et la canne à sucre, les créatures de l'End vaincues, le vol en élytres. Chaque jour, Candygirl vous demande aussi une offrande, et chaque semaine une quête (voir [les quêtes des déesses](/plugins/fritequests/#les-quêtes-des-déesses)).
 
 <figure class="fc-polaroid">
 <img src="/pages/divinites/illustrations/candygirl-polaroid.webp?v=fdfea24254" alt="Polaroïd de Candygirl, dans sa confiserie, lançant des sucreries en l'air et tirant la langue" width="1000" height="1105" loading="lazy">

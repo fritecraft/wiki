@@ -56,7 +56,7 @@ Le catalogue des objets de Fritecraft.
 <a href="/armes/" style="--fc-c:#c78bff"><img src="/theme/menu/armes.png" alt="" width="48" height="48"><span><b>Armes</b><small>Les épées et les haches de Fritecraft</small></span></a>
 <a href="/objets/" style="--fc-c:#c78bff"><img src="/theme/menu/objets.png" alt="" width="48" height="48"><span><b>Objets</b><small>Nourritures, potions, tomes, objets de quête…</small></span></a>
 <a href="/packs/raretes/" style="--fc-c:#c78bff"><img src="/pages/accueil/nether_star.png" alt="" width="48" height="48"><span><b>Raretés</b><small>La couleur du nom indique la valeur</small></span></a>
-<a href="/progres/" style="--fc-c:#c78bff"><img src="/theme/menu/progres.png" alt="" width="48" height="48"><span><b>Progrès</b><small>Les progrès, par divinité</small></span></a>
+<a href="/succes/" style="--fc-c:#c78bff"><img src="/theme/menu/progres.png" alt="" width="48" height="48"><span><b>Succès</b><small>Les succès, par divinité</small></span></a>
 </nav>
 
 ## Le serveur
@@ -69,7 +69,7 @@ Son histoire et son fonctionnement.
 <a href="/fritecraft/serveurs/" style="--fc-c:#3ab3da"><img src="/pages/accueil/compass.png" alt="" width="48" height="48"><span><b>Les mondes</b><small>Bouquenia, Survie et Ressources</small></span></a>
 <a href="/tutoriels/menu/" style="--fc-c:#3ab3da"><img src="/pages/accueil/lectern.png" alt="" width="48" height="48"><span><b>Menu</b><small>Le menu du serveur et ses raccourcis</small></span></a>
 <a href="/plugins/" style="--fc-c:#3ab3da"><img src="/pages/plugins/ender_eye.png" alt="" width="48" height="48"><span><b>Plugins Fritecraft</b><small>Les plugins écrits pour le serveur</small></span></a>
-<a href="/packs/datapack/" style="--fc-c:#3ab3da"><img src="/pages/accueil/knowledge_book.png" alt="" width="48" height="48"><span><b>Datapack</b><small>Les progrès personnalisés du serveur</small></span></a>
+<a href="/packs/datapack/" style="--fc-c:#3ab3da"><img src="/pages/accueil/knowledge_book.png" alt="" width="48" height="48"><span><b>Datapack</b><small>Les échanges des villageois et les succès</small></span></a>
 <a href="/fritecraft/infrastructure/" style="--fc-c:#3ab3da"><img src="/pages/accueil/comparator.png" alt="" width="48" height="48"><span><b>Les coulisses</b><small>Ce qui fait tourner le serveur</small></span></a>
 <a href="https://health.fritecraft.fr/" style="--fc-c:#3ab3da"><img src="/pages/accueil/redstone_lamp.png" alt="" width="48" height="48"><span><b>État des services</b><small>Le serveur, le site et le wiki sont-ils en ligne ?</small></span></a>
 <a href="/tutoriels/architectes/" style="--fc-c:#3ab3da"><img src="/pages/accueil/bricks.png" alt="" width="48" height="48"><span><b>Architectes</b><small>Commandes pour construire les donjons</small></span></a>

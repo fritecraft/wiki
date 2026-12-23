@@ -1,6 +1,6 @@
 ---
 title: "Divinités"
-description: "Les neuf divinités de Bouquenia et les systèmes qui leur sont liés sur Fritecraft : adorations, boutiques, talents, couleurs, rangs, progrès."
+description: "Les neuf divinités de Bouquenia et les systèmes qui leur sont liés sur Fritecraft : adorations, boutiques, talents, couleurs, rangs, succès."
 sidebar:
   label: "Divinités"
   order: 0
@@ -37,7 +37,7 @@ Les divinités structurent toute la progression du serveur. Voici les systèmes 
 <a href="/boutiques/" style="--fc-c:#e0b000"><img src="/pages/accueil/barrel.png" alt="" width="48" height="48"><span><b>Boutiques</b><small>Une boutique par divinité, rangée par affinité</small></span></a>
 <a href="/talents/" style="--fc-c:#5e9e2b"><img src="/pages/accueil/iron_pickaxe.png" alt="" width="48" height="48"><span><b>Talents</b><small>Chaque divinité a ses talents favoris, qui progressent plus vite</small></span></a>
 <a href="/rangs/presentation/" style="--fc-c:#ffaa00"><img src="/theme/menu/rangs.png" alt="" width="48" height="48"><span><b>Rangs</b><small>Pour monter dans le clergé, il faut de l'adoration</small></span></a>
-<a href="/progres/" style="--fc-c:#c78bff"><img src="/theme/menu/progres.png" alt="" width="48" height="48"><span><b>Progrès</b><small>Les progrès sont répartis entre les divinités</small></span></a>
+<a href="/succes/" style="--fc-c:#c78bff"><img src="/theme/menu/progres.png" alt="" width="48" height="48"><span><b>Succès</b><small>Les succès sont répartis entre les divinités</small></span></a>
 <a href="/plugins/fritequests/" style="--fc-c:#3ab3da"><img src="/pages/accueil/map.png" alt="" width="48" height="48"><span><b>Quêtes et collections</b><small>Une offrande par jour, une quête par semaine, une collection par déesse</small></span></a>
 </nav>
 

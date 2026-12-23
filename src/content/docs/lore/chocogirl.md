@@ -46,9 +46,9 @@ Arbres, jungle et équipement de chasseur : bûches de toutes les essences, arc,
 
 Quand vous progressez auprès de Chocogirl, ses talents favoris gagnent de l'expérience plus vite : [Archerie](/talents/combat/archerie/), [Bûcheronnage](/talents/recolte/bucheronnage/), [Herboristerie](/talents/recolte/herboristerie/), [Fonderie](/talents/artisanat/fonderie/). Les [talents](/talents/) progressent tous en même temps ; l'adoration donne simplement un coup de pouce à ceux que la déesse préfère.
 
-### Progrès et collections
+### Succès et collections
 
-Ses [progrès](/progres/chocogirl/) : du bois, des arcs et du chocolat. Dans le menu des collections, son lieu s'appelle **Bois de Chocogirl** et sa collection **Flèches et forêts** : elle compte les flèches qui touchent leur cible, les bûches coupées, les pousses plantées, les feuillages coupés. Chaque jour, Chocogirl vous demande aussi une offrande, et chaque semaine une quête (voir [les quêtes des déesses](/plugins/fritequests/#les-quêtes-des-déesses)).
+Ses [succès](/succes/chocogirl/) : du bois, des arcs, des jungles et des forêts. Dans le menu des collections, son lieu s'appelle **Bois de Chocogirl** et sa collection **Flèches et forêts** : elle compte les flèches qui touchent leur cible, les bûches coupées, les pousses plantées, les feuillages coupés. Chaque jour, Chocogirl vous demande aussi une offrande, et chaque semaine une quête (voir [les quêtes des déesses](/plugins/fritequests/#les-quêtes-des-déesses)).
 
 <figure class="fc-polaroid">
 <img src="/pages/divinites/illustrations/chocogirl-polaroid.webp?v=abb0537e98" alt="Polaroïd de Chocogirl, en forêt, un arc dans le dos, une cabosse de cacao à la main" width="1000" height="1105" loading="lazy">

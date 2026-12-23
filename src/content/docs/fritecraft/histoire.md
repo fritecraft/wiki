@@ -242,7 +242,7 @@ L’idée du blog ayant été abandonnée au profit d’un channel #News dans Di
   - nouvelle économie : boutiques avec stocks partagés, prix qui suivent l'offre et la demande, limites de vente ;
   - nouveau système de 27 rangs du clergé, et adorations enrichies des nouveautés de Minecraft depuis la 1.19 ;
   - pack de ressources mis à jour, sans OptiFine, et nouvelle échelle de raretés pour tous les objets ;
-  - datapack refait, avec des progrès répartis entre les divinités ;
+  - succès refaits, répartis entre les neuf divinités et réunis dans le menu des collections ;
   - lore enrichi : chaque divinité a désormais sa légende ;
   - nouveau wiki (celui-ci) et nouveau site vitrine.
 - Courant 2026 : un nouveau monde de ressources, avec de magnifiques biomes et de nouvelles méga structures. De nouveaux donjons sont à découvrir en explorant, avec les nouveaux Trial Spawners.

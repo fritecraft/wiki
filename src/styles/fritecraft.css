@@ -100,7 +100,7 @@ header.header {
 .top-level > li:has(> details a[href^='/boutiques/']) { --fc-ico: url('/theme/menu/boutiques.png'); }
 .top-level > li:has(> details a[href^='/objets/']) { --fc-ico: url('/theme/menu/objets.png'); }
 .top-level > li:has(> details a[href^='/armes/']) { --fc-ico: url('/theme/menu/armes.png'); }
-.top-level > li:has(> details a[href^='/progres/']) { --fc-ico: url('/theme/menu/progres.png'); }
+.top-level > li:has(> details a[href^='/succes/']) { --fc-ico: url('/theme/menu/progres.png'); }
 .top-level > li > a.fc-accueil { --fc-ico: url('/theme/menu/accueil.png'); }
 
 .top-level > li > details > summary .group-label,

@@ -1,9 +1,18 @@
 ---
 title: "Datapack"
+description: "Le datapack de Fritecraft : les échanges des villageois et les repères des succès, sans rien à installer."
 ---
 
-Le Datapack du serveur est un pack qui personnalise les Progrès de Minecraft, et en ajoute de nouveaux. Les Progrès ont été réorganisé selon les Divinités du Serveur.
-Il n'y a pas d'options à configurer pour les joueurs, le pack est uniquement côté serveur.
-Les Progrès sont donc organisés par thèmes, selon chacune des divinités.
-Tout les Progrès de base de Minecraft ont été répartis dans chaque thèmes. Mais il y a aussi beaucoup de nouveau Progrès qui ont été ajoutés spécifiquement pour le serveur, créant ainsi des Progrès inédits !
-La liste complète des progrès, divinité par divinité, est sur la page [Progrès](/progres/).
+<!-- Page écrite à la main (23/12/2026). Source : datapack/README.md. -->
+
+Le datapack de Fritecraft adapte certaines règles de Minecraft au serveur. Il fonctionne uniquement **côté serveur** : vous n'avez rien à installer ni à régler.
+
+## Les échanges des villageois
+
+Les échanges des villageois ont été entièrement refaits, métier par métier et niveau par niveau, et ceux du marchand ambulant ont été triés. Leurs prix vont de pair avec ceux des [boutiques](/boutiques/).
+
+## Les succès
+
+Les progrès de Minecraft ne s'affichent plus dans leur écran habituel : les succès de Fritecraft sont maintenant dans le menu des collections (`/collections`), tenu par [fritequests](/plugins/fritequests/#les-succès). Le datapack continue de repérer en silence certains exploits, que fritequests compte ensuite.
+
+La liste des succès, divinité par divinité, est dans la section [Succès](/succes/).

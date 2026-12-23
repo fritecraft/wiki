@@ -1,15 +1,15 @@
 ---
 title: "fritequests"
-description: "fritequests tient les quêtes et les collections de Fritecraft : offrandes du jour et quêtes de la semaine des déesses, collections à paliers, albums à compléter et classements."
+description: "fritequests tient les quêtes et les collections de Fritecraft : offrandes du jour et quêtes de la semaine des déesses, collections à paliers, succès des divinités, albums à compléter et classements."
 sidebar:
   order: 4
 ---
 
-<!-- Page écrite à la main (12/12/2026, mise à jour le 17/12/2026). Source : code/fritequests (README, SUIVI) et contenu du Test (plugins/fritequests/contenu/). Ne pas publier les montants des récompenses ni le barème des points : ils sont provisoires. Ce qui compte dans les collections des déesses : divinites.yml du Test. -->
+<!-- Page écrite à la main (12/12/2026, mise à jour le 23/12/2026). Source : code/fritequests (README, SUIVI) et contenu du Test (plugins/fritequests/contenu/). Ne pas publier les montants des récompenses ni le barème des points : ils sont provisoires. Ce qui compte dans les collections des déesses : divinites.yml du Test. -->
 
 <img src="/pages/plugins/bundle.png" alt="Sac" width="64" height="64" style="float: right; margin-left: 1rem;">
 
-**fritequests** récompense ce que vous faites en jouant : couper du bois, miner, pêcher, cultiver, chasser, explorer… Les déesses vous confient des **quêtes**, chaque action compte dans des **collections**, et chaque découverte remplit des **albums**.
+**fritequests** récompense ce que vous faites en jouant : couper du bois, miner, pêcher, cultiver, chasser, explorer… Les déesses vous confient des **quêtes**, chaque action compte dans des **collections**, les exploits donnent des **succès**, et chaque découverte remplit des **albums**.
 
 ## Les quêtes des déesses
 
@@ -23,7 +23,7 @@ Chaque jour, les huit déesses (toutes sauf Hollowgirl) vous demandent une **off
 
 ## Les collections
 
-Une collection compte vos actions et a plusieurs **paliers**. À chaque palier atteint, une fenêtre s'affiche en haut de l'écran, comme pour un succès, et vous recevez une **récompense** : des émeraudes versées sur votre compte en banque, de l'expérience d'adoration, parfois un objet ou un titre. Chaque palier n'est récompensé **qu'une fois**, même si vous jouez dans plusieurs mondes.
+Une collection compte vos actions et a plusieurs **paliers**. À chaque palier atteint, une fenêtre s'affiche en haut de l'écran, et vous recevez une **récompense** : des émeraudes versées sur votre compte en banque, de l'expérience d'adoration, parfois un objet ou un titre. Chaque palier n'est récompensé **qu'une fois**, même si vous jouez dans plusieurs mondes.
 
 La commande **`/collections`** ouvre le menu des collections, rangées par lieux de l'archipel.
 
@@ -47,6 +47,12 @@ Chaque déesse a son lieu dans le menu, et sa collection réunit plusieurs actio
 ### Les autres collections
 
 Les lieux ont aussi des collections plus simples, qui ne comptent qu'une chose : les bûches, les minerais, la roche, la glace d'Hivernel, les cultures, les poissons (et chaque espèce à part). Sur l'**Île Divine**, la collection **Dévotion** compte chacune de vos quêtes accomplies.
+
+## Les succès
+
+Les succès ne passent plus par l'écran des progrès de Minecraft, qui est **vide** : ils sont tous dans le menu `/collections`, sur une rangée de bougies, une par divinité. Il y a des **tâches**, des **objectifs** et des **défis**, sans ordre imposé, et une récompense à chaque quart des succès d'une divinité. Chaque succès obtenu s'affiche en haut de l'écran ; les défis sont aussi annoncés à tout le serveur.
+
+La liste complète, divinité par divinité, est dans la section [Succès](/succes/).
 
 ## Les albums
 
@@ -83,6 +89,7 @@ Les [photos rares des neuf divinités](/aventures/polaroids/), trouvées dans le
 | --- | --- |
 | `/quetes` | ouvre les quêtes des déesses (aussi `/offrandes`) |
 | `/collections` | ouvre les collections |
+| `/succes <divinité>` | ouvre les succès d'une divinité (`/succes` seul : le menu des collections) |
 | `/atlas` | ouvre l'Atlas de l'archipel |
 | `/polaroids` | ouvre l'album de polaroïds (aussi `/album`) |
 | `/structures` | ouvre l'Exploration des structures |
