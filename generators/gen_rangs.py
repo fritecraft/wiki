@@ -12,6 +12,7 @@ Règles éditoriales (John, 29/11/2026) : wiki pour les joueurs ; pas d'ancien s
 pas de noms de plugins ; commandes utiles bienvenues.
 """
 import hashlib
+import re
 import sys
 from pathlib import Path
 
@@ -261,6 +262,10 @@ def page_cercle(doc, L, ordre, slug, cercles, intro):
             "Les avantages s'ajoutent : un rang garde tout ce que donnaient les rangs précédents.", ""]
     for r in rangs:
         texte = (r.get('apports') or {}).get('texte', '–')
+        # Bonus de plafond de vente : prévu dans rangs.yml mais pas encore donné en jeu, donc pas annoncé sur le wiki
+        # (24/12/2026). Retirer ces deux lignes quand les rangs donneront friteshop.plafond.<n>.
+        texte = re.sub(r'(, )?plafond de vente en boutique \+\d+ %', '', texte, flags=re.I).strip(' ,')
+        texte = '–' if texte in ('', '.') else texte
         out.append(f"- <b>{r['nom']}</b> : {texte}")
     return '\n'.join(out) + '\n'
 

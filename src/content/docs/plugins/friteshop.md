@@ -19,7 +19,7 @@ sidebar:
 - **Des stocks communs** à tous les joueurs et à tous les mondes : ce que vous vendez, un autre joueur peut l'acheter.
 - **Des prix vivants** : au stock normal, un objet est à son prix de référence ; il monte quand le stock se vide et baisse quand il déborde, dans des limites fixes.
 - **Des butins rares** qu'on ne peut acheter que si des joueurs en ont vendu.
-- **Un plafond de vente par jour**, relevé avec les rangs, pour que les fermes automatiques ne fassent pas exploser l'économie. Une journée commence à 4 h du matin.
+- **Un plafond de vente par jour**, pour que les fermes automatiques ne fassent pas exploser l'économie. Une journée commence à 4 h du matin.
 - **Des objets à débloquer** : certains ne s'achètent qu'à partir d'un niveau d'adoration.
 - **Le paiement par la banque** : les achats sont pris sur votre compte en banque et les ventes y sont versées (voir [fritebank](/plugins/fritebank/)).
 

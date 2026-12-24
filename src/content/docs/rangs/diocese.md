@@ -54,9 +54,9 @@ Chaque rang demande une offrande pour le <b>Clergé</b> (première ligne), plus 
 
 Les avantages s'ajoutent : un rang garde tout ce que donnaient les rangs précédents.
 
-- <b>Théologien</b> : Plafond de vente en boutique +30 %.
+- <b>Théologien</b> : –
 - <b>Liturgiste</b> : 6 homes, particules supplémentaires.
 - <b>Évêque</b> : Retour au lieu de sa mort.
 - <b>Archevêque</b> : 7 homes, autel des ventes : 8 annonces.
 - <b>Primat</b> : Surface protégée encore agrandie.
-- <b>Cardinal</b> : 8 homes, titre pourpre, plafond de vente en boutique +40 %.
+- <b>Cardinal</b> : 8 homes, titre pourpre.

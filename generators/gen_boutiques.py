@@ -239,7 +239,7 @@ Les **butins rares** (disques, têtes, butins de monstres rares…) ne se fabriq
 
 ## Limites de vente
 
-- **Plafond du jour** : chaque joueur peut vendre pour un certain nombre d'émeraudes par jour, toutes boutiques confondues. Le plafond augmente avec les [rangs](/rangs/presentation/). Si une vente le dépasse, la partie qui passe est vendue et le reste vous est rendu.
+- **Plafond du jour** : chaque joueur peut vendre pour un certain nombre d'émeraudes par jour, toutes boutiques confondues. Si une vente le dépasse, la partie qui passe est vendue et le reste vous est rendu.
 - **Limites par catégorie** : les ressources faciles à produire en grande quantité (cultures, bois, pierre, butins des fermes à monstres…) ont en plus une limite de piles vendues par jour, commune à toute leur catégorie. Elle est indiquée dans la colonne « Remarques » des boutiques et dans la description de l'objet en jeu. Là aussi, le surplus vous est rendu. Après chaque vente, le chat récapitule ce qui a été vendu et pour combien.
 
 - **Chez les villageois** : les émeraudes qu'ils vous donnent ne comptent pas dans ce plafond, mais elles ont leur propre limite, voir [Économie et banque](/fritecraft/economie/).

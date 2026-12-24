@@ -54,7 +54,7 @@ Chaque rang demande une offrande pour le <b>Clergé</b> (première ligne), plus 
 Les avantages s'ajoutent : un rang garde tout ce que donnaient les rangs précédents.
 
 - <b>Diacre</b> : 4 homes, porter un bloc sur la tête.
-- <b>Aumônier</b> : Autel des ventes : 4 annonces, plafond de vente en boutique +20 %.
+- <b>Aumônier</b> : Autel des ventes : 4 annonces.
 - <b>Confesseur</b> : Premières particules cosmétiques.
 - <b>Prêtre</b> : 5 homes, autel des ventes : 6 annonces.
 - <b>Vicaire</b> : Surface protégée encore agrandie, coffre de l'Ender à distance.

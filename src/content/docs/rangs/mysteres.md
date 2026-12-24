@@ -60,6 +60,6 @@ Les avantages s'ajoutent : un rang garde tout ce que donnaient les rangs précé
 - <b>Augure</b> : Première série d'apparences d'outils.
 - <b>Oracle</b> : 9 homes, particules aux couleurs des divinités (au choix).
 - <b>Hiérophante</b> : Apparences d'armes.
-- <b>Apôtre</b> : 10 homes, plafond de vente en boutique +50 %.
+- <b>Apôtre</b> : 10 homes.
 - <b>Prophète</b> : Apparences d'armures, effet de particules unique.
 - <b>Pontife</b> : Statue ou plaque dans la grande cathédrale, titre doré, annonce à tout le serveur.

@@ -55,5 +55,5 @@ Les avantages s'ajoutent : un rang garde tout ce que donnaient les rangs précé
 - <b>Moine</b> : Accès au monde Ressources du Nether.
 - <b>Sacristain</b> : Établi portable (fabriquer sans table de craft).
 - <b>Ermite</b> : Téléportation aléatoire dans les mondes d'exploration.
-- <b>Prieur</b> : 3 homes, surface protégée agrandie, plafond de vente en boutique +10 %.
+- <b>Prieur</b> : 3 homes, surface protégée agrandie.
 - <b>Abbé</b> : Accès au monde Ressources de l'End, couleur dans le tchat.
