@@ -20,5 +20,6 @@ sidebar:
 </ul>
 
 <div class="fc-structures">
+<figure><a href="/pages/structures/minecraft_monument.webp?v=07d79d72" target="_blank" rel="noopener"><img src="/pages/structures/minecraft_monument.webp?v=07d79d72" alt="Aperçu : Monument sous-marin" width="1000" height="867" loading="lazy"></a><figcaption><strong>Monument sous-marin</strong><em>« Des gardiens sous la mer »</em><span class="fc-contenu"><span title="Coffres"><img src="/boutiques/icones/chest.png" alt="Coffres :" width="20" height="20" loading="lazy">12 à 17</span></span><small>Peu courante</small></figcaption></figure>
 <figure><a href="/pages/structures/conduit_ruin.webp?v=7b253414" target="_blank" rel="noopener"><img src="/pages/structures/conduit_ruin.webp?v=7b253414" alt="Aperçu : Ruine de conduit" width="1000" height="413" loading="lazy"></a><figcaption><strong>Ruine de conduit</strong><em>« Un conduit oublié »</em><span class="fc-contenu"><span title="Coffres"><img src="/boutiques/icones/chest.png" alt="Coffres :" width="20" height="20" loading="lazy">7 à 20</span></span><small>Peu courante</small></figcaption></figure>
 </div>

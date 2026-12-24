@@ -34,7 +34,7 @@ PAGES = {
 }
 # images de couverture des familles, dans la présentation (la première encore présente ; sinon la plus grande)
 COUVERTURES = ['tavern_cherry', 'jungle_ruins', 'remnant_taiga_castle', 'illager_barracks', 'badlands_miner_outpost',
-               'toxic_lair', 'underground_house', 'conduit_ruin', 'nether_skeleton_camp_warped', 'end_castle']
+               'toxic_lair', 'underground_house', 'minecraft_monument', 'nether_skeleton_camp_warped', 'end_castle']
 # fin de l'identifiant -> précision affichée quand une case réunit plusieurs structures
 SORTES = {
     'acacia': 'acacia', 'birch': 'bouleau', 'cherry': 'cerisier', 'dark_oak': 'chêne noir', 'desert': 'désert',

@@ -899,6 +899,54 @@
   "nom": "Temples et ruines",
   "cases": [
    {
+    "id": "temple_desert",
+    "nom": "Temple du désert",
+    "indice": "Une pyramide dans les dunes",
+    "nombre": 9,
+    "images": [
+     {
+      "nom": "minecraft_desert_pyramid",
+      "largeur": 862,
+      "hauteur": 712,
+      "nombre": 9,
+      "contenu": {
+       "exemplaires": 9,
+       "coffres": {
+        "min": 6,
+        "median": 7,
+        "moyenne": 7.6,
+        "max": 10,
+        "avec": 9
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "temple_jungle",
+    "nom": "Temple de la jungle",
+    "indice": "Des pièges sous les lianes",
+    "nombre": 30,
+    "images": [
+     {
+      "nom": "minecraft_jungle_pyramid",
+      "largeur": 912,
+      "hauteur": 812,
+      "nombre": 30,
+      "contenu": {
+       "exemplaires": 29,
+       "coffres": {
+        "min": 4,
+        "median": 6,
+        "moyenne": 5.4,
+        "max": 6,
+        "avec": 29
+       }
+      }
+     }
+    ]
+   },
+   {
     "id": "ruines_sauvages",
     "nom": "Ruines sauvages",
     "indice": "Des murs mangés par l'herbe",
@@ -2123,6 +2171,75 @@
   "nom": "Illageois",
   "cases": [
    {
+    "id": "avant_poste",
+    "nom": "Avant-poste de pillards",
+    "indice": "Une tour et des arbalètes",
+    "nombre": 5,
+    "images": [
+     {
+      "nom": "minecraft_pillager_outpost",
+      "largeur": 1000,
+      "hauteur": 680,
+      "nombre": 5,
+      "contenu": {
+       "exemplaires": 5,
+       "coffres": {
+        "min": 3,
+        "median": 4,
+        "moyenne": 5.8,
+        "max": 13,
+        "avec": 5
+       },
+       "tonneaux": {
+        "min": 2,
+        "median": 3,
+        "moyenne": 4.2,
+        "max": 7,
+        "avec": 5
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "manoir",
+    "nom": "Manoir",
+    "indice": "Caché dans la forêt sombre",
+    "nombre": 1,
+    "images": [
+     {
+      "nom": "minecraft_mansion",
+      "largeur": 1000,
+      "hauteur": 945,
+      "nombre": 1,
+      "contenu": {
+       "exemplaires": 1,
+       "coffres": {
+        "min": 198,
+        "median": 198,
+        "moyenne": 198,
+        "max": 198,
+        "avec": 1
+       },
+       "coffres_vides": {
+        "min": 3,
+        "median": 3,
+        "moyenne": 3,
+        "max": 3,
+        "avec": 1
+       },
+       "spawners": {
+        "min": 2,
+        "median": 2,
+        "moyenne": 2,
+        "max": 2,
+        "avec": 1
+       }
+      }
+     }
+    ]
+   },
+   {
     "id": "campement_illageois",
     "nom": "Campement illageois",
     "indice": "Des tentes et des haches",
@@ -2927,6 +3044,65 @@
   "nom": "Mines et souterrains",
   "cases": [
    {
+    "id": "mine",
+    "nom": "Mine abandonnée",
+    "indice": "Des rails et des araignées",
+    "nombre": 622,
+    "images": [
+     {
+      "nom": "minecraft_mineshaft",
+      "largeur": 943,
+      "hauteur": 539,
+      "nombre": 617,
+      "contenu": {
+       "exemplaires": 563,
+       "coffres": {
+        "min": 2,
+        "median": 5,
+        "moyenne": 5.0,
+        "max": 12,
+        "avec": 563
+       },
+       "tonneaux": {
+        "min": 3,
+        "median": 9,
+        "moyenne": 10.5,
+        "max": 33,
+        "avec": 563
+       },
+       "tombes": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.1,
+        "max": 11,
+        "avec": 7
+       },
+       "coffres_vides": {
+        "min": 0,
+        "median": 3,
+        "moyenne": 3.5,
+        "max": 7,
+        "avec": 560
+       },
+       "spawners": {
+        "min": 0,
+        "median": 3,
+        "moyenne": 2.8,
+        "max": 11,
+        "avec": 508
+       },
+       "vaults": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.0,
+        "max": 1,
+        "avec": 1
+       }
+      }
+     }
+    ]
+   },
+   {
     "id": "poste_minier",
     "nom": "Poste minier souterrain",
     "indice": "Des mineurs ont vécu là",
@@ -3422,12 +3598,105 @@
       }
      }
     ]
+   },
+   {
+    "id": "fort",
+    "nom": "Fort",
+    "indice": "L'œil de l'Ender y mène",
+    "nombre": 8,
+    "images": [
+     {
+      "nom": "minecraft_stronghold",
+      "largeur": 915,
+      "hauteur": 803,
+      "nombre": 8,
+      "contenu": {
+       "exemplaires": 6,
+       "coffres": {
+        "min": 97,
+        "median": 176.0,
+        "moyenne": 168.3,
+        "max": 221,
+        "avec": 6
+       },
+       "coffres_vides": {
+        "min": 0,
+        "median": 0.0,
+        "moyenne": 0.3,
+        "max": 1,
+        "avec": 2
+       },
+       "spawners": {
+        "min": 1,
+        "median": 3.0,
+        "moyenne": 3.5,
+        "max": 7,
+        "avec": 6
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "cite_antique",
+    "nom": "Cité antique",
+    "indice": "Silence, quelque chose écoute",
+    "nombre": 45,
+    "images": [
+     {
+      "nom": "minecraft_ancient_city",
+      "largeur": 1000,
+      "hauteur": 727,
+      "nombre": 45,
+      "contenu": {
+       "exemplaires": 43,
+       "coffres": {
+        "min": 51,
+        "median": 67,
+        "moyenne": 68.2,
+        "max": 97,
+        "avec": 43
+       },
+       "coffres_vides": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.3,
+        "max": 1,
+        "avec": 14
+       }
+      }
+     }
+    ]
    }
   ]
  },
  {
   "nom": "Mers et côtes",
   "cases": [
+   {
+    "id": "monument",
+    "nom": "Monument sous-marin",
+    "indice": "Des gardiens sous la mer",
+    "nombre": 37,
+    "images": [
+     {
+      "nom": "minecraft_monument",
+      "largeur": 1000,
+      "hauteur": 867,
+      "nombre": 37,
+      "contenu": {
+       "exemplaires": 36,
+       "coffres": {
+        "min": 12,
+        "median": 14.0,
+        "moyenne": 14.4,
+        "max": 17,
+        "avec": 36
+       }
+      }
+     }
+    ]
+   },
    {
     "id": "ruine_conduit",
     "nom": "Ruine de conduit",
@@ -3464,6 +3733,44 @@
  {
   "nom": "Nether",
   "cases": [
+   {
+    "id": "forteresse",
+    "nom": "Forteresse du Nether",
+    "indice": "Des blazes sur les remparts",
+    "nombre": 309,
+    "images": [
+     {
+      "nom": "minecraft_fortress",
+      "largeur": 1000,
+      "hauteur": 679,
+      "nombre": 309,
+      "contenu": {
+       "exemplaires": 278,
+       "coffres": {
+        "min": 6,
+        "median": 42.0,
+        "moyenne": 47.4,
+        "max": 185,
+        "avec": 278
+       },
+       "tonneaux": {
+        "min": 0,
+        "median": 0.0,
+        "moyenne": 0.0,
+        "max": 3,
+        "avec": 4
+       },
+       "spawners": {
+        "min": 1,
+        "median": 4.0,
+        "moyenne": 4.5,
+        "max": 11,
+        "avec": 278
+       }
+      }
+     }
+    ]
+   },
    {
     "id": "hameau",
     "nom": "Hameau du Nether",
