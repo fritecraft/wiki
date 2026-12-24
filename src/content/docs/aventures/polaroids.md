@@ -9,9 +9,40 @@ Des **photos des neuf divinités** circulent dans Bouquenia. Elles sont **rares*
 
 ## Trouver un polaroïd
 
-Les polaroïds se trouvent dans les **coffres des structures** : donjons, temples, ruines, mines… Chaque trouvaille donne une photo **au hasard**, toutes collections confondues. Vous pouvez donc tomber sur une photo que vous avez déjà : gardez-la pour un échange.
+| Source | Ce qu'on obtient |
+| --- | --- |
+| **Coffres des structures** (donjons, temples, ruines, mines…) | un polaroïd au hasard, toutes collections confondues |
+| **Vieux lieux** (donjons, cités antiques, mines abandonnées, forts, pyramides, temples de la jungle) | parfois une version **abîmée** |
+| **Chambres des épreuves** | parfois une version à **bord noir** |
+| **Quêtes de la semaine**, les huit accomplies | une **enveloppe** |
+| **Secrets** découverts | une **enveloppe** par secret |
+| **Marchand de photos** | une **enveloppe** contre des émeraudes ou contre des polaroïds |
+
+La **chance** (potion de chance, par exemple) aide à en trouver davantage. Vous tomberez aussi sur des photos que vous avez déjà : échangez-les, ou rapportez-les au marchand.
 
 Chaque objet porte le nom de la divinité, et sa description indique sa **collection**.
+
+## Les enveloppes
+
+<img src="/pages/polaroids/enveloppe.webp?v=7f265a00" alt="Une enveloppe cachetée de cire rouge" width="64" height="64" style="float: right; margin-left: 1rem;">
+
+Une enveloppe contient **un polaroïd au hasard**. Faites un **clic droit** en la tenant en main : le jeu vous dit de quelle divinité et de quelle collection il s'agit. Il est **rare** qu'elle cache une photo à bord noir, un peu moins si vous avez de la chance. Elle ne contient jamais de photo abîmée.
+
+## Le marchand de photos
+
+Faites un clic droit sur le marchand. Deux choix s'offrent à vous :
+
+- **Échanger** : cliquez sur **4 polaroïds** de votre inventaire, puis sur l'enveloppe. Les quatre photos sont données au marchand, qui vous remet une enveloppe. Vous choisissez lesquelles, et vous pouvez les retirer avant de valider.
+- **Acheter** : une enveloppe coûte **128 émeraudes**.
+
+## Les versions spéciales
+
+<figure class="fc-vignette">
+<img src="/pages/polaroids/versions.webp?v=e38a0c42" alt="Le même polaroïd en version normale, abîmée et à bord noir" width="1248" height="424" loading="lazy">
+<figcaption>La version normale (Épique), abîmée (Exotique) et à bord noir (Anormal)</figcaption>
+</figure>
+
+Certaines photos existent en version **abîmée** ou à **bord noir**, cette dernière étant la plus rare. Les trois versions d'un polaroïd remplissent **la même place** dans l'album : à vous de choisir celle que vous exposez. Pour en changer, retirez d'abord la photo collée.
 
 ## Les collections
 
@@ -25,6 +56,7 @@ Chaque collection réunit **neuf photos**, une par divinité, sur sa propre page
 | 4 | **Hivernel** | neige, luge et veillées au coin du feu |
 | 5 | **Voyage dans l'End** | îles flottantes et souvenirs au bord du vide |
 | 6 | **Soirée Pyjama** | coussins, lanternes et fous rires |
+| 7 | **Messe Noire** | capuches, cierges et instruments |
 
 ## L'album
 
@@ -47,7 +79,8 @@ La commande **`/polaroids`** (ou `/album`) ouvre votre album. On y accède aussi
 ## Bon à savoir
 
 - Votre album est **le même dans tous les mondes** de survie.
-- Un même polaroïd ne se colle qu'**une fois** : les exemplaires en double restent dans votre inventaire.
+- Chaque place ne reçoit qu'**une** photo : les doubles restent dans votre inventaire.
+- Quand vous **complétez une collection**, tout le serveur est prévenu.
 - L'album complet **ne donne pas de récompense** : c'est une collection pour le plaisir.
 - D'**autres collections** viendront : l'album gagnera alors des pages.
 
@@ -85,4 +118,10 @@ Les neuf photos des nouvelles collections. Cliquez sur une planche pour l'agrand
 
 <figure class="fc-vignette">
 <a href="/pages/polaroids/planche-pyjama.webp?v=bc491b68" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-pyjama.webp?v=bc491b68" alt="Les neuf polaroïds de la collection Soirée Pyjama, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Messe Noire
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-messe.webp?v=71788aaa" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-messe.webp?v=71788aaa" alt="Les neuf polaroïds de la collection Messe Noire, un par divinité" width="1500" height="1500" loading="lazy"></a>
 </figure>
