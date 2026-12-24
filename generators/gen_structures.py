@@ -60,6 +60,36 @@ def rarete(n):
     return 'Très rare' if n <= 2 else 'Rare' if n <= 10 else 'Peu courante' if n <= 50 else 'Courante'
 
 
+# contenu mesuré -> (icône, nom, au survol)
+CONTENU = {
+    'coffres': ('/boutiques/icones/chest.png', 'coffres'),
+    'tonneaux': ('/boutiques/icones/barrel.png', 'tonneaux'),
+    'tombes': ('/boutiques/icones/bone.png', 'tombes à fouiller'),
+    'spawners': ('/pages/spawners/spawner.png', 'spawners'),
+    'trial_spawners': ('/pages/spawners/trial_spawner.png', 'spawners d\'épreuve'),
+    'vaults': ('/pages/structures/icones/vault.png', 'coffres-forts d\'épreuve'),
+    'vaults_sinistres': ('/pages/structures/icones/vault_sinistre.png', 'coffres-forts sinistres'),
+}
+
+
+def contenu(mesures):
+    """Icônes et fourchettes. Plusieurs mesures (versions d'une même case) sont réunies en une seule fourchette."""
+    mesures = [m for m in mesures if m.get('exemplaires')]
+    if not mesures:   # aucun exemplaire complet dans le monde mesuré
+        return '<small>Contenu non relevé</small>'
+    total = sum(m['exemplaires'] for m in mesures)
+    puces = []
+    for cle, (icone, nom) in CONTENU.items():
+        v = [m.get(cle, {'min': 0, 'max': 0, 'avec': 0}) for m in mesures]
+        if not v or sum(x['avec'] for x in v) < total * 0.1:   # absent, ou exceptionnel (moins d'un exemplaire sur dix)
+            continue
+        a, b = min(x['min'] for x in v), max(x['max'] for x in v)
+        texte = f'environ {b}' if total == 1 and b > 1 else str(b) if a == b else '0 ou 1' if (a, b) == (0, 1) else f'jusqu\'à {b}' if a == 0 else f'{a} à {b}'
+        puces.append(f'<span title="{escape(nom.capitalize())}"><img src="{icone}" alt="{escape(nom.capitalize())} :" '
+                     f'width="20" height="20" loading="lazy">{texte}</span>')
+    return f'<span class="fc-contenu">{"".join(puces)}</span>' if puces else ''
+
+
 def carte(im, titre, sous_titre):
     f = IMAGES / f'{im["nom"]}.webp'
     v = hashlib.md5(f.read_bytes()).hexdigest()[:8]
@@ -78,6 +108,8 @@ familles = json.loads((ROOT / 'generators/data/structures.json').read_text(encod
 OUT.mkdir(parents=True, exist_ok=True)
 for f in OUT.glob('*.md'):
     f.unlink()
+legende = '<ul class="fc-legende">\n' + '\n'.join(f'<li><img src="{i}" alt="" width="20" height="20"> {escape(n.capitalize())}</li>'
+                                               for i, n in CONTENU.values()) + '\n</ul>'
 sommaire, total = [], 0
 for ordre, fam in enumerate(familles, 1):
     adresse, phrase = PAGES[fam['nom']]
@@ -88,12 +120,13 @@ for ordre, fam in enumerate(familles, 1):
         if len(c['images']) <= 2:
             for im in c['images']:
                 titre = c['nom'] + (f' ({sorte(im["nom"])})' if len(c['images']) > 1 else '')
-                seules.append(carte(im, titre, f'{indice}<small>{rarete(c["nombre"])}</small>'))
+                seules.append(carte(im, titre, f'{indice}{contenu([im["contenu"]])}<small>{rarete(c["nombre"])}</small>'))
         else:
             cartes = [carte(im, sorte(im['nom']).capitalize(), '') for im in c['images']]
             groupes.append(f'## {c["nom"]}\n\n*« {c["indice"]} »* '
-                           f'· {rarete(c["nombre"])} · {len(cartes)} versions\n\n<div class="fc-structures">\n' + '\n'.join(cartes) + '\n</div>')
-    corps = [phrase]
+                           f'· {rarete(c["nombre"])} · {len(cartes)} versions\n\n'
+                           + contenu([im['contenu'] for im in c['images']]) + '\n\n<div class="fc-structures">\n' + '\n'.join(cartes) + '\n</div>')
+    corps = [phrase, legende]
     if seules:
         corps.append('<div class="fc-structures">\n' + '\n'.join(seules) + '\n</div>')
     corps += groupes
@@ -118,6 +151,14 @@ intro = f'''Pour pimenter l'exploration, Fritecraft ajoute des **structures pers
 - Certaines structures souterraines sont montrées **en coupe**, sans leur partie haute.
 - La rareté est mesurée dans le monde ressources : **très rare** (1 ou 2 pour 100 km²), **rare** (jusqu'à 10), **peu courante** (jusqu'à 50), **courante** (au-delà).
 - Vos découvertes s'inscrivent dans votre album : `/structures`.
+
+## Que contiennent-elles ?
+
+Sous chaque image, des **icônes** indiquent ce que la structure peut contenir :
+
+{legende}
+
+Les nombres vont du **plus petit** au **plus grand** relevé dans le monde ressources : « 28 à 49 » veut dire que tous les exemplaires en ont entre 28 et 49. Ce qui est exceptionnel (moins d'un exemplaire sur dix) n'est pas indiqué.
 
 ## Crédits
 

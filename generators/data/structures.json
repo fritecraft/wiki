@@ -12,7 +12,17 @@
       "nom": "village_birch",
       "largeur": 1000,
       "hauteur": 610,
-      "nombre": 5
+      "nombre": 5,
+      "contenu": {
+       "exemplaires": 5,
+       "coffres": {
+        "min": 2,
+        "median": 5,
+        "moyenne": 5.6,
+        "max": 13,
+        "avec": 5
+       }
+      }
      }
     ]
    },
@@ -26,7 +36,17 @@
       "nom": "village_jungle",
       "largeur": 876,
       "hauteur": 744,
-      "nombre": 1
+      "nombre": 1,
+      "contenu": {
+       "exemplaires": 1,
+       "coffres": {
+        "min": 11,
+        "median": 11,
+        "moyenne": 11,
+        "max": 11,
+        "avec": 1
+       }
+      }
      }
     ]
    },
@@ -40,7 +60,17 @@
       "nom": "village_swamp",
       "largeur": 897,
       "hauteur": 729,
-      "nombre": 2
+      "nombre": 2,
+      "contenu": {
+       "exemplaires": 2,
+       "coffres": {
+        "min": 5,
+        "median": 6.5,
+        "moyenne": 6.5,
+        "max": 8,
+        "avec": 2
+       }
+      }
      }
     ]
    },
@@ -54,73 +84,186 @@
       "nom": "tavern_acacia",
       "largeur": 1000,
       "hauteur": 717,
-      "nombre": 27
+      "nombre": 27,
+      "contenu": {
+       "exemplaires": 24,
+       "coffres": {
+        "min": 2,
+        "median": 3.0,
+        "moyenne": 3,
+        "max": 4,
+        "avec": 24
+       }
+      }
      },
      {
       "nom": "tavern_birch",
       "largeur": 1000,
       "hauteur": 667,
-      "nombre": 6
+      "nombre": 6,
+      "contenu": {
+       "exemplaires": 6,
+       "coffres": {
+        "min": 1,
+        "median": 2.5,
+        "moyenne": 2.3,
+        "max": 3,
+        "avec": 6
+       }
+      }
      },
      {
       "nom": "tavern_cherry",
       "largeur": 1000,
       "hauteur": 736,
-      "nombre": 2
+      "nombre": 2,
+      "contenu": {
+       "exemplaires": 2,
+       "coffres": {
+        "min": 3,
+        "median": 3.0,
+        "moyenne": 3,
+        "max": 3,
+        "avec": 2
+       }
+      }
      },
      {
       "nom": "tavern_dark_oak",
       "largeur": 957,
       "hauteur": 924,
-      "nombre": 13
+      "nombre": 13,
+      "contenu": {
+       "exemplaires": 12,
+       "coffres": {
+        "min": 3,
+        "median": 3.5,
+        "moyenne": 3.8,
+        "max": 6,
+        "avec": 12
+       }
+      }
      },
      {
       "nom": "tavern_desert",
       "largeur": 1000,
       "hauteur": 919,
-      "nombre": 6
+      "nombre": 6,
+      "contenu": {
+       "exemplaires": 6,
+       "coffres": {
+        "min": 2,
+        "median": 3.0,
+        "moyenne": 2.8,
+        "max": 4,
+        "avec": 6
+       }
+      }
      },
      {
       "nom": "tavern_jungle",
       "largeur": 1000,
       "hauteur": 735,
-      "nombre": 19
+      "nombre": 19,
+      "contenu": {
+       "exemplaires": 19,
+       "coffres": {
+        "min": 0,
+        "median": 2,
+        "moyenne": 2.5,
+        "max": 5,
+        "avec": 18
+       }
+      }
      },
      {
       "nom": "tavern_mangrove",
       "largeur": 1000,
       "hauteur": 565,
-      "nombre": 2
+      "nombre": 2,
+      "contenu": {
+       "exemplaires": 2,
+       "coffres": {
+        "min": 2,
+        "median": 2.0,
+        "moyenne": 2,
+        "max": 2,
+        "avec": 2
+       }
+      }
      },
      {
       "nom": "tavern_oak",
       "largeur": 1000,
       "hauteur": 789,
-      "nombre": 32
+      "nombre": 32,
+      "contenu": {
+       "exemplaires": 29,
+       "coffres": {
+        "min": 1,
+        "median": 3,
+        "moyenne": 2.9,
+        "max": 6,
+        "avec": 29
+       }
+      }
      },
      {
       "nom": "tavern_pale",
       "largeur": 962,
       "hauteur": 889,
-      "nombre": 1
+      "nombre": 1,
+      "contenu": {
+       "exemplaires": 0
+      }
      },
      {
       "nom": "tavern_snowy",
       "largeur": 1000,
       "hauteur": 902,
-      "nombre": 1
+      "nombre": 1,
+      "contenu": {
+       "exemplaires": 1,
+       "coffres": {
+        "min": 3,
+        "median": 3,
+        "moyenne": 3,
+        "max": 3,
+        "avec": 1
+       }
+      }
      },
      {
       "nom": "tavern_spruce",
       "largeur": 1000,
       "hauteur": 829,
-      "nombre": 12
+      "nombre": 12,
+      "contenu": {
+       "exemplaires": 10,
+       "coffres": {
+        "min": 2,
+        "median": 3.0,
+        "moyenne": 2.8,
+        "max": 3,
+        "avec": 10
+       }
+      }
      },
      {
       "nom": "tavern_swamp",
       "largeur": 1000,
       "hauteur": 558,
-      "nombre": 4
+      "nombre": 4,
+      "contenu": {
+       "exemplaires": 4,
+       "coffres": {
+        "min": 2,
+        "median": 2.5,
+        "moyenne": 2.5,
+        "max": 3,
+        "avec": 4
+       }
+      }
      }
     ]
    },
@@ -134,73 +277,312 @@
       "nom": "well_birch",
       "largeur": 573,
       "hauteur": 692,
-      "nombre": 15
+      "nombre": 15,
+      "contenu": {
+       "exemplaires": 15,
+       "coffres": {
+        "min": 0,
+        "median": 1,
+        "moyenne": 0.7,
+        "max": 2,
+        "avec": 9
+       },
+       "spawners": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.1,
+        "max": 1,
+        "avec": 1
+       },
+       "trial_spawners": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.1,
+        "max": 1,
+        "avec": 1
+       },
+       "vaults": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.1,
+        "max": 1,
+        "avec": 2
+       }
+      }
      },
      {
       "nom": "well_cherry",
       "largeur": 795,
       "hauteur": 642,
-      "nombre": 3
+      "nombre": 3,
+      "contenu": {
+       "exemplaires": 3,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 3
+       },
+       "spawners": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.3,
+        "max": 1,
+        "avec": 1
+       }
+      }
      },
      {
       "nom": "well_dark_oak",
       "largeur": 901,
       "hauteur": 523,
-      "nombre": 16
+      "nombre": 16,
+      "contenu": {
+       "exemplaires": 15,
+       "coffres": {
+        "min": 0,
+        "median": 1,
+        "moyenne": 0.8,
+        "max": 2,
+        "avec": 10
+       },
+       "spawners": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.1,
+        "max": 1,
+        "avec": 2
+       },
+       "trial_spawners": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.3,
+        "max": 4,
+        "avec": 2
+       },
+       "vaults": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.2,
+        "max": 2,
+        "avec": 2
+       }
+      }
      },
      {
       "nom": "well_desert",
       "largeur": 823,
       "hauteur": 610,
-      "nombre": 8
+      "nombre": 8,
+      "contenu": {
+       "exemplaires": 8,
+       "coffres": {
+        "min": 0,
+        "median": 0.5,
+        "moyenne": 0.5,
+        "max": 1,
+        "avec": 4
+       },
+       "vaults": {
+        "min": 0,
+        "median": 0.0,
+        "moyenne": 0.1,
+        "max": 1,
+        "avec": 1
+       }
+      }
      },
      {
       "nom": "well_jungle",
       "largeur": 861,
       "hauteur": 559,
-      "nombre": 31
+      "nombre": 31,
+      "contenu": {
+       "exemplaires": 31,
+       "coffres": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.5,
+        "max": 2,
+        "avec": 15
+       },
+       "trial_spawners": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.1,
+        "max": 1,
+        "avec": 3
+       },
+       "vaults": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.1,
+        "max": 1,
+        "avec": 3
+       }
+      }
      },
      {
       "nom": "well_mangrove",
       "largeur": 795,
       "hauteur": 610,
-      "nombre": 1
+      "nombre": 1,
+      "contenu": {
+       "exemplaires": 1
+      }
      },
      {
       "nom": "well_oak",
       "largeur": 823,
       "hauteur": 607,
-      "nombre": 42
+      "nombre": 42,
+      "contenu": {
+       "exemplaires": 42,
+       "coffres": {
+        "min": 0,
+        "median": 0.5,
+        "moyenne": 0.6,
+        "max": 3,
+        "avec": 21
+       },
+       "spawners": {
+        "min": 0,
+        "median": 0.0,
+        "moyenne": 0.1,
+        "max": 1,
+        "avec": 5
+       },
+       "trial_spawners": {
+        "min": 0,
+        "median": 0.0,
+        "moyenne": 0.1,
+        "max": 4,
+        "avec": 3
+       },
+       "vaults": {
+        "min": 0,
+        "median": 0.0,
+        "moyenne": 0.1,
+        "max": 2,
+        "avec": 3
+       }
+      }
      },
      {
       "nom": "well_pale",
       "largeur": 823,
       "hauteur": 622,
-      "nombre": 1
+      "nombre": 1,
+      "contenu": {
+       "exemplaires": 1,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 1
+       }
+      }
      },
      {
       "nom": "well_snowy",
       "largeur": 769,
       "hauteur": 620,
-      "nombre": 2
+      "nombre": 2,
+      "contenu": {
+       "exemplaires": 2
+      }
      },
      {
       "nom": "well_spruce",
       "largeur": 795,
       "hauteur": 644,
-      "nombre": 18
+      "nombre": 18,
+      "contenu": {
+       "exemplaires": 16,
+       "coffres": {
+        "min": 0,
+        "median": 1.0,
+        "moyenne": 0.6,
+        "max": 1,
+        "avec": 10
+       }
+      }
      },
      {
       "nom": "well_swamp",
       "largeur": 847,
       "hauteur": 553,
-      "nombre": 6
+      "nombre": 6,
+      "contenu": {
+       "exemplaires": 6,
+       "coffres": {
+        "min": 0,
+        "median": 1.0,
+        "moyenne": 0.7,
+        "max": 1,
+        "avec": 4
+       },
+       "trial_spawners": {
+        "min": 0,
+        "median": 0.0,
+        "moyenne": 0.2,
+        "max": 1,
+        "avec": 1
+       },
+       "vaults": {
+        "min": 0,
+        "median": 0.0,
+        "moyenne": 0.2,
+        "max": 1,
+        "avec": 1
+       }
+      }
      },
      {
       "nom": "well_savanna",
       "largeur": 823,
       "hauteur": 630,
-      "nombre": 45
+      "nombre": 45,
+      "contenu": {
+       "exemplaires": 41,
+       "coffres": {
+        "min": 0,
+        "median": 1,
+        "moyenne": 0.7,
+        "max": 2,
+        "avec": 23
+       },
+       "coffres_vides": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.0,
+        "max": 1,
+        "avec": 1
+       },
+       "spawners": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.1,
+        "max": 1,
+        "avec": 3
+       },
+       "trial_spawners": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.1,
+        "max": 1,
+        "avec": 4
+       },
+       "vaults": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.1,
+        "max": 1,
+        "avec": 4
+       }
+      }
      }
     ]
    },
@@ -214,55 +596,145 @@
       "nom": "firewatch_tower_birch",
       "largeur": 699,
       "hauteur": 926,
-      "nombre": 4
+      "nombre": 4,
+      "contenu": {
+       "exemplaires": 4,
+       "coffres": {
+        "min": 1,
+        "median": 1.0,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 4
+       }
+      }
      },
      {
       "nom": "firewatch_tower_cherry",
       "largeur": 694,
       "hauteur": 969,
-      "nombre": 2
+      "nombre": 2,
+      "contenu": {
+       "exemplaires": 2,
+       "coffres": {
+        "min": 1,
+        "median": 1.0,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 2
+       }
+      }
      },
      {
       "nom": "firewatch_tower_dark_oak",
       "largeur": 690,
       "hauteur": 931,
-      "nombre": 7
+      "nombre": 7,
+      "contenu": {
+       "exemplaires": 7,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 7
+       }
+      }
      },
      {
       "nom": "firewatch_tower_jungle",
       "largeur": 744,
       "hauteur": 931,
-      "nombre": 11
+      "nombre": 11,
+      "contenu": {
+       "exemplaires": 11,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 11
+       }
+      }
      },
      {
       "nom": "firewatch_tower_mangrove",
       "largeur": 547,
       "hauteur": 1000,
-      "nombre": 2
+      "nombre": 2,
+      "contenu": {
+       "exemplaires": 2,
+       "coffres": {
+        "min": 1,
+        "median": 1.0,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 2
+       }
+      }
      },
      {
       "nom": "firewatch_tower_pale",
       "largeur": 681,
       "hauteur": 936,
-      "nombre": 1
+      "nombre": 1,
+      "contenu": {
+       "exemplaires": 1,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 1
+       }
+      }
      },
      {
       "nom": "firewatch_tower_savanna",
       "largeur": 729,
       "hauteur": 917,
-      "nombre": 28
+      "nombre": 28,
+      "contenu": {
+       "exemplaires": 24,
+       "coffres": {
+        "min": 1,
+        "median": 1.0,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 24
+       }
+      }
      },
      {
       "nom": "firewatch_tower_taiga",
       "largeur": 711,
       "hauteur": 954,
-      "nombre": 17
+      "nombre": 17,
+      "contenu": {
+       "exemplaires": 16,
+       "coffres": {
+        "min": 1,
+        "median": 1.0,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 16
+       }
+      }
      },
      {
       "nom": "firewatch_tower_forest",
       "largeur": 694,
       "hauteur": 946,
-      "nombre": 7
+      "nombre": 7,
+      "contenu": {
+       "exemplaires": 7,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 7
+       }
+      }
      }
     ]
    },
@@ -276,7 +748,24 @@
       "nom": "mangrove_witch_hut",
       "largeur": 942,
       "hauteur": 906,
-      "nombre": 4
+      "nombre": 4,
+      "contenu": {
+       "exemplaires": 4,
+       "coffres": {
+        "min": 1,
+        "median": 1.0,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 4
+       },
+       "tonneaux": {
+        "min": 1,
+        "median": 2.5,
+        "moyenne": 2.8,
+        "max": 5,
+        "avec": 4
+       }
+      }
      }
     ]
    }
@@ -295,7 +784,24 @@
       "nom": "wild_ruin",
       "largeur": 935,
       "hauteur": 783,
-      "nombre": 68
+      "nombre": 68,
+      "contenu": {
+       "exemplaires": 65,
+       "coffres": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.3,
+        "max": 1,
+        "avec": 19
+       },
+       "coffres_vides": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.0,
+        "max": 1,
+        "avec": 2
+       }
+      }
      }
     ]
    },
@@ -309,7 +815,31 @@
       "nom": "desert_ruins",
       "largeur": 1000,
       "hauteur": 563,
-      "nombre": 1
+      "nombre": 1,
+      "contenu": {
+       "exemplaires": 1,
+       "coffres": {
+        "min": 16,
+        "median": 16,
+        "moyenne": 16,
+        "max": 16,
+        "avec": 1
+       },
+       "tonneaux": {
+        "min": 37,
+        "median": 37,
+        "moyenne": 37,
+        "max": 37,
+        "avec": 1
+       },
+       "tombes": {
+        "min": 23,
+        "median": 23,
+        "moyenne": 23,
+        "max": 23,
+        "avec": 1
+       }
+      }
      }
     ]
    },
@@ -323,7 +853,17 @@
       "nom": "jungle_ruins",
       "largeur": 1000,
       "hauteur": 630,
-      "nombre": 5
+      "nombre": 5,
+      "contenu": {
+       "exemplaires": 5,
+       "coffres": {
+        "min": 50,
+        "median": 61,
+        "moyenne": 69,
+        "max": 99,
+        "avec": 5
+       }
+      }
      }
     ]
    },
@@ -337,7 +877,24 @@
       "nom": "ruin_town",
       "largeur": 1000,
       "hauteur": 651,
-      "nombre": 39
+      "nombre": 39,
+      "contenu": {
+       "exemplaires": 33,
+       "coffres": {
+        "min": 1,
+        "median": 9,
+        "moyenne": 10.3,
+        "max": 22,
+        "avec": 33
+       },
+       "coffres_vides": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.6,
+        "max": 4,
+        "avec": 12
+       }
+      }
      }
     ]
    },
@@ -351,13 +908,68 @@
       "nom": "shrine_biome_tier_1",
       "largeur": 599,
       "hauteur": 1000,
-      "nombre": 9
+      "nombre": 9,
+      "contenu": {
+       "exemplaires": 9,
+       "trial_spawners": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 9
+       },
+       "vaults": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 9
+       }
+      }
      },
      {
       "nom": "shrine_combat_tier_1",
       "largeur": 390,
       "hauteur": 1000,
-      "nombre": 6
+      "nombre": 6,
+      "contenu": {
+       "exemplaires": 3,
+       "coffres": {
+        "min": 3,
+        "median": 4,
+        "moyenne": 4.7,
+        "max": 7,
+        "avec": 3
+       },
+       "coffres_vides": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.3,
+        "max": 1,
+        "avec": 1
+       },
+       "trial_spawners": {
+        "min": 8,
+        "median": 12,
+        "moyenne": 10.7,
+        "max": 12,
+        "avec": 3
+       },
+       "vaults": {
+        "min": 5,
+        "median": 5,
+        "moyenne": 5,
+        "max": 5,
+        "avec": 3
+       },
+       "vaults_sinistres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1.3,
+        "max": 2,
+        "avec": 3
+       }
+      }
      }
     ]
    },
@@ -371,13 +983,75 @@
       "nom": "shrine_biome_tier_2",
       "largeur": 634,
       "hauteur": 1000,
-      "nombre": 5
+      "nombre": 5,
+      "contenu": {
+       "exemplaires": 5,
+       "trial_spawners": {
+        "min": 2,
+        "median": 2,
+        "moyenne": 2,
+        "max": 2,
+        "avec": 5
+       },
+       "vaults": {
+        "min": 1,
+        "median": 2,
+        "moyenne": 1.6,
+        "max": 2,
+        "avec": 5
+       },
+       "vaults_sinistres": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.2,
+        "max": 1,
+        "avec": 1
+       }
+      }
      },
      {
       "nom": "shrine_combat_tier_2",
       "largeur": 977,
       "hauteur": 1000,
-      "nombre": 8
+      "nombre": 8,
+      "contenu": {
+       "exemplaires": 7,
+       "coffres": {
+        "min": 2,
+        "median": 5,
+        "moyenne": 6.3,
+        "max": 16,
+        "avec": 7
+       },
+       "coffres_vides": {
+        "min": 0,
+        "median": 1,
+        "moyenne": 1,
+        "max": 2,
+        "avec": 4
+       },
+       "trial_spawners": {
+        "min": 9,
+        "median": 11,
+        "moyenne": 13.9,
+        "max": 24,
+        "avec": 7
+       },
+       "vaults": {
+        "min": 4,
+        "median": 6,
+        "moyenne": 6.6,
+        "max": 9,
+        "avec": 7
+       },
+       "vaults_sinistres": {
+        "min": 1,
+        "median": 2,
+        "moyenne": 2,
+        "max": 4,
+        "avec": 7
+       }
+      }
      }
     ]
    },
@@ -391,13 +1065,82 @@
       "nom": "shrine_biome_tier_3",
       "largeur": 510,
       "hauteur": 1000,
-      "nombre": 9
+      "nombre": 9,
+      "contenu": {
+       "exemplaires": 9,
+       "tonneaux": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.3,
+        "max": 3,
+        "avec": 1
+       },
+       "trial_spawners": {
+        "min": 4,
+        "median": 4,
+        "moyenne": 4,
+        "max": 4,
+        "avec": 9
+       },
+       "vaults": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1.7,
+        "max": 3,
+        "avec": 9
+       },
+       "vaults_sinistres": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.4,
+        "max": 2,
+        "avec": 3
+       }
+      }
      },
      {
       "nom": "shrine_combat_tier_3",
       "largeur": 784,
       "hauteur": 912,
-      "nombre": 13
+      "nombre": 13,
+      "contenu": {
+       "exemplaires": 11,
+       "coffres": {
+        "min": 5,
+        "median": 11,
+        "moyenne": 10.5,
+        "max": 17,
+        "avec": 11
+       },
+       "coffres_vides": {
+        "min": 1,
+        "median": 2,
+        "moyenne": 2.5,
+        "max": 4,
+        "avec": 11
+       },
+       "trial_spawners": {
+        "min": 10,
+        "median": 16,
+        "moyenne": 17.5,
+        "max": 29,
+        "avec": 11
+       },
+       "vaults": {
+        "min": 5,
+        "median": 10,
+        "moyenne": 10.3,
+        "max": 15,
+        "avec": 11
+       },
+       "vaults_sinistres": {
+        "min": 1,
+        "median": 2,
+        "moyenne": 2.4,
+        "max": 4,
+        "avec": 11
+       }
+      }
      }
     ]
    },
@@ -411,13 +1154,75 @@
       "nom": "shrine_biome_tier_4",
       "largeur": 907,
       "hauteur": 1000,
-      "nombre": 13
+      "nombre": 13,
+      "contenu": {
+       "exemplaires": 12,
+       "trial_spawners": {
+        "min": 6,
+        "median": 6.0,
+        "moyenne": 6,
+        "max": 6,
+        "avec": 12
+       },
+       "vaults": {
+        "min": 1,
+        "median": 2.0,
+        "moyenne": 2.4,
+        "max": 5,
+        "avec": 12
+       },
+       "vaults_sinistres": {
+        "min": 0,
+        "median": 1.0,
+        "moyenne": 0.9,
+        "max": 2,
+        "avec": 9
+       }
+      }
      },
      {
       "nom": "shrine_combat_tier_4",
       "largeur": 690,
       "hauteur": 748,
-      "nombre": 5
+      "nombre": 5,
+      "contenu": {
+       "exemplaires": 5,
+       "coffres": {
+        "min": 11,
+        "median": 26,
+        "moyenne": 21.6,
+        "max": 28,
+        "avec": 5
+       },
+       "coffres_vides": {
+        "min": 2,
+        "median": 3,
+        "moyenne": 3,
+        "max": 4,
+        "avec": 5
+       },
+       "trial_spawners": {
+        "min": 15,
+        "median": 25,
+        "moyenne": 23.2,
+        "max": 29,
+        "avec": 5
+       },
+       "vaults": {
+        "min": 10,
+        "median": 14,
+        "moyenne": 14.2,
+        "max": 19,
+        "avec": 5
+       },
+       "vaults_sinistres": {
+        "min": 2,
+        "median": 3,
+        "moyenne": 3.4,
+        "max": 5,
+        "avec": 5
+       }
+      }
      }
     ]
    },
@@ -431,13 +1236,82 @@
       "nom": "shrine_biome_tier_5",
       "largeur": 740,
       "hauteur": 1000,
-      "nombre": 6
+      "nombre": 6,
+      "contenu": {
+       "exemplaires": 5,
+       "coffres_vides": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.6,
+        "max": 3,
+        "avec": 1
+       },
+       "trial_spawners": {
+        "min": 9,
+        "median": 9,
+        "moyenne": 9,
+        "max": 9,
+        "avec": 5
+       },
+       "vaults": {
+        "min": 2,
+        "median": 4,
+        "moyenne": 3.6,
+        "max": 5,
+        "avec": 5
+       },
+       "vaults_sinistres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1.4,
+        "max": 2,
+        "avec": 5
+       }
+      }
      },
      {
       "nom": "shrine_combat_tier_5",
       "largeur": 538,
       "hauteur": 1000,
-      "nombre": 8
+      "nombre": 8,
+      "contenu": {
+       "exemplaires": 7,
+       "coffres": {
+        "min": 9,
+        "median": 15,
+        "moyenne": 17.3,
+        "max": 31,
+        "avec": 7
+       },
+       "coffres_vides": {
+        "min": 3,
+        "median": 3,
+        "moyenne": 3.7,
+        "max": 5,
+        "avec": 7
+       },
+       "trial_spawners": {
+        "min": 20,
+        "median": 26,
+        "moyenne": 26.3,
+        "max": 34,
+        "avec": 7
+       },
+       "vaults": {
+        "min": 13,
+        "median": 17,
+        "moyenne": 17.7,
+        "max": 23,
+        "avec": 7
+       },
+       "vaults_sinistres": {
+        "min": 2,
+        "median": 3,
+        "moyenne": 3.3,
+        "max": 6,
+        "avec": 7
+       }
+      }
      }
     ]
    },
@@ -451,7 +1325,45 @@
       "nom": "shrine_combat_tier_6",
       "largeur": 931,
       "hauteur": 758,
-      "nombre": 3
+      "nombre": 3,
+      "contenu": {
+       "exemplaires": 3,
+       "coffres": {
+        "min": 86,
+        "median": 101,
+        "moyenne": 108,
+        "max": 137,
+        "avec": 3
+       },
+       "coffres_vides": {
+        "min": 19,
+        "median": 20,
+        "moyenne": 21.3,
+        "max": 25,
+        "avec": 3
+       },
+       "trial_spawners": {
+        "min": 208,
+        "median": 270,
+        "moyenne": 266.3,
+        "max": 321,
+        "avec": 3
+       },
+       "vaults": {
+        "min": 100,
+        "median": 139,
+        "moyenne": 133,
+        "max": 160,
+        "avec": 3
+       },
+       "vaults_sinistres": {
+        "min": 23,
+        "median": 31,
+        "moyenne": 31,
+        "max": 39,
+        "avec": 3
+       }
+      }
      }
     ]
    }
@@ -470,7 +1382,17 @@
       "nom": "remnant_big_remnant",
       "largeur": 1000,
       "hauteur": 702,
-      "nombre": 1
+      "nombre": 1,
+      "contenu": {
+       "exemplaires": 1,
+       "coffres": {
+        "min": 5,
+        "median": 5,
+        "moyenne": 5,
+        "max": 5,
+        "avec": 1
+       }
+      }
      }
     ]
    },
@@ -484,7 +1406,10 @@
       "nom": "remnant_big_remnant_2",
       "largeur": 1000,
       "hauteur": 626,
-      "nombre": 4
+      "nombre": 4,
+      "contenu": {
+       "exemplaires": 4
+      }
      }
     ]
    },
@@ -498,7 +1423,10 @@
       "nom": "remnant_big_remnant_3",
       "largeur": 1000,
       "hauteur": 914,
-      "nombre": 1
+      "nombre": 1,
+      "contenu": {
+       "exemplaires": 1
+      }
      }
     ]
    },
@@ -512,7 +1440,10 @@
       "nom": "remnant_medium_remnant",
       "largeur": 1000,
       "hauteur": 771,
-      "nombre": 5
+      "nombre": 5,
+      "contenu": {
+       "exemplaires": 5
+      }
      }
     ]
    },
@@ -526,7 +1457,10 @@
       "nom": "remnant_medium_remnant_2",
       "largeur": 1000,
       "hauteur": 709,
-      "nombre": 4
+      "nombre": 4,
+      "contenu": {
+       "exemplaires": 4
+      }
      }
     ]
    },
@@ -540,7 +1474,10 @@
       "nom": "remnant_bridge_remnant",
       "largeur": 1000,
       "hauteur": 760,
-      "nombre": 7
+      "nombre": 7,
+      "contenu": {
+       "exemplaires": 6
+      }
      }
     ]
    },
@@ -554,7 +1491,17 @@
       "nom": "remnant_bundle_tent",
       "largeur": 926,
       "hauteur": 729,
-      "nombre": 5
+      "nombre": 5,
+      "contenu": {
+       "exemplaires": 5,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 5
+       }
+      }
      }
     ]
    },
@@ -568,7 +1515,17 @@
       "nom": "remnant_classic_village",
       "largeur": 982,
       "hauteur": 679,
-      "nombre": 6
+      "nombre": 6,
+      "contenu": {
+       "exemplaires": 6,
+       "coffres": {
+        "min": 0,
+        "median": 1.5,
+        "moyenne": 1.3,
+        "max": 3,
+        "avec": 4
+       }
+      }
      }
     ]
    },
@@ -582,7 +1539,24 @@
       "nom": "remnant_creeper_homestead",
       "largeur": 610,
       "hauteur": 788,
-      "nombre": 1
+      "nombre": 1,
+      "contenu": {
+       "exemplaires": 1,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 1
+       },
+       "coffres_vides": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 1
+       }
+      }
      }
     ]
    },
@@ -596,7 +1570,10 @@
       "nom": "remnant_lone_shrine_sentinel",
       "largeur": 947,
       "hauteur": 733,
-      "nombre": 5
+      "nombre": 5,
+      "contenu": {
+       "exemplaires": 5
+      }
      }
     ]
    },
@@ -610,7 +1587,17 @@
       "nom": "remnant_miner_hut",
       "largeur": 1000,
       "hauteur": 678,
-      "nombre": 37
+      "nombre": 37,
+      "contenu": {
+       "exemplaires": 36,
+       "coffres": {
+        "min": 1,
+        "median": 1.0,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 36
+       }
+      }
      }
     ]
    },
@@ -624,7 +1611,24 @@
       "nom": "remnant_ruin_farmer",
       "largeur": 888,
       "hauteur": 944,
-      "nombre": 2
+      "nombre": 2,
+      "contenu": {
+       "exemplaires": 2,
+       "coffres": {
+        "min": 2,
+        "median": 2.0,
+        "moyenne": 2,
+        "max": 2,
+        "avec": 2
+       },
+       "coffres_vides": {
+        "min": 1,
+        "median": 1.0,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 2
+       }
+      }
      }
     ]
    },
@@ -638,7 +1642,17 @@
       "nom": "remnant_school_remnant",
       "largeur": 1000,
       "hauteur": 804,
-      "nombre": 6
+      "nombre": 6,
+      "contenu": {
+       "exemplaires": 5,
+       "coffres": {
+        "min": 3,
+        "median": 3,
+        "moyenne": 3,
+        "max": 3,
+        "avec": 5
+       }
+      }
      }
     ]
    },
@@ -652,7 +1666,31 @@
       "nom": "remnant_taiga_castle",
       "largeur": 1000,
       "hauteur": 757,
-      "nombre": 3
+      "nombre": 3,
+      "contenu": {
+       "exemplaires": 3,
+       "coffres": {
+        "min": 14,
+        "median": 14,
+        "moyenne": 14,
+        "max": 14,
+        "avec": 3
+       },
+       "tonneaux": {
+        "min": 4,
+        "median": 4,
+        "moyenne": 4,
+        "max": 4,
+        "avec": 3
+       },
+       "coffres_vides": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 3
+       }
+      }
      }
     ]
    },
@@ -666,7 +1704,17 @@
       "nom": "remnant_tavern_classic",
       "largeur": 961,
       "hauteur": 951,
-      "nombre": 1
+      "nombre": 1,
+      "contenu": {
+       "exemplaires": 1,
+       "coffres": {
+        "min": 2,
+        "median": 2,
+        "moyenne": 2,
+        "max": 2,
+        "avec": 1
+       }
+      }
      }
     ]
    },
@@ -680,7 +1728,10 @@
       "nom": "remnant_youth_spring",
       "largeur": 1000,
       "hauteur": 595,
-      "nombre": 5
+      "nombre": 5,
+      "contenu": {
+       "exemplaires": 4
+      }
      }
     ]
    },
@@ -694,7 +1745,10 @@
       "nom": "remnant_zombie_horse_ranch",
       "largeur": 1000,
       "hauteur": 833,
-      "nombre": 1
+      "nombre": 1,
+      "contenu": {
+       "exemplaires": 0
+      }
      }
     ]
    },
@@ -708,7 +1762,17 @@
       "nom": "remnant_graveyard",
       "largeur": 1000,
       "hauteur": 789,
-      "nombre": 1
+      "nombre": 1,
+      "contenu": {
+       "exemplaires": 1,
+       "tombes": {
+        "min": 34,
+        "median": 34,
+        "moyenne": 34,
+        "max": 34,
+        "avec": 1
+       }
+      }
      }
     ]
    },
@@ -722,7 +1786,31 @@
       "nom": "remnant_birch_graveyard",
       "largeur": 994,
       "hauteur": 1000,
-      "nombre": 1
+      "nombre": 1,
+      "contenu": {
+       "exemplaires": 1,
+       "coffres": {
+        "min": 3,
+        "median": 3,
+        "moyenne": 3,
+        "max": 3,
+        "avec": 1
+       },
+       "tombes": {
+        "min": 26,
+        "median": 26,
+        "moyenne": 26,
+        "max": 26,
+        "avec": 1
+       },
+       "coffres_vides": {
+        "min": 10,
+        "median": 10,
+        "moyenne": 10,
+        "max": 10,
+        "avec": 1
+       }
+      }
      }
     ]
    },
@@ -736,7 +1824,17 @@
       "nom": "remnant_shrine_sentinel_mass_grave",
       "largeur": 1000,
       "hauteur": 706,
-      "nombre": 10
+      "nombre": 10,
+      "contenu": {
+       "exemplaires": 8,
+       "coffres": {
+        "min": 1,
+        "median": 1.0,
+        "moyenne": 1.1,
+        "max": 2,
+        "avec": 8
+       }
+      }
      }
     ]
    }
@@ -755,7 +1853,24 @@
       "nom": "illager_camp",
       "largeur": 1000,
       "hauteur": 615,
-      "nombre": 108
+      "nombre": 108,
+      "contenu": {
+       "exemplaires": 105,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1.0,
+        "max": 3,
+        "avec": 105
+       },
+       "tonneaux": {
+        "min": 0,
+        "median": 3,
+        "moyenne": 1.9,
+        "max": 9,
+        "avec": 55
+       }
+      }
      }
     ]
    },
@@ -769,7 +1884,24 @@
       "nom": "illager_barracks",
       "largeur": 1000,
       "hauteur": 755,
-      "nombre": 3
+      "nombre": 3,
+      "contenu": {
+       "exemplaires": 3,
+       "coffres": {
+        "min": 27,
+        "median": 28,
+        "moyenne": 28,
+        "max": 29,
+        "avec": 3
+       },
+       "tonneaux": {
+        "min": 64,
+        "median": 64,
+        "moyenne": 64.7,
+        "max": 66,
+        "avec": 3
+       }
+      }
      }
     ]
    },
@@ -783,7 +1915,24 @@
       "nom": "illager_treehouse",
       "largeur": 867,
       "hauteur": 838,
-      "nombre": 32
+      "nombre": 32,
+      "contenu": {
+       "exemplaires": 30,
+       "coffres": {
+        "min": 1,
+        "median": 1.0,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 30
+       },
+       "tonneaux": {
+        "min": 0,
+        "median": 3.0,
+        "moyenne": 3.6,
+        "max": 10,
+        "avec": 29
+       }
+      }
      }
     ]
    },
@@ -797,7 +1946,38 @@
       "nom": "illager_hideout",
       "largeur": 1000,
       "hauteur": 522,
-      "nombre": 14
+      "nombre": 14,
+      "contenu": {
+       "exemplaires": 13,
+       "coffres": {
+        "min": 49,
+        "median": 106,
+        "moyenne": 107.4,
+        "max": 190,
+        "avec": 13
+       },
+       "tonneaux": {
+        "min": 40,
+        "median": 111,
+        "moyenne": 110.9,
+        "max": 185,
+        "avec": 13
+       },
+       "coffres_vides": {
+        "min": 5,
+        "median": 16,
+        "moyenne": 15,
+        "max": 23,
+        "avec": 13
+       },
+       "spawners": {
+        "min": 0,
+        "median": 1,
+        "moyenne": 0.8,
+        "max": 2,
+        "avec": 8
+       }
+      }
      }
     ]
    }
@@ -816,7 +1996,17 @@
       "nom": "bogged_camp",
       "largeur": 917,
       "hauteur": 698,
-      "nombre": 3
+      "nombre": 3,
+      "contenu": {
+       "exemplaires": 3,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1.3,
+        "max": 2,
+        "avec": 3
+       }
+      }
      }
     ]
    },
@@ -830,7 +2020,17 @@
       "nom": "parched_camp",
       "largeur": 1000,
       "hauteur": 855,
-      "nombre": 1
+      "nombre": 1,
+      "contenu": {
+       "exemplaires": 1,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 1
+       }
+      }
      }
     ]
    },
@@ -844,7 +2044,24 @@
       "nom": "badlands_miner_outpost",
       "largeur": 1000,
       "hauteur": 342,
-      "nombre": 4
+      "nombre": 4,
+      "contenu": {
+       "exemplaires": 4,
+       "coffres": {
+        "min": 59,
+        "median": 65.5,
+        "moyenne": 65.5,
+        "max": 72,
+        "avec": 4
+       },
+       "tonneaux": {
+        "min": 49,
+        "median": 51.5,
+        "moyenne": 51.2,
+        "max": 53,
+        "avec": 4
+       }
+      }
      }
     ]
    }
@@ -863,13 +2080,61 @@
       "nom": "surface_dungeon_default",
       "largeur": 956,
       "hauteur": 754,
-      "nombre": 7
+      "nombre": 7,
+      "contenu": {
+       "exemplaires": 7,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 7
+       },
+       "tonneaux": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.6,
+        "max": 4,
+        "avec": 1
+       },
+       "spawners": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 7
+       }
+      }
      },
      {
       "nom": "surface_dungeon_desert",
       "largeur": 884,
       "hauteur": 709,
-      "nombre": 1
+      "nombre": 1,
+      "contenu": {
+       "exemplaires": 1,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 1
+       },
+       "tonneaux": {
+        "min": 4,
+        "median": 4,
+        "moyenne": 4,
+        "max": 4,
+        "avec": 1
+       },
+       "spawners": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 1
+       }
+      }
      }
     ]
    },
@@ -883,13 +2148,61 @@
       "nom": "surface_trial_dungeon_default",
       "largeur": 986,
       "hauteur": 814,
-      "nombre": 56
+      "nombre": 56,
+      "contenu": {
+       "exemplaires": 49,
+       "tonneaux": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 2.9,
+        "max": 12,
+        "avec": 22
+       },
+       "trial_spawners": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 49
+       },
+       "vaults": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 49
+       }
+      }
      },
      {
       "nom": "surface_trial_dungeon_desert",
       "largeur": 1000,
       "hauteur": 819,
-      "nombre": 5
+      "nombre": 5,
+      "contenu": {
+       "exemplaires": 5,
+       "tonneaux": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.8,
+        "max": 4,
+        "avec": 1
+       },
+       "trial_spawners": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 5
+       },
+       "vaults": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 5
+       }
+      }
      }
     ]
    },
@@ -903,7 +2216,52 @@
       "nom": "trial_dungeon",
       "largeur": 793,
       "hauteur": 664,
-      "nombre": 227
+      "nombre": 227,
+      "contenu": {
+       "exemplaires": 214,
+       "coffres": {
+        "min": 0,
+        "median": 4.0,
+        "moyenne": 3.9,
+        "max": 10,
+        "avec": 210
+       },
+       "tonneaux": {
+        "min": 0,
+        "median": 2.0,
+        "moyenne": 3.3,
+        "max": 14,
+        "avec": 163
+       },
+       "tombes": {
+        "min": 0,
+        "median": 0.0,
+        "moyenne": 0.1,
+        "max": 6,
+        "avec": 2
+       },
+       "spawners": {
+        "min": 1,
+        "median": 1.0,
+        "moyenne": 1.3,
+        "max": 6,
+        "avec": 214
+       },
+       "trial_spawners": {
+        "min": 0,
+        "median": 5.0,
+        "moyenne": 4.5,
+        "max": 8,
+        "avec": 213
+       },
+       "vaults": {
+        "min": 0,
+        "median": 3.0,
+        "moyenne": 2.7,
+        "max": 8,
+        "avec": 204
+       }
+      }
      }
     ]
    },
@@ -917,7 +2275,38 @@
       "nom": "undead_crypt",
       "largeur": 830,
       "hauteur": 492,
-      "nombre": 88
+      "nombre": 88,
+      "contenu": {
+       "exemplaires": 83,
+       "coffres": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.1,
+        "max": 1,
+        "avec": 6
+       },
+       "tombes": {
+        "min": 63,
+        "median": 168,
+        "moyenne": 175.5,
+        "max": 395,
+        "avec": 83
+       },
+       "spawners": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1.1,
+        "max": 2,
+        "avec": 83
+       },
+       "trial_spawners": {
+        "min": 0,
+        "median": 4,
+        "moyenne": 3.8,
+        "max": 8,
+        "avec": 82
+       }
+      }
      }
     ]
    },
@@ -931,7 +2320,31 @@
       "nom": "small_undead_crypt",
       "largeur": 894,
       "hauteur": 791,
-      "nombre": 19
+      "nombre": 19,
+      "contenu": {
+       "exemplaires": 17,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 17
+       },
+       "tombes": {
+        "min": 7,
+        "median": 14,
+        "moyenne": 15.6,
+        "max": 28,
+        "avec": 17
+       },
+       "trial_spawners": {
+        "min": 1,
+        "median": 3,
+        "moyenne": 2.5,
+        "max": 4,
+        "avec": 17
+       }
+      }
      }
     ]
    },
@@ -945,7 +2358,45 @@
       "nom": "creeping_crypt",
       "largeur": 872,
       "hauteur": 784,
-      "nombre": 7
+      "nombre": 7,
+      "contenu": {
+       "exemplaires": 5,
+       "coffres": {
+        "min": 8,
+        "median": 11,
+        "moyenne": 14,
+        "max": 26,
+        "avec": 5
+       },
+       "tombes": {
+        "min": 44,
+        "median": 90,
+        "moyenne": 92,
+        "max": 142,
+        "avec": 5
+       },
+       "spawners": {
+        "min": 0,
+        "median": 2,
+        "moyenne": 1.4,
+        "max": 2,
+        "avec": 4
+       },
+       "trial_spawners": {
+        "min": 6,
+        "median": 18,
+        "moyenne": 16.2,
+        "max": 23,
+        "avec": 5
+       },
+       "vaults": {
+        "min": 7,
+        "median": 18,
+        "moyenne": 16.6,
+        "max": 24,
+        "avec": 5
+       }
+      }
      }
     ]
    },
@@ -959,7 +2410,38 @@
       "nom": "small_creeping_crypt",
       "largeur": 838,
       "hauteur": 610,
-      "nombre": 15
+      "nombre": 15,
+      "contenu": {
+       "exemplaires": 14,
+       "coffres": {
+        "min": 1,
+        "median": 2.0,
+        "moyenne": 1.8,
+        "max": 4,
+        "avec": 14
+       },
+       "tombes": {
+        "min": 5,
+        "median": 9.5,
+        "moyenne": 8.9,
+        "max": 12,
+        "avec": 14
+       },
+       "trial_spawners": {
+        "min": 1,
+        "median": 1.0,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 14
+       },
+       "vaults": {
+        "min": 1,
+        "median": 1.0,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 14
+       }
+      }
      }
     ]
    },
@@ -973,7 +2455,52 @@
       "nom": "catacomb",
       "largeur": 773,
       "hauteur": 510,
-      "nombre": 50
+      "nombre": 50,
+      "contenu": {
+       "exemplaires": 45,
+       "coffres": {
+        "min": 3,
+        "median": 12,
+        "moyenne": 11.7,
+        "max": 29,
+        "avec": 45
+       },
+       "tonneaux": {
+        "min": 0,
+        "median": 7,
+        "moyenne": 7.7,
+        "max": 22,
+        "avec": 42
+       },
+       "tombes": {
+        "min": 15,
+        "median": 52,
+        "moyenne": 55.5,
+        "max": 123,
+        "avec": 45
+       },
+       "coffres_vides": {
+        "min": 0,
+        "median": 1,
+        "moyenne": 1.3,
+        "max": 4,
+        "avec": 32
+       },
+       "spawners": {
+        "min": 0,
+        "median": 1,
+        "moyenne": 1.2,
+        "max": 3,
+        "avec": 42
+       },
+       "trial_spawners": {
+        "min": 6,
+        "median": 13,
+        "moyenne": 12.1,
+        "max": 18,
+        "avec": 45
+       }
+      }
      }
     ]
    },
@@ -987,7 +2514,59 @@
       "nom": "toxic_lair",
       "largeur": 1000,
       "hauteur": 787,
-      "nombre": 3
+      "nombre": 3,
+      "contenu": {
+       "exemplaires": 3,
+       "coffres": {
+        "min": 66,
+        "median": 88,
+        "moyenne": 82,
+        "max": 92,
+        "avec": 3
+       },
+       "tonneaux": {
+        "min": 118,
+        "median": 147,
+        "moyenne": 148.3,
+        "max": 180,
+        "avec": 3
+       },
+       "coffres_vides": {
+        "min": 38,
+        "median": 46,
+        "moyenne": 46,
+        "max": 54,
+        "avec": 3
+       },
+       "spawners": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.3,
+        "max": 1,
+        "avec": 1
+       },
+       "trial_spawners": {
+        "min": 52,
+        "median": 59,
+        "moyenne": 58.3,
+        "max": 64,
+        "avec": 3
+       },
+       "vaults": {
+        "min": 22,
+        "median": 26,
+        "moyenne": 25.3,
+        "max": 28,
+        "avec": 3
+       },
+       "vaults_sinistres": {
+        "min": 16,
+        "median": 21,
+        "moyenne": 20.3,
+        "max": 24,
+        "avec": 3
+       }
+      }
      }
     ]
    }
@@ -1006,13 +2585,117 @@
       "nom": "cave_chamber",
       "largeur": 542,
       "hauteur": 482,
-      "nombre": 231
+      "nombre": 231,
+      "contenu": {
+       "exemplaires": 217,
+       "coffres": {
+        "min": 0,
+        "median": 1,
+        "moyenne": 1.3,
+        "max": 4,
+        "avec": 188
+       },
+       "tonneaux": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.1,
+        "max": 2,
+        "avec": 15
+       },
+       "tombes": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.0,
+        "max": 1,
+        "avec": 3
+       },
+       "coffres_vides": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.0,
+        "max": 3,
+        "avec": 3
+       },
+       "spawners": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.2,
+        "max": 3,
+        "avec": 35
+       },
+       "trial_spawners": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.2,
+        "max": 4,
+        "avec": 23
+       },
+       "vaults": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.2,
+        "max": 2,
+        "avec": 43
+       }
+      }
      },
      {
       "nom": "cave_chamber_colony",
       "largeur": 721,
       "hauteur": 842,
-      "nombre": 84
+      "nombre": 84,
+      "contenu": {
+       "exemplaires": 75,
+       "coffres": {
+        "min": 2,
+        "median": 6,
+        "moyenne": 7.1,
+        "max": 19,
+        "avec": 75
+       },
+       "tonneaux": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.1,
+        "max": 2,
+        "avec": 10
+       },
+       "tombes": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.1,
+        "max": 2,
+        "avec": 5
+       },
+       "coffres_vides": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.2,
+        "max": 3,
+        "avec": 14
+       },
+       "spawners": {
+        "min": 0,
+        "median": 1,
+        "moyenne": 0.9,
+        "max": 6,
+        "avec": 41
+       },
+       "trial_spawners": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.6,
+        "max": 8,
+        "avec": 24
+       },
+       "vaults": {
+        "min": 0,
+        "median": 1,
+        "moyenne": 0.9,
+        "max": 5,
+        "avec": 43
+       }
+      }
      }
     ]
    },
@@ -1026,7 +2709,24 @@
       "nom": "cave_chamber_archeology_ruins",
       "largeur": 995,
       "hauteur": 490,
-      "nombre": 80
+      "nombre": 80,
+      "contenu": {
+       "exemplaires": 71,
+       "coffres": {
+        "min": 0,
+        "median": 4,
+        "moyenne": 4.1,
+        "max": 11,
+        "avec": 70
+       },
+       "spawners": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.1,
+        "max": 1,
+        "avec": 7
+       }
+      }
      }
     ]
    },
@@ -1040,7 +2740,59 @@
       "nom": "cave_chamber_dungeon_colony",
       "largeur": 1000,
       "hauteur": 399,
-      "nombre": 81
+      "nombre": 81,
+      "contenu": {
+       "exemplaires": 76,
+       "coffres": {
+        "min": 2,
+        "median": 15.0,
+        "moyenne": 14.6,
+        "max": 29,
+        "avec": 76
+       },
+       "tonneaux": {
+        "min": 0,
+        "median": 0.0,
+        "moyenne": 0.2,
+        "max": 7,
+        "avec": 7
+       },
+       "tombes": {
+        "min": 0,
+        "median": 0.0,
+        "moyenne": 0.2,
+        "max": 19,
+        "avec": 1
+       },
+       "coffres_vides": {
+        "min": 0,
+        "median": 0.0,
+        "moyenne": 0.0,
+        "max": 1,
+        "avec": 1
+       },
+       "spawners": {
+        "min": 1,
+        "median": 3.0,
+        "moyenne": 3.7,
+        "max": 12,
+        "avec": 76
+       },
+       "trial_spawners": {
+        "min": 0,
+        "median": 11.0,
+        "moyenne": 10.9,
+        "max": 22,
+        "avec": 75
+       },
+       "vaults": {
+        "min": 2,
+        "median": 9.0,
+        "moyenne": 9.3,
+        "max": 18,
+        "avec": 76
+       }
+      }
      }
     ]
    },
@@ -1054,7 +2806,38 @@
       "nom": "cave_hut",
       "largeur": 671,
       "hauteur": 448,
-      "nombre": 80
+      "nombre": 80,
+      "contenu": {
+       "exemplaires": 76,
+       "coffres": {
+        "min": 0,
+        "median": 4.0,
+        "moyenne": 4.9,
+        "max": 12,
+        "avec": 71
+       },
+       "tonneaux": {
+        "min": 0,
+        "median": 1.0,
+        "moyenne": 1.0,
+        "max": 3,
+        "avec": 51
+       },
+       "tombes": {
+        "min": 0,
+        "median": 0.0,
+        "moyenne": 0.0,
+        "max": 3,
+        "avec": 1
+       },
+       "spawners": {
+        "min": 0,
+        "median": 0.0,
+        "moyenne": 0.4,
+        "max": 3,
+        "avec": 23
+       }
+      }
      }
     ]
    },
@@ -1068,7 +2851,52 @@
       "nom": "deepslate_camp",
       "largeur": 475,
       "hauteur": 410,
-      "nombre": 422
+      "nombre": 422,
+      "contenu": {
+       "exemplaires": 382,
+       "coffres": {
+        "min": 0,
+        "median": 1.0,
+        "moyenne": 1.4,
+        "max": 5,
+        "avec": 376
+       },
+       "tonneaux": {
+        "min": 0,
+        "median": 3.0,
+        "moyenne": 2.9,
+        "max": 5,
+        "avec": 368
+       },
+       "tombes": {
+        "min": 0,
+        "median": 0.0,
+        "moyenne": 0.0,
+        "max": 15,
+        "avec": 3
+       },
+       "coffres_vides": {
+        "min": 0,
+        "median": 1.0,
+        "moyenne": 1.0,
+        "max": 1,
+        "avec": 376
+       },
+       "spawners": {
+        "min": 0,
+        "median": 0.0,
+        "moyenne": 0.2,
+        "max": 2,
+        "avec": 71
+       },
+       "trial_spawners": {
+        "min": 0,
+        "median": 0.0,
+        "moyenne": 0.0,
+        "max": 1,
+        "avec": 1
+       }
+      }
      }
     ]
    },
@@ -1082,7 +2910,38 @@
       "nom": "underground_house",
       "largeur": 567,
       "hauteur": 441,
-      "nombre": 284
+      "nombre": 284,
+      "contenu": {
+       "exemplaires": 265,
+       "coffres": {
+        "min": 2,
+        "median": 3,
+        "moyenne": 3.7,
+        "max": 8,
+        "avec": 265
+       },
+       "tonneaux": {
+        "min": 0,
+        "median": 4,
+        "moyenne": 3.6,
+        "max": 4,
+        "avec": 264
+       },
+       "tombes": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.0,
+        "max": 6,
+        "avec": 1
+       },
+       "spawners": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.2,
+        "max": 3,
+        "avec": 32
+       }
+      }
      }
     ]
    }
@@ -1101,7 +2960,24 @@
       "nom": "conduit_ruin",
       "largeur": 1000,
       "hauteur": 413,
-      "nombre": 14
+      "nombre": 14,
+      "contenu": {
+       "exemplaires": 14,
+       "coffres": {
+        "min": 7,
+        "median": 12.0,
+        "moyenne": 11.7,
+        "max": 20,
+        "avec": 14
+       },
+       "coffres_vides": {
+        "min": 0,
+        "median": 1.0,
+        "moyenne": 1.4,
+        "max": 4,
+        "avec": 9
+       }
+      }
      }
     ]
    }
@@ -1120,7 +2996,38 @@
       "nom": "hamlet",
       "largeur": 998,
       "hauteur": 555,
-      "nombre": 54
+      "nombre": 54,
+      "contenu": {
+       "exemplaires": 46,
+       "coffres": {
+        "min": 28,
+        "median": 37.5,
+        "moyenne": 37.3,
+        "max": 49,
+        "avec": 46
+       },
+       "coffres_vides": {
+        "min": 2,
+        "median": 5.0,
+        "moyenne": 5.6,
+        "max": 12,
+        "avec": 46
+       },
+       "trial_spawners": {
+        "min": 4,
+        "median": 5.0,
+        "moyenne": 5.0,
+        "max": 5,
+        "avec": 46
+       },
+       "vaults": {
+        "min": 9,
+        "median": 13.0,
+        "moyenne": 13.3,
+        "max": 19,
+        "avec": 46
+       }
+      }
      }
     ]
    },
@@ -1134,7 +3041,38 @@
       "nom": "nether_keep",
       "largeur": 1000,
       "hauteur": 630,
-      "nombre": 20
+      "nombre": 20,
+      "contenu": {
+       "exemplaires": 17,
+       "coffres": {
+        "min": 19,
+        "median": 33,
+        "moyenne": 32.5,
+        "max": 46,
+        "avec": 17
+       },
+       "spawners": {
+        "min": 3,
+        "median": 3,
+        "moyenne": 3.2,
+        "max": 4,
+        "avec": 17
+       },
+       "trial_spawners": {
+        "min": 9,
+        "median": 14,
+        "moyenne": 14.9,
+        "max": 25,
+        "avec": 17
+       },
+       "vaults": {
+        "min": 19,
+        "median": 27,
+        "moyenne": 27.2,
+        "max": 34,
+        "avec": 17
+       }
+      }
      }
     ]
    },
@@ -1148,7 +3086,45 @@
       "nom": "nether_port",
       "largeur": 1000,
       "hauteur": 582,
-      "nombre": 36
+      "nombre": 36,
+      "contenu": {
+       "exemplaires": 33,
+       "coffres": {
+        "min": 21,
+        "median": 29,
+        "moyenne": 28.5,
+        "max": 35,
+        "avec": 33
+       },
+       "tonneaux": {
+        "min": 19,
+        "median": 36,
+        "moyenne": 35.7,
+        "max": 51,
+        "avec": 33
+       },
+       "spawners": {
+        "min": 0,
+        "median": 1,
+        "moyenne": 0.9,
+        "max": 1,
+        "avec": 31
+       },
+       "trial_spawners": {
+        "min": 11,
+        "median": 22,
+        "moyenne": 22.8,
+        "max": 33,
+        "avec": 33
+       },
+       "vaults": {
+        "min": 6,
+        "median": 10,
+        "moyenne": 10.3,
+        "max": 15,
+        "avec": 33
+       }
+      }
      }
     ]
    },
@@ -1162,25 +3138,65 @@
       "nom": "nether_skeleton_camp_crimson",
       "largeur": 852,
       "hauteur": 604,
-      "nombre": 35
+      "nombre": 35,
+      "contenu": {
+       "exemplaires": 33,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1.4,
+        "max": 4,
+        "avec": 33
+       }
+      }
      },
      {
       "nom": "nether_skeleton_camp_fort",
       "largeur": 1000,
       "hauteur": 470,
-      "nombre": 117
+      "nombre": 117,
+      "contenu": {
+       "exemplaires": 109,
+       "coffres": {
+        "min": 0,
+        "median": 2,
+        "moyenne": 2.3,
+        "max": 6,
+        "avec": 108
+       }
+      }
      },
      {
       "nom": "nether_skeleton_camp_soul",
       "largeur": 994,
       "hauteur": 600,
-      "nombre": 22
+      "nombre": 22,
+      "contenu": {
+       "exemplaires": 21,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1.6,
+        "max": 3,
+        "avec": 21
+       }
+      }
      },
      {
       "nom": "nether_skeleton_camp_warped",
       "largeur": 892,
       "hauteur": 795,
-      "nombre": 11
+      "nombre": 11,
+      "contenu": {
+       "exemplaires": 11,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1.6,
+        "max": 3,
+        "avec": 11
+       }
+      }
      }
     ]
    },
@@ -1194,25 +3210,72 @@
       "nom": "nether_skeleton_tower_crimson",
       "largeur": 905,
       "hauteur": 713,
-      "nombre": 11
+      "nombre": 11,
+      "contenu": {
+       "exemplaires": 11,
+       "coffres": {
+        "min": 4,
+        "median": 7,
+        "moyenne": 7.8,
+        "max": 14,
+        "avec": 11
+       }
+      }
      },
      {
       "nom": "nether_skeleton_tower_fort",
       "largeur": 880,
       "hauteur": 561,
-      "nombre": 60
+      "nombre": 60,
+      "contenu": {
+       "exemplaires": 58,
+       "coffres": {
+        "min": 3,
+        "median": 6.0,
+        "moyenne": 6.8,
+        "max": 15,
+        "avec": 58
+       },
+       "spawners": {
+        "min": 0,
+        "median": 0.0,
+        "moyenne": 0.0,
+        "max": 1,
+        "avec": 1
+       }
+      }
      },
      {
       "nom": "nether_skeleton_tower_soul",
       "largeur": 975,
       "hauteur": 443,
-      "nombre": 9
+      "nombre": 9,
+      "contenu": {
+       "exemplaires": 8,
+       "coffres": {
+        "min": 2,
+        "median": 6.0,
+        "moyenne": 6.4,
+        "max": 12,
+        "avec": 8
+       }
+      }
      },
      {
       "nom": "nether_skeleton_tower_warped",
       "largeur": 748,
       "hauteur": 654,
-      "nombre": 5
+      "nombre": 5,
+      "contenu": {
+       "exemplaires": 4,
+       "coffres": {
+        "min": 3,
+        "median": 7.5,
+        "moyenne": 6.8,
+        "max": 9,
+        "avec": 4
+       }
+      }
      }
     ]
    },
@@ -1226,13 +3289,54 @@
       "nom": "piglin_camp",
       "largeur": 1000,
       "hauteur": 513,
-      "nombre": 203
+      "nombre": 203,
+      "contenu": {
+       "exemplaires": 189,
+       "coffres": {
+        "min": 0,
+        "median": 1,
+        "moyenne": 1.0,
+        "max": 5,
+        "avec": 187
+       },
+       "tonneaux": {
+        "min": 3,
+        "median": 6,
+        "moyenne": 5.8,
+        "max": 8,
+        "avec": 189
+       },
+       "spawners": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.0,
+        "max": 1,
+        "avec": 2
+       }
+      }
      },
      {
       "nom": "piglin_camp_collony",
       "largeur": 1000,
       "hauteur": 744,
-      "nombre": 61
+      "nombre": 61,
+      "contenu": {
+       "exemplaires": 52,
+       "coffres": {
+        "min": 1,
+        "median": 3.0,
+        "moyenne": 2.9,
+        "max": 6,
+        "avec": 52
+       },
+       "tonneaux": {
+        "min": 4,
+        "median": 17.0,
+        "moyenne": 16.8,
+        "max": 37,
+        "avec": 52
+       }
+      }
      }
     ]
    },
@@ -1246,7 +3350,38 @@
       "nom": "piglin_outstation",
       "largeur": 1000,
       "hauteur": 730,
-      "nombre": 22
+      "nombre": 22,
+      "contenu": {
+       "exemplaires": 21,
+       "coffres": {
+        "min": 132,
+        "median": 142,
+        "moyenne": 144.5,
+        "max": 161,
+        "avec": 21
+       },
+       "coffres_vides": {
+        "min": 0,
+        "median": 2,
+        "moyenne": 1.6,
+        "max": 3,
+        "avec": 18
+       },
+       "trial_spawners": {
+        "min": 2,
+        "median": 3,
+        "moyenne": 3.4,
+        "max": 6,
+        "avec": 21
+       },
+       "vaults": {
+        "min": 10,
+        "median": 15,
+        "moyenne": 15.1,
+        "max": 21,
+        "avec": 21
+       }
+      }
      }
     ]
    },
@@ -1260,7 +3395,38 @@
       "nom": "piglin_donjon",
       "largeur": 1000,
       "hauteur": 586,
-      "nombre": 1
+      "nombre": 1,
+      "contenu": {
+       "exemplaires": 1,
+       "coffres": {
+        "min": 55,
+        "median": 55,
+        "moyenne": 55,
+        "max": 55,
+        "avec": 1
+       },
+       "coffres_vides": {
+        "min": 3,
+        "median": 3,
+        "moyenne": 3,
+        "max": 3,
+        "avec": 1
+       },
+       "trial_spawners": {
+        "min": 6,
+        "median": 6,
+        "moyenne": 6,
+        "max": 6,
+        "avec": 1
+       },
+       "vaults": {
+        "min": 42,
+        "median": 42,
+        "moyenne": 42,
+        "max": 42,
+        "avec": 1
+       }
+      }
      }
     ]
    },
@@ -1274,7 +3440,52 @@
       "nom": "sealing_halls",
       "largeur": 1000,
       "hauteur": 678,
-      "nombre": 7
+      "nombre": 7,
+      "contenu": {
+       "exemplaires": 6,
+       "coffres": {
+        "min": 103,
+        "median": 118.5,
+        "moyenne": 115,
+        "max": 124,
+        "avec": 6
+       },
+       "coffres_vides": {
+        "min": 1,
+        "median": 1.0,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 6
+       },
+       "spawners": {
+        "min": 13,
+        "median": 19.5,
+        "moyenne": 19,
+        "max": 24,
+        "avec": 6
+       },
+       "trial_spawners": {
+        "min": 336,
+        "median": 352.0,
+        "moyenne": 353.8,
+        "max": 379,
+        "avec": 6
+       },
+       "vaults": {
+        "min": 94,
+        "median": 96.5,
+        "moyenne": 96.3,
+        "max": 99,
+        "avec": 6
+       },
+       "vaults_sinistres": {
+        "min": 42,
+        "median": 44.0,
+        "moyenne": 44.2,
+        "max": 46,
+        "avec": 6
+       }
+      }
      }
     ]
    }
@@ -1293,7 +3504,45 @@
       "nom": "end_castle",
       "largeur": 1000,
       "hauteur": 656,
-      "nombre": 17
+      "nombre": 17,
+      "contenu": {
+       "exemplaires": 17,
+       "coffres": {
+        "min": 10,
+        "median": 22,
+        "moyenne": 22.3,
+        "max": 33,
+        "avec": 17
+       },
+       "tonneaux": {
+        "min": 10,
+        "median": 12,
+        "moyenne": 13.4,
+        "max": 24,
+        "avec": 17
+       },
+       "trial_spawners": {
+        "min": 58,
+        "median": 63,
+        "moyenne": 62.6,
+        "max": 68,
+        "avec": 17
+       },
+       "vaults": {
+        "min": 14,
+        "median": 37,
+        "moyenne": 34.8,
+        "max": 44,
+        "avec": 17
+       },
+       "vaults_sinistres": {
+        "min": 2,
+        "median": 3,
+        "moyenne": 3.7,
+        "max": 9,
+        "avec": 17
+       }
+      }
      }
     ]
    },
@@ -1307,7 +3556,31 @@
       "nom": "end_lighthouse",
       "largeur": 594,
       "hauteur": 914,
-      "nombre": 150
+      "nombre": 150,
+      "contenu": {
+       "exemplaires": 130,
+       "tonneaux": {
+        "min": 0,
+        "median": 3.0,
+        "moyenne": 3.5,
+        "max": 8,
+        "avec": 129
+       },
+       "trial_spawners": {
+        "min": 3,
+        "median": 3.0,
+        "moyenne": 3,
+        "max": 3,
+        "avec": 130
+       },
+       "vaults_sinistres": {
+        "min": 1,
+        "median": 1.0,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 130
+       }
+      }
      }
     ]
    },
@@ -1321,7 +3594,45 @@
       "nom": "end_ship",
       "largeur": 376,
       "hauteur": 443,
-      "nombre": 24
+      "nombre": 24,
+      "contenu": {
+       "exemplaires": 20,
+       "coffres": {
+        "min": 0,
+        "median": 1.0,
+        "moyenne": 1.2,
+        "max": 2,
+        "avec": 18
+       },
+       "tonneaux": {
+        "min": 2,
+        "median": 2.0,
+        "moyenne": 2.5,
+        "max": 7,
+        "avec": 20
+       },
+       "trial_spawners": {
+        "min": 0,
+        "median": 0.0,
+        "moyenne": 0.7,
+        "max": 7,
+        "avec": 2
+       },
+       "vaults": {
+        "min": 0,
+        "median": 0.0,
+        "moyenne": 0.2,
+        "max": 2,
+        "avec": 2
+       },
+       "vaults_sinistres": {
+        "min": 1,
+        "median": 1.0,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 20
+       }
+      }
      }
     ]
    }

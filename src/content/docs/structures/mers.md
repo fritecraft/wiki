@@ -9,6 +9,16 @@ sidebar:
 
 À découvrir en bateau, ou en retenant son souffle.
 
+<ul class="fc-legende">
+<li><img src="/boutiques/icones/chest.png" alt="" width="20" height="20"> Coffres</li>
+<li><img src="/boutiques/icones/barrel.png" alt="" width="20" height="20"> Tonneaux</li>
+<li><img src="/boutiques/icones/bone.png" alt="" width="20" height="20"> Tombes à fouiller</li>
+<li><img src="/pages/spawners/spawner.png" alt="" width="20" height="20"> Spawners</li>
+<li><img src="/pages/spawners/trial_spawner.png" alt="" width="20" height="20"> Spawners d&#x27;épreuve</li>
+<li><img src="/pages/structures/icones/vault.png" alt="" width="20" height="20"> Coffres-forts d&#x27;épreuve</li>
+<li><img src="/pages/structures/icones/vault_sinistre.png" alt="" width="20" height="20"> Coffres-forts sinistres</li>
+</ul>
+
 <div class="fc-structures">
-<figure><a href="/pages/structures/conduit_ruin.webp?v=7b253414" target="_blank" rel="noopener"><img src="/pages/structures/conduit_ruin.webp?v=7b253414" alt="Aperçu : Ruine de conduit" width="1000" height="413" loading="lazy"></a><figcaption><strong>Ruine de conduit</strong><em>« Un conduit oublié »</em><small>Peu courante</small></figcaption></figure>
+<figure><a href="/pages/structures/conduit_ruin.webp?v=7b253414" target="_blank" rel="noopener"><img src="/pages/structures/conduit_ruin.webp?v=7b253414" alt="Aperçu : Ruine de conduit" width="1000" height="413" loading="lazy"></a><figcaption><strong>Ruine de conduit</strong><em>« Un conduit oublié »</em><span class="fc-contenu"><span title="Coffres"><img src="/boutiques/icones/chest.png" alt="Coffres :" width="20" height="20" loading="lazy">7 à 20</span></span><small>Peu courante</small></figcaption></figure>
 </div>

@@ -9,16 +9,28 @@ sidebar:
 
 Des toits, des lanternes et parfois un bon repas.
 
+<ul class="fc-legende">
+<li><img src="/boutiques/icones/chest.png" alt="" width="20" height="20"> Coffres</li>
+<li><img src="/boutiques/icones/barrel.png" alt="" width="20" height="20"> Tonneaux</li>
+<li><img src="/boutiques/icones/bone.png" alt="" width="20" height="20"> Tombes à fouiller</li>
+<li><img src="/pages/spawners/spawner.png" alt="" width="20" height="20"> Spawners</li>
+<li><img src="/pages/spawners/trial_spawner.png" alt="" width="20" height="20"> Spawners d&#x27;épreuve</li>
+<li><img src="/pages/structures/icones/vault.png" alt="" width="20" height="20"> Coffres-forts d&#x27;épreuve</li>
+<li><img src="/pages/structures/icones/vault_sinistre.png" alt="" width="20" height="20"> Coffres-forts sinistres</li>
+</ul>
+
 <div class="fc-structures">
-<figure><a href="/pages/structures/mangrove_witch_hut.webp?v=ec6003a2" target="_blank" rel="noopener"><img src="/pages/structures/mangrove_witch_hut.webp?v=ec6003a2" alt="Aperçu : Cabane de sorcière des mangroves" width="942" height="906" loading="lazy"></a><figcaption><strong>Cabane de sorcière des mangroves</strong><em>« Perchée dans les mangroves »</em><small>Rare</small></figcaption></figure>
-<figure><a href="/pages/structures/village_jungle.webp?v=36fdd0db" target="_blank" rel="noopener"><img src="/pages/structures/village_jungle.webp?v=36fdd0db" alt="Aperçu : Village de la jungle" width="876" height="744" loading="lazy"></a><figcaption><strong>Village de la jungle</strong><em>« Des maisons dans les lianes »</em><small>Très rare</small></figcaption></figure>
-<figure><a href="/pages/structures/village_birch.webp?v=c22e8648" target="_blank" rel="noopener"><img src="/pages/structures/village_birch.webp?v=c22e8648" alt="Aperçu : Village des bouleaux" width="1000" height="610" loading="lazy"></a><figcaption><strong>Village des bouleaux</strong><em>« Des maisons parmi les bouleaux »</em><small>Rare</small></figcaption></figure>
-<figure><a href="/pages/structures/village_swamp.webp?v=1a1b7e4f" target="_blank" rel="noopener"><img src="/pages/structures/village_swamp.webp?v=1a1b7e4f" alt="Aperçu : Village des marais" width="897" height="729" loading="lazy"></a><figcaption><strong>Village des marais</strong><em>« Des maisons sur l&#x27;eau trouble »</em><small>Très rare</small></figcaption></figure>
+<figure><a href="/pages/structures/mangrove_witch_hut.webp?v=ec6003a2" target="_blank" rel="noopener"><img src="/pages/structures/mangrove_witch_hut.webp?v=ec6003a2" alt="Aperçu : Cabane de sorcière des mangroves" width="942" height="906" loading="lazy"></a><figcaption><strong>Cabane de sorcière des mangroves</strong><em>« Perchée dans les mangroves »</em><span class="fc-contenu"><span title="Coffres"><img src="/boutiques/icones/chest.png" alt="Coffres :" width="20" height="20" loading="lazy">1</span><span title="Tonneaux"><img src="/boutiques/icones/barrel.png" alt="Tonneaux :" width="20" height="20" loading="lazy">1 à 5</span></span><small>Rare</small></figcaption></figure>
+<figure><a href="/pages/structures/village_jungle.webp?v=36fdd0db" target="_blank" rel="noopener"><img src="/pages/structures/village_jungle.webp?v=36fdd0db" alt="Aperçu : Village de la jungle" width="876" height="744" loading="lazy"></a><figcaption><strong>Village de la jungle</strong><em>« Des maisons dans les lianes »</em><span class="fc-contenu"><span title="Coffres"><img src="/boutiques/icones/chest.png" alt="Coffres :" width="20" height="20" loading="lazy">environ 11</span></span><small>Très rare</small></figcaption></figure>
+<figure><a href="/pages/structures/village_birch.webp?v=c22e8648" target="_blank" rel="noopener"><img src="/pages/structures/village_birch.webp?v=c22e8648" alt="Aperçu : Village des bouleaux" width="1000" height="610" loading="lazy"></a><figcaption><strong>Village des bouleaux</strong><em>« Des maisons parmi les bouleaux »</em><span class="fc-contenu"><span title="Coffres"><img src="/boutiques/icones/chest.png" alt="Coffres :" width="20" height="20" loading="lazy">2 à 13</span></span><small>Rare</small></figcaption></figure>
+<figure><a href="/pages/structures/village_swamp.webp?v=1a1b7e4f" target="_blank" rel="noopener"><img src="/pages/structures/village_swamp.webp?v=1a1b7e4f" alt="Aperçu : Village des marais" width="897" height="729" loading="lazy"></a><figcaption><strong>Village des marais</strong><em>« Des maisons sur l&#x27;eau trouble »</em><span class="fc-contenu"><span title="Coffres"><img src="/boutiques/icones/chest.png" alt="Coffres :" width="20" height="20" loading="lazy">5 à 8</span></span><small>Très rare</small></figcaption></figure>
 </div>
 
 ## Puits
 
 *« Un seau au bout d'une corde »* · Courante · 12 versions
+
+<span class="fc-contenu"><span title="Coffres"><img src="/boutiques/icones/chest.png" alt="Coffres :" width="20" height="20" loading="lazy">jusqu'à 3</span></span>
 
 <div class="fc-structures">
 <figure><a href="/pages/structures/well_birch.webp?v=6588646e" target="_blank" rel="noopener"><img src="/pages/structures/well_birch.webp?v=6588646e" alt="Aperçu : Bouleau" width="573" height="692" loading="lazy"></a><figcaption><strong>Bouleau</strong></figcaption></figure>
@@ -39,6 +51,8 @@ Des toits, des lanternes et parfois un bon repas.
 
 *« On y trinque entre voyageurs »* · Courante · 12 versions
 
+<span class="fc-contenu"><span title="Coffres"><img src="/boutiques/icones/chest.png" alt="Coffres :" width="20" height="20" loading="lazy">jusqu'à 6</span></span>
+
 <div class="fc-structures">
 <figure><a href="/pages/structures/tavern_acacia.webp?v=7dd552f7" target="_blank" rel="noopener"><img src="/pages/structures/tavern_acacia.webp?v=7dd552f7" alt="Aperçu : Acacia" width="1000" height="717" loading="lazy"></a><figcaption><strong>Acacia</strong></figcaption></figure>
 <figure><a href="/pages/structures/tavern_birch.webp?v=fdc99c1c" target="_blank" rel="noopener"><img src="/pages/structures/tavern_birch.webp?v=fdc99c1c" alt="Aperçu : Bouleau" width="1000" height="667" loading="lazy"></a><figcaption><strong>Bouleau</strong></figcaption></figure>
@@ -57,6 +71,8 @@ Des toits, des lanternes et parfois un bon repas.
 ## Tour de guet
 
 *« Elle surveille la forêt »* · Courante · 9 versions
+
+<span class="fc-contenu"><span title="Coffres"><img src="/boutiques/icones/chest.png" alt="Coffres :" width="20" height="20" loading="lazy">1</span></span>
 
 <div class="fc-structures">
 <figure><a href="/pages/structures/firewatch_tower_birch.webp?v=3eb21b10" target="_blank" rel="noopener"><img src="/pages/structures/firewatch_tower_birch.webp?v=3eb21b10" alt="Aperçu : Bouleau" width="699" height="926" loading="lazy"></a><figcaption><strong>Bouleau</strong></figcaption></figure>
