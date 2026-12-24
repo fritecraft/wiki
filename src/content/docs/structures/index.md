@@ -1,13 +1,13 @@
 ---
 title: "Les structures"
-description: "Aperçu des villages, donjons et ruines à découvrir dans le monde."
+description: "Aperçu des villages, donjons et ruines à découvrir dans le monde ressources."
 sidebar:
   order: 0
 ---
 
 <!-- Page générée par generators/gen_structures.py : ne pas modifier à la main. -->
 
-Bouquenia est parsemée de constructions anciennes, de villages et de repaires. Cette section en montre **117 aperçus**, pour vous donner envie de partir. À vous de les trouver : aucune coordonnée ici !
+Pour pimenter l'exploration, Fritecraft ajoute des **structures personnalisées** au **monde ressources** : villages, donjons, ruines et repaires, jusque dans le Nether et l'End. Cette section en montre **117 aperçus**, pour vous donner envie de partir. À vous de les trouver : aucune coordonnée ici !
 
 <div class="fc-structures">
 <figure><a href="/structures/villages/"><img src="/pages/structures/tavern_cherry.webp?v=c7627020" alt="" width="1000" height="736" loading="lazy"></a><figcaption><a href="/structures/villages/"><strong>Villages et lieux habités</strong></a><small>37 aperçus</small></figcaption></figure>
