@@ -40,7 +40,7 @@ SORTES = {
     'acacia': 'acacia', 'birch': 'bouleau', 'cherry': 'cerisier', 'dark_oak': 'chêne noir', 'desert': 'désert',
     'jungle': 'jungle', 'mangrove': 'palétuvier', 'oak': 'chêne', 'pale': 'jardin pâle', 'snowy': 'neige',
     'spruce': 'sapin', 'swamp': 'marais', 'dappled': 'forêt mouchetée', 'savanna': 'savane', 'taiga': 'taïga',
-    'forest': 'forêt', 'default': 'classique', 'crimson': 'forêt carmin', 'warped': 'forêt biscornue',
+    'forest': 'forêt', 'mesa': 'badlands', 'mountain': 'montagne', 'default': 'classique', 'crimson': 'forêt carmin', 'warped': 'forêt biscornue',
     'soul': 'vallée des âmes', 'fort': 'forteresse', 'cold': 'eaux froides', 'warm': 'eaux chaudes',
     'mangrove_witch_hut': 'palétuvier', 'dappled_witch_hut': 'forêt mouchetée', 'piglin_camp': 'petit',
     'piglin_camp_collony': 'grand', 'cave_chamber': 'petite', 'cave_chamber_colony': 'colonie',
@@ -164,6 +164,6 @@ Les nombres vont du **plus petit** au **plus grand** relevé dans le monde resso
 
 ## Crédits
 
-Les structures montrées ici viennent de [Dungeons and Taverns](https://modrinth.com/datapack/dungeons-and-taverns), créé par **Nova_Ember** et ses contributeurs. Les images ont été réalisées pour le wiki de Fritecraft.'''
+Les structures montrées ici viennent de [Dungeons and Taverns](https://modrinth.com/datapack/dungeons-and-taverns), créé par **Nova_Ember** et ses contributeurs, et de [Terralith](https://modrinth.com/datapack/terralith), créé par **Stardust Labs**. Les images ont été réalisées pour le wiki de Fritecraft.'''
 (OUT / 'index.md').write_text(page('Les structures', 'Aperçu des villages, donjons et ruines à découvrir dans le monde ressources.', 0, intro), encoding='utf-8')
 print(total, 'aperçus,', len(familles), 'familles', '(brouillon)' if BROUILLON else '(publié)')

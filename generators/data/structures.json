@@ -75,6 +75,82 @@
     ]
    },
    {
+    "id": "village_fortifie",
+    "nom": "Village fortifié",
+    "indice": "Des remparts autour des toits",
+    "nombre": 12,
+    "images": [
+     {
+      "nom": "terralith_fortified_village",
+      "largeur": 1000,
+      "hauteur": 689,
+      "nombre": 12,
+      "contenu": {
+       "exemplaires": 11,
+       "coffres": {
+        "min": 17,
+        "median": 50,
+        "moyenne": 47.4,
+        "max": 85,
+        "avec": 11
+       },
+       "tonneaux": {
+        "min": 1,
+        "median": 5,
+        "moyenne": 4.1,
+        "max": 9,
+        "avec": 11
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "village_fortifie_desert",
+    "nom": "Village fortifié du désert",
+    "indice": "Des remparts dans les dunes",
+    "nombre": 3,
+    "images": [
+     {
+      "nom": "terralith_fortified_desert_village",
+      "largeur": 1000,
+      "hauteur": 558,
+      "nombre": 3,
+      "contenu": {
+       "exemplaires": 2,
+       "coffres": {
+        "min": 21,
+        "median": 27.0,
+        "moyenne": 27,
+        "max": 33,
+        "avec": 2
+       },
+       "tonneaux": {
+        "min": 33,
+        "median": 35.5,
+        "moyenne": 35.5,
+        "max": 38,
+        "avec": 2
+       },
+       "coffres_vides": {
+        "min": 2,
+        "median": 2.0,
+        "moyenne": 2,
+        "max": 2,
+        "avec": 2
+       },
+       "spawners": {
+        "min": 0,
+        "median": 0.5,
+        "moyenne": 0.5,
+        "max": 1,
+        "avec": 1
+       }
+      }
+     }
+    ]
+   },
+   {
     "id": "taverne",
     "nom": "Taverne",
     "indice": "On y trinque entre voyageurs",
@@ -739,6 +815,54 @@
     ]
    },
    {
+    "id": "pavillon",
+    "nom": "Pavillon de la vallée",
+    "indice": "Un chalet au creux d'un val",
+    "nombre": 1,
+    "images": [
+     {
+      "nom": "terralith_valley_lodge",
+      "largeur": 911,
+      "hauteur": 878,
+      "nombre": 1,
+      "contenu": {
+       "exemplaires": 1,
+       "tonneaux": {
+        "min": 12,
+        "median": 12,
+        "moyenne": 12,
+        "max": 12,
+        "avec": 1
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "hutte_sorciere",
+    "nom": "Hutte de sorcière",
+    "indice": "Une marmite qui bouillonne",
+    "nombre": 4,
+    "images": [
+     {
+      "nom": "terralith_witch_hut",
+      "largeur": 826,
+      "hauteur": 963,
+      "nombre": 4,
+      "contenu": {
+       "exemplaires": 4,
+       "tonneaux": {
+        "min": 2,
+        "median": 2.0,
+        "moyenne": 2,
+        "max": 2,
+        "avec": 4
+       }
+      }
+     }
+    ]
+   },
+   {
     "id": "cabane_sorciere_mangrove",
     "nom": "Cabane de sorcière des mangroves",
     "indice": "Perchée dans les mangroves",
@@ -894,6 +1018,68 @@
         "max": 4,
         "avec": 12
        }
+      }
+     }
+    ]
+   },
+   {
+    "id": "decombres",
+    "nom": "Décombres",
+    "indice": "Un tas de pierres et de bois",
+    "nombre": 252,
+    "images": [
+     {
+      "nom": "terralith_rubble_desert",
+      "largeur": 943,
+      "hauteur": 705,
+      "nombre": 12,
+      "contenu": {
+       "exemplaires": 12
+      }
+     },
+     {
+      "nom": "terralith_rubble_forest",
+      "largeur": 882,
+      "hauteur": 728,
+      "nombre": 93,
+      "contenu": {
+       "exemplaires": 89
+      }
+     },
+     {
+      "nom": "terralith_rubble_jungle",
+      "largeur": 911,
+      "hauteur": 714,
+      "nombre": 45,
+      "contenu": {
+       "exemplaires": 45
+      }
+     },
+     {
+      "nom": "terralith_rubble_mesa",
+      "largeur": 943,
+      "hauteur": 683,
+      "nombre": 58,
+      "contenu": {
+       "exemplaires": 56
+      }
+     },
+     {
+      "nom": "terralith_rubble_mountain",
+      "largeur": 882,
+      "hauteur": 720,
+      "nombre": 3,
+      "contenu": {
+       "exemplaires": 3
+      }
+     },
+     {
+      "nom": "terralith_rubble_taiga",
+      "largeur": 882,
+      "hauteur": 720,
+      "nombre": 41,
+      "contenu": {
+       "exemplaires": 39
       }
      }
     ]
@@ -1362,6 +1548,99 @@
         "moyenne": 31,
         "max": 39,
         "avec": 3
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "tour_mage",
+    "nom": "Tour de mage",
+    "indice": "Un savant vit là-haut",
+    "nombre": 6,
+    "images": [
+     {
+      "nom": "terralith_mage_tower",
+      "largeur": 455,
+      "hauteur": 1000,
+      "nombre": 6,
+      "contenu": {
+       "exemplaires": 6,
+       "coffres": {
+        "min": 4,
+        "median": 4.0,
+        "moyenne": 4,
+        "max": 4,
+        "avec": 6
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "domaine_mage",
+    "nom": "Domaine du mage",
+    "indice": "Le savant s'est bien installé",
+    "nombre": 4,
+    "images": [
+     {
+      "nom": "terralith_mage_complex",
+      "largeur": 954,
+      "hauteur": 829,
+      "nombre": 4,
+      "contenu": {
+       "exemplaires": 4,
+       "coffres": {
+        "min": 4,
+        "median": 4.0,
+        "moyenne": 4,
+        "max": 4,
+        "avec": 4
+       },
+       "tonneaux": {
+        "min": 0,
+        "median": 0.0,
+        "moyenne": 0.5,
+        "max": 2,
+        "avec": 1
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "fleche",
+    "nom": "Flèche de pierre",
+    "indice": "Une aiguille vers le ciel",
+    "nombre": 2,
+    "images": [
+     {
+      "nom": "terralith_spire",
+      "largeur": 529,
+      "hauteur": 1000,
+      "nombre": 2,
+      "contenu": {
+       "exemplaires": 2,
+       "coffres": {
+        "min": 13,
+        "median": 13.0,
+        "moyenne": 13,
+        "max": 13,
+        "avec": 2
+       },
+       "tonneaux": {
+        "min": 13,
+        "median": 13.0,
+        "moyenne": 13,
+        "max": 13,
+        "avec": 2
+       },
+       "spawners": {
+        "min": 10,
+        "median": 10.0,
+        "moyenne": 10,
+        "max": 10,
+        "avec": 2
        }
       }
      }
@@ -1987,6 +2266,23 @@
   "nom": "Campements et avant-postes",
   "cases": [
    {
+    "id": "campement",
+    "nom": "Campement abandonné",
+    "indice": "Un feu éteint depuis longtemps",
+    "nombre": 54,
+    "images": [
+     {
+      "nom": "terralith_abandoned_camp_alpine_highlands",
+      "largeur": 1000,
+      "hauteur": 742,
+      "nombre": 1,
+      "contenu": {
+       "exemplaires": 0
+      }
+     }
+    ]
+   },
+   {
     "id": "campement_embourbes",
     "nom": "Campement des embourbés",
     "indice": "Des squelettes dans la vase",
@@ -2029,6 +2325,37 @@
         "moyenne": 1,
         "max": 1,
         "avec": 1
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "avant_poste_desert",
+    "nom": "Avant-poste du désert",
+    "indice": "Des gardes dans les dunes",
+    "nombre": 12,
+    "images": [
+     {
+      "nom": "terralith_desert_outpost",
+      "largeur": 1000,
+      "hauteur": 834,
+      "nombre": 12,
+      "contenu": {
+       "exemplaires": 12,
+       "coffres": {
+        "min": 6,
+        "median": 6.0,
+        "moyenne": 6,
+        "max": 6,
+        "avec": 12
+       },
+       "tonneaux": {
+        "min": 1,
+        "median": 1.0,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 12
        }
       }
      }
@@ -2505,6 +2832,30 @@
     ]
    },
    {
+    "id": "bunker",
+    "nom": "Bunker",
+    "indice": "Un abri très bien fermé",
+    "nombre": 31,
+    "images": [
+     {
+      "nom": "bunker",
+      "largeur": 539,
+      "hauteur": 544,
+      "nombre": 31,
+      "contenu": {
+       "exemplaires": 29,
+       "coffres": {
+        "min": 4,
+        "median": 21,
+        "moyenne": 24.1,
+        "max": 69,
+        "avec": 29
+       }
+      }
+     }
+    ]
+   },
+   {
     "id": "repaire_toxique",
     "nom": "Repaire toxique",
     "indice": "Ça sent le poison",
@@ -2575,6 +2926,133 @@
  {
   "nom": "Mines et souterrains",
   "cases": [
+   {
+    "id": "poste_minier",
+    "nom": "Poste minier souterrain",
+    "indice": "Des mineurs ont vécu là",
+    "nombre": 779,
+    "images": [
+     {
+      "nom": "terralith_underground_mining_outpost",
+      "largeur": 502,
+      "hauteur": 499,
+      "nombre": 779,
+      "contenu": {
+       "exemplaires": 725,
+       "tonneaux": {
+        "min": 0,
+        "median": 3,
+        "moyenne": 3.0,
+        "max": 3,
+        "avec": 724
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "raffinerie",
+    "nom": "Ancienne raffinerie",
+    "indice": "Des fourneaux sous la roche",
+    "nombre": 529,
+    "images": [
+     {
+      "nom": "terralith_underground_old_refinery",
+      "largeur": 666,
+      "hauteur": 749,
+      "nombre": 529,
+      "contenu": {
+       "exemplaires": 494,
+       "tonneaux": {
+        "min": 0,
+        "median": 8.0,
+        "moyenne": 7.9,
+        "max": 8,
+        "avec": 493
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "tour_engloutie",
+    "nom": "Tour engloutie",
+    "indice": "Une tour sous la roche",
+    "nombre": 154,
+    "images": [
+     {
+      "nom": "terralith_underground_sunken_tower",
+      "largeur": 536,
+      "hauteur": 662,
+      "nombre": 154,
+      "contenu": {
+       "exemplaires": 141,
+       "tonneaux": {
+        "min": 0,
+        "median": 2,
+        "moyenne": 2.0,
+        "max": 2,
+        "avec": 140
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "cabane_enfouie",
+    "nom": "Cabane enfouie",
+    "indice": "Une cabane sous la terre",
+    "nombre": 245,
+    "images": [
+     {
+      "nom": "terralith_underground_oak_cabin",
+      "largeur": 474,
+      "hauteur": 427,
+      "nombre": 245,
+      "contenu": {
+       "exemplaires": 230,
+       "coffres": {
+        "min": 0,
+        "median": 1.0,
+        "moyenne": 1.0,
+        "max": 1,
+        "avec": 228
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "ruche_geante",
+    "nom": "Ruche géante",
+    "indice": "Ça bourdonne sous terre",
+    "nombre": 84,
+    "images": [
+     {
+      "nom": "terralith_underground_giant_bee_hive",
+      "largeur": 587,
+      "hauteur": 547,
+      "nombre": 84,
+      "contenu": {
+       "exemplaires": 75,
+       "tonneaux": {
+        "min": 0,
+        "median": 1,
+        "moyenne": 1.0,
+        "max": 1,
+        "avec": 74
+       },
+       "tombes": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.0,
+        "max": 1,
+        "avec": 1
+       }
+      }
+     }
+    ]
+   },
    {
     "id": "salle_souterraine",
     "nom": "Salle souterraine",
