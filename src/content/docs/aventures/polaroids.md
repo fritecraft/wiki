@@ -17,6 +17,7 @@ Des **photos des neuf divinités** circulent dans Bouquenia. Elles sont **rares*
 | **Quêtes de la semaine**, les huit accomplies | une **enveloppe** |
 | **Secrets** découverts | une **enveloppe** par secret |
 | **Marchand de photos** | une **enveloppe** contre des émeraudes ou contre des polaroïds |
+| **Exploits** et **dorure** | un polaroïd **légendaire** (voir plus bas) |
 
 La **chance** (potion de chance, par exemple) aide à en trouver davantage. Vous tomberez aussi sur des photos que vous avez déjà : échangez-les, ou rapportez-les au marchand.
 
@@ -38,11 +39,34 @@ Faites un clic droit sur le marchand. Deux choix s'offrent à vous :
 ## Les versions spéciales
 
 <figure class="fc-vignette">
-<img src="/pages/polaroids/versions.webp?v=e38a0c42" alt="Le même polaroïd en version normale, abîmée et à bord noir" width="1248" height="424" loading="lazy">
-<figcaption>La version normale (Épique), abîmée (Exotique) et à bord noir (Anormal)</figcaption>
+<img src="/pages/polaroids/versions.webp?v=058a8f6e" alt="Le même polaroïd en version normale, abîmée, à bord noir et légendaire" width="1680" height="424" loading="lazy">
+<figcaption>Normale (Épique), abîmée (Exotique), à bord noir (Anormal) et légendaire (Légendaire)</figcaption>
 </figure>
 
-Certaines photos existent en version **abîmée** ou à **bord noir**, cette dernière étant la plus rare. Les trois versions d'un polaroïd remplissent **la même place** dans l'album : à vous de choisir celle que vous exposez. Pour en changer, retirez d'abord la photo collée.
+Chaque polaroïd existe en **quatre versions**. Elles remplissent **la même place** dans l'album : à vous de choisir celle que vous exposez. Pour en changer, retirez d'abord la photo collée.
+
+## Les polaroïds légendaires
+
+Les photos à **bord doré** ne se trouvent ni dans les coffres ni dans les enveloppes : **elles se méritent**. Comme les autres, elles peuvent ensuite s'échanger.
+
+| Exploit | Récompense |
+| --- | --- |
+| Obtenir **tous les succès** d'une divinité | **3** polaroïds légendaires de cette divinité |
+| Finir **premier du mois** pour une divinité, dans sa collection à paliers (voir [les collections](/plugins/fritequests/)) | **1** polaroïd légendaire de cette divinité |
+| Accomplir les huit quêtes de la semaine **quatre semaines de suite** | **1** polaroïd légendaire au hasard |
+
+Pour Hollowgirl, le classement du mois additionne ses trois collections. Le serveur est prévenu des grands exploits. Si votre inventaire est plein ou si vous êtes absent, la photo vous est remise plus tard.
+
+### La dorure
+
+<img src="/pages/polaroids/modele-dorure.webp?v=2679dc94" alt="Le Modèle de dorure, une tablette sombre gravée d'or" width="64" height="64" style="float: right; margin-left: 1rem;">
+
+Il existe une autre voie : **dorer** vous-même une photo à bord noir, à la manière d'une amélioration en netherite.
+
+1. À l'établi, fabriquez un **Modèle de dorure** : une **étoile du Nether**, un **modèle d'amélioration en netherite**, un **éclat d'écho** et un **totem d'immortalité**.
+2. À la **table de forgeron**, placez le modèle et un polaroïd **à bord noir**. Vous obtenez la même photo en version légendaire.
+
+Le modèle et la photo à bord noir sont consommés.
 
 ## Les collections
 
@@ -57,6 +81,10 @@ Chaque collection réunit **neuf photos**, une par divinité, sur sa propre page
 | 5 | **Voyage dans l'End** | îles flottantes et souvenirs au bord du vide |
 | 6 | **Soirée Pyjama** | coussins, lanternes et fous rires |
 | 7 | **Messe Noire** | capuches, cierges et instruments |
+| 8 | **Journée Spa** | peignoirs, vapeur et bassins |
+| 9 | **Cuisine** | tabliers, fourneaux et spécialités de chacune |
+| 10 | **Le camp** | tente et feu de camp sous les étoiles |
+| 11 | **La foire de Bouquenia** | grande roue, stands et barbe à papa |
 
 ## L'album
 
@@ -124,4 +152,28 @@ Les neuf photos des nouvelles collections. Cliquez sur une planche pour l'agrand
 
 <figure class="fc-vignette">
 <a href="/pages/polaroids/planche-messe.webp?v=71788aaa" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-messe.webp?v=71788aaa" alt="Les neuf polaroïds de la collection Messe Noire, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Journée Spa
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-spa.webp?v=a81751df" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-spa.webp?v=a81751df" alt="Les neuf polaroïds de la collection Journée Spa, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Cuisine
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-cuisine.webp?v=214d35d4" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-cuisine.webp?v=214d35d4" alt="Les neuf polaroïds de la collection Cuisine, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Le camp
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-camp.webp?v=84eb80c3" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-camp.webp?v=84eb80c3" alt="Les neuf polaroïds de la collection Le camp, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### La foire de Bouquenia
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-foire.webp?v=9a9fddee" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-foire.webp?v=9a9fddee" alt="Les neuf polaroïds de la collection La foire de Bouquenia, un par divinité" width="1500" height="1500" loading="lazy"></a>
 </figure>
