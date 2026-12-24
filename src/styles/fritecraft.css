@@ -92,6 +92,7 @@ header.header {
 .top-level > li:has(> details a[href^='/rangs/']) { --fc-ico: url('/theme/menu/rangs.png'); }
 .top-level > li:has(> details a[href^='/talents/']) { --fc-ico: url('/theme/menu/talents.png'); }
 .top-level > li:has(> details a[href^='/aventures/']) { --fc-ico: url('/theme/menu/aventures.png'); }
+.top-level > li:has(> details a[href^='/structures/']) { --fc-ico: url('/theme/menu/structures.png'); }
 .top-level > li:has(> details a[href^='/lore/']) { --fc-ico: url('/theme/menu/lore.png'); }
 .top-level > li:has(> details a[href^='/adorations/']) { --fc-ico: url('/theme/menu/adorations.png'); }
 .top-level > li:has(> details a[href^='/tutoriels/']) { --fc-ico: url('/theme/menu/tutoriels.png'); }
@@ -451,3 +452,35 @@ starlight-theme-select label {
 	image-rendering: pixelated;
 }
 .sl-markdown-content .fc-illustration figcaption { margin-top: 0.4rem; color: var(--sl-color-gray-3); font-size: var(--sl-text-sm); font-style: italic; }
+
+/* ---------- Section Structures (generators/gen_structures.py) : images à fond transparent ---------- */
+.fc-structures {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr));
+	gap: 0.9rem;
+	margin-block: 1.25rem;
+}
+.sl-markdown-content .fc-structures figure {
+	display: flex;
+	flex-direction: column;
+	margin: 0;
+	padding: 0.6rem;
+	border: 1px solid var(--fc-bord);
+	border-radius: 2px;
+	background: var(--sl-color-bg-nav);
+	transition: border-color 0.15s;
+}
+.sl-markdown-content .fc-structures figure:hover { border-color: var(--sl-color-accent); }
+.sl-markdown-content .fc-structures img { display: block; width: 100%; height: 12rem; object-fit: contain; margin: 0; }
+.sl-markdown-content .fc-structures figcaption {
+	display: flex;
+	flex-direction: column;
+	gap: 0.15rem;
+	margin-top: 0.5rem;
+	text-align: center;
+	font-size: var(--sl-text-sm);
+	line-height: 1.35;
+}
+/* Lueur derrière l'image : les structures sombres (Nether) restent lisibles sur le thème sombre */
+:root:not([data-theme='light']) .fc-structures a:has(img) { background: radial-gradient(closest-side, rgba(255, 214, 150, 0.34), rgba(255, 214, 150, 0.1) 65%, transparent); }
+.sl-markdown-content .fc-structures small { opacity: 0.75; }

@@ -1,0 +1,1330 @@
+[
+ {
+  "nom": "Villages et lieux habités",
+  "cases": [
+   {
+    "id": "village_bouleaux",
+    "nom": "Village des bouleaux",
+    "indice": "Des maisons parmi les bouleaux",
+    "nombre": 5,
+    "images": [
+     {
+      "nom": "village_birch",
+      "largeur": 1000,
+      "hauteur": 610,
+      "nombre": 5
+     }
+    ]
+   },
+   {
+    "id": "village_jungle",
+    "nom": "Village de la jungle",
+    "indice": "Des maisons dans les lianes",
+    "nombre": 1,
+    "images": [
+     {
+      "nom": "village_jungle",
+      "largeur": 876,
+      "hauteur": 744,
+      "nombre": 1
+     }
+    ]
+   },
+   {
+    "id": "village_marais",
+    "nom": "Village des marais",
+    "indice": "Des maisons sur l'eau trouble",
+    "nombre": 2,
+    "images": [
+     {
+      "nom": "village_swamp",
+      "largeur": 897,
+      "hauteur": 729,
+      "nombre": 2
+     }
+    ]
+   },
+   {
+    "id": "taverne",
+    "nom": "Taverne",
+    "indice": "On y trinque entre voyageurs",
+    "nombre": 125,
+    "images": [
+     {
+      "nom": "tavern_acacia",
+      "largeur": 1000,
+      "hauteur": 717,
+      "nombre": 27
+     },
+     {
+      "nom": "tavern_birch",
+      "largeur": 1000,
+      "hauteur": 667,
+      "nombre": 6
+     },
+     {
+      "nom": "tavern_cherry",
+      "largeur": 1000,
+      "hauteur": 736,
+      "nombre": 2
+     },
+     {
+      "nom": "tavern_dark_oak",
+      "largeur": 957,
+      "hauteur": 924,
+      "nombre": 13
+     },
+     {
+      "nom": "tavern_desert",
+      "largeur": 1000,
+      "hauteur": 919,
+      "nombre": 6
+     },
+     {
+      "nom": "tavern_jungle",
+      "largeur": 1000,
+      "hauteur": 735,
+      "nombre": 19
+     },
+     {
+      "nom": "tavern_mangrove",
+      "largeur": 1000,
+      "hauteur": 565,
+      "nombre": 2
+     },
+     {
+      "nom": "tavern_oak",
+      "largeur": 1000,
+      "hauteur": 789,
+      "nombre": 32
+     },
+     {
+      "nom": "tavern_pale",
+      "largeur": 962,
+      "hauteur": 889,
+      "nombre": 1
+     },
+     {
+      "nom": "tavern_snowy",
+      "largeur": 1000,
+      "hauteur": 902,
+      "nombre": 1
+     },
+     {
+      "nom": "tavern_spruce",
+      "largeur": 1000,
+      "hauteur": 829,
+      "nombre": 12
+     },
+     {
+      "nom": "tavern_swamp",
+      "largeur": 1000,
+      "hauteur": 558,
+      "nombre": 4
+     }
+    ]
+   },
+   {
+    "id": "puits",
+    "nom": "Puits",
+    "indice": "Un seau au bout d'une corde",
+    "nombre": 188,
+    "images": [
+     {
+      "nom": "well_birch",
+      "largeur": 573,
+      "hauteur": 692,
+      "nombre": 15
+     },
+     {
+      "nom": "well_cherry",
+      "largeur": 795,
+      "hauteur": 642,
+      "nombre": 3
+     },
+     {
+      "nom": "well_dark_oak",
+      "largeur": 901,
+      "hauteur": 523,
+      "nombre": 16
+     },
+     {
+      "nom": "well_desert",
+      "largeur": 823,
+      "hauteur": 610,
+      "nombre": 8
+     },
+     {
+      "nom": "well_jungle",
+      "largeur": 861,
+      "hauteur": 559,
+      "nombre": 31
+     },
+     {
+      "nom": "well_mangrove",
+      "largeur": 795,
+      "hauteur": 610,
+      "nombre": 1
+     },
+     {
+      "nom": "well_oak",
+      "largeur": 823,
+      "hauteur": 607,
+      "nombre": 42
+     },
+     {
+      "nom": "well_pale",
+      "largeur": 823,
+      "hauteur": 622,
+      "nombre": 1
+     },
+     {
+      "nom": "well_snowy",
+      "largeur": 769,
+      "hauteur": 620,
+      "nombre": 2
+     },
+     {
+      "nom": "well_spruce",
+      "largeur": 795,
+      "hauteur": 644,
+      "nombre": 18
+     },
+     {
+      "nom": "well_swamp",
+      "largeur": 847,
+      "hauteur": 553,
+      "nombre": 6
+     },
+     {
+      "nom": "well_savanna",
+      "largeur": 823,
+      "hauteur": 630,
+      "nombre": 45
+     }
+    ]
+   },
+   {
+    "id": "tour_de_guet",
+    "nom": "Tour de guet",
+    "indice": "Elle surveille la forêt",
+    "nombre": 79,
+    "images": [
+     {
+      "nom": "firewatch_tower_birch",
+      "largeur": 699,
+      "hauteur": 926,
+      "nombre": 4
+     },
+     {
+      "nom": "firewatch_tower_cherry",
+      "largeur": 694,
+      "hauteur": 969,
+      "nombre": 2
+     },
+     {
+      "nom": "firewatch_tower_dark_oak",
+      "largeur": 690,
+      "hauteur": 931,
+      "nombre": 7
+     },
+     {
+      "nom": "firewatch_tower_jungle",
+      "largeur": 744,
+      "hauteur": 931,
+      "nombre": 11
+     },
+     {
+      "nom": "firewatch_tower_mangrove",
+      "largeur": 547,
+      "hauteur": 1000,
+      "nombre": 2
+     },
+     {
+      "nom": "firewatch_tower_pale",
+      "largeur": 681,
+      "hauteur": 936,
+      "nombre": 1
+     },
+     {
+      "nom": "firewatch_tower_savanna",
+      "largeur": 729,
+      "hauteur": 917,
+      "nombre": 28
+     },
+     {
+      "nom": "firewatch_tower_taiga",
+      "largeur": 711,
+      "hauteur": 954,
+      "nombre": 17
+     },
+     {
+      "nom": "firewatch_tower_forest",
+      "largeur": 694,
+      "hauteur": 946,
+      "nombre": 7
+     }
+    ]
+   },
+   {
+    "id": "cabane_sorciere_mangrove",
+    "nom": "Cabane de sorcière des mangroves",
+    "indice": "Perchée dans les mangroves",
+    "nombre": 4,
+    "images": [
+     {
+      "nom": "mangrove_witch_hut",
+      "largeur": 942,
+      "hauteur": 906,
+      "nombre": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nom": "Temples et ruines",
+  "cases": [
+   {
+    "id": "ruines_sauvages",
+    "nom": "Ruines sauvages",
+    "indice": "Des murs mangés par l'herbe",
+    "nombre": 68,
+    "images": [
+     {
+      "nom": "wild_ruin",
+      "largeur": 935,
+      "hauteur": 783,
+      "nombre": 68
+     }
+    ]
+   },
+   {
+    "id": "ruines_desert",
+    "nom": "Ruines du désert",
+    "indice": "Des pierres sous le sable",
+    "nombre": 1,
+    "images": [
+     {
+      "nom": "desert_ruins",
+      "largeur": 1000,
+      "hauteur": 563,
+      "nombre": 1
+     }
+    ]
+   },
+   {
+    "id": "ruines_jungle",
+    "nom": "Ruines de la jungle",
+    "indice": "Une ruine que la jungle avale",
+    "nombre": 5,
+    "images": [
+     {
+      "nom": "jungle_ruins",
+      "largeur": 1000,
+      "hauteur": 630,
+      "nombre": 5
+     }
+    ]
+   },
+   {
+    "id": "ville_ruine",
+    "nom": "Ville en ruine",
+    "indice": "Une cité tombée en poussière",
+    "nombre": 39,
+    "images": [
+     {
+      "nom": "ruin_town",
+      "largeur": 1000,
+      "hauteur": 651,
+      "nombre": 39
+     }
+    ]
+   },
+   {
+    "id": "sanctuaire_1",
+    "nom": "Sanctuaire I",
+    "indice": "Une épreuve pour débuter",
+    "nombre": 15,
+    "images": [
+     {
+      "nom": "shrine_biome_tier_1",
+      "largeur": 599,
+      "hauteur": 1000,
+      "nombre": 9
+     },
+     {
+      "nom": "shrine_combat_tier_1",
+      "largeur": 390,
+      "hauteur": 1000,
+      "nombre": 6
+     }
+    ]
+   },
+   {
+    "id": "sanctuaire_2",
+    "nom": "Sanctuaire II",
+    "indice": "Une épreuve un peu plus rude",
+    "nombre": 13,
+    "images": [
+     {
+      "nom": "shrine_biome_tier_2",
+      "largeur": 634,
+      "hauteur": 1000,
+      "nombre": 5
+     },
+     {
+      "nom": "shrine_combat_tier_2",
+      "largeur": 977,
+      "hauteur": 1000,
+      "nombre": 8
+     }
+    ]
+   },
+   {
+    "id": "sanctuaire_3",
+    "nom": "Sanctuaire III",
+    "indice": "Une épreuve pour les braves",
+    "nombre": 22,
+    "images": [
+     {
+      "nom": "shrine_biome_tier_3",
+      "largeur": 510,
+      "hauteur": 1000,
+      "nombre": 9
+     },
+     {
+      "nom": "shrine_combat_tier_3",
+      "largeur": 784,
+      "hauteur": 912,
+      "nombre": 13
+     }
+    ]
+   },
+   {
+    "id": "sanctuaire_4",
+    "nom": "Sanctuaire IV",
+    "indice": "Une épreuve pour les forts",
+    "nombre": 18,
+    "images": [
+     {
+      "nom": "shrine_biome_tier_4",
+      "largeur": 907,
+      "hauteur": 1000,
+      "nombre": 13
+     },
+     {
+      "nom": "shrine_combat_tier_4",
+      "largeur": 690,
+      "hauteur": 748,
+      "nombre": 5
+     }
+    ]
+   },
+   {
+    "id": "sanctuaire_5",
+    "nom": "Sanctuaire V",
+    "indice": "Une épreuve pour les héros",
+    "nombre": 14,
+    "images": [
+     {
+      "nom": "shrine_biome_tier_5",
+      "largeur": 740,
+      "hauteur": 1000,
+      "nombre": 6
+     },
+     {
+      "nom": "shrine_combat_tier_5",
+      "largeur": 538,
+      "hauteur": 1000,
+      "nombre": 8
+     }
+    ]
+   },
+   {
+    "id": "sanctuaire_6",
+    "nom": "Sanctuaire VI",
+    "indice": "L'épreuve ultime",
+    "nombre": 3,
+    "images": [
+     {
+      "nom": "shrine_combat_tier_6",
+      "largeur": 931,
+      "hauteur": 758,
+      "nombre": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nom": "Vestiges",
+  "cases": [
+   {
+    "id": "ruine_enfouie",
+    "nom": "Ruine enfouie",
+    "indice": "Une ruine sous un tertre",
+    "nombre": 1,
+    "images": [
+     {
+      "nom": "remnant_big_remnant",
+      "largeur": 1000,
+      "hauteur": 702,
+      "nombre": 1
+     }
+    ]
+   },
+   {
+    "id": "fondations",
+    "nom": "Fondations en ruine",
+    "indice": "Des murs au ras du sol",
+    "nombre": 4,
+    "images": [
+     {
+      "nom": "remnant_big_remnant_2",
+      "largeur": 1000,
+      "hauteur": 626,
+      "nombre": 4
+     }
+    ]
+   },
+   {
+    "id": "haute_ruine",
+    "nom": "Haute ruine",
+    "indice": "Des murs encore debout",
+    "nombre": 1,
+    "images": [
+     {
+      "nom": "remnant_big_remnant_3",
+      "largeur": 1000,
+      "hauteur": 914,
+      "nombre": 1
+     }
+    ]
+   },
+   {
+    "id": "petite_ruine",
+    "nom": "Petite ruine",
+    "indice": "Quelques pierres et un vase",
+    "nombre": 5,
+    "images": [
+     {
+      "nom": "remnant_medium_remnant",
+      "largeur": 1000,
+      "hauteur": 771,
+      "nombre": 5
+     }
+    ]
+   },
+   {
+    "id": "muret",
+    "nom": "Muret en ruine",
+    "indice": "Un vieux mur couvert de mousse",
+    "nombre": 4,
+    "images": [
+     {
+      "nom": "remnant_medium_remnant_2",
+      "largeur": 1000,
+      "hauteur": 709,
+      "nombre": 4
+     }
+    ]
+   },
+   {
+    "id": "pont_ruine",
+    "nom": "Pont en ruine",
+    "indice": "Un pont qui ne mène nulle part",
+    "nombre": 7,
+    "images": [
+     {
+      "nom": "remnant_bridge_remnant",
+      "largeur": 1000,
+      "hauteur": 760,
+      "nombre": 7
+     }
+    ]
+   },
+   {
+    "id": "tente",
+    "nom": "Tente abandonnée",
+    "indice": "Une tente et des sacs oubliés",
+    "nombre": 5,
+    "images": [
+     {
+      "nom": "remnant_bundle_tent",
+      "largeur": 926,
+      "hauteur": 729,
+      "nombre": 5
+     }
+    ]
+   },
+   {
+    "id": "village_abandonne",
+    "nom": "Village abandonné",
+    "indice": "Ses habitants sont partis",
+    "nombre": 6,
+    "images": [
+     {
+      "nom": "remnant_classic_village",
+      "largeur": 982,
+      "hauteur": 679,
+      "nombre": 6
+     }
+    ]
+   },
+   {
+    "id": "ferme_creepers",
+    "nom": "Ferme des creepers",
+    "indice": "Une ferme qui a mal tourné",
+    "nombre": 1,
+    "images": [
+     {
+      "nom": "remnant_creeper_homestead",
+      "largeur": 610,
+      "hauteur": 788,
+      "nombre": 1
+     }
+    ]
+   },
+   {
+    "id": "sentinelle",
+    "nom": "Sentinelle solitaire",
+    "indice": "Une statue qui monte la garde",
+    "nombre": 5,
+    "images": [
+     {
+      "nom": "remnant_lone_shrine_sentinel",
+      "largeur": 947,
+      "hauteur": 733,
+      "nombre": 5
+     }
+    ]
+   },
+   {
+    "id": "cabane_mineur",
+    "nom": "Cabane de mineur",
+    "indice": "Des outils et du charbon",
+    "nombre": 37,
+    "images": [
+     {
+      "nom": "remnant_miner_hut",
+      "largeur": 1000,
+      "hauteur": 678,
+      "nombre": 37
+     }
+    ]
+   },
+   {
+    "id": "ferme_ruine",
+    "nom": "Ferme en ruine",
+    "indice": "Des champs retournés à l'herbe",
+    "nombre": 2,
+    "images": [
+     {
+      "nom": "remnant_ruin_farmer",
+      "largeur": 888,
+      "hauteur": 944,
+      "nombre": 2
+     }
+    ]
+   },
+   {
+    "id": "ecole",
+    "nom": "École abandonnée",
+    "indice": "Une classe sans élèves",
+    "nombre": 6,
+    "images": [
+     {
+      "nom": "remnant_school_remnant",
+      "largeur": 1000,
+      "hauteur": 804,
+      "nombre": 6
+     }
+    ]
+   },
+   {
+    "id": "chateau_taiga",
+    "nom": "Château de la taïga",
+    "indice": "Un château parmi les sapins",
+    "nombre": 3,
+    "images": [
+     {
+      "nom": "remnant_taiga_castle",
+      "largeur": 1000,
+      "hauteur": 757,
+      "nombre": 3
+     }
+    ]
+   },
+   {
+    "id": "taverne_ruine",
+    "nom": "Taverne en ruine",
+    "indice": "Le dernier verre est servi",
+    "nombre": 1,
+    "images": [
+     {
+      "nom": "remnant_tavern_classic",
+      "largeur": 961,
+      "hauteur": 951,
+      "nombre": 1
+     }
+    ]
+   },
+   {
+    "id": "source",
+    "nom": "Source de jouvence",
+    "indice": "Une eau qui rajeunit",
+    "nombre": 5,
+    "images": [
+     {
+      "nom": "remnant_youth_spring",
+      "largeur": 1000,
+      "hauteur": 595,
+      "nombre": 5
+     }
+    ]
+   },
+   {
+    "id": "ranch",
+    "nom": "Ranch des chevaux zombies",
+    "indice": "Des chevaux qui ne meurent pas",
+    "nombre": 1,
+    "images": [
+     {
+      "nom": "remnant_zombie_horse_ranch",
+      "largeur": 1000,
+      "hauteur": 833,
+      "nombre": 1
+     }
+    ]
+   },
+   {
+    "id": "cimetiere",
+    "nom": "Cimetière",
+    "indice": "Des tombes sans nom",
+    "nombre": 1,
+    "images": [
+     {
+      "nom": "remnant_graveyard",
+      "largeur": 1000,
+      "hauteur": 789,
+      "nombre": 1
+     }
+    ]
+   },
+   {
+    "id": "cimetiere_bouleaux",
+    "nom": "Cimetière des bouleaux",
+    "indice": "Des tombes sous les bouleaux",
+    "nombre": 1,
+    "images": [
+     {
+      "nom": "remnant_birch_graveyard",
+      "largeur": 994,
+      "hauteur": 1000,
+      "nombre": 1
+     }
+    ]
+   },
+   {
+    "id": "charnier",
+    "nom": "Charnier de la sentinelle",
+    "indice": "La sentinelle veille les morts",
+    "nombre": 10,
+    "images": [
+     {
+      "nom": "remnant_shrine_sentinel_mass_grave",
+      "largeur": 1000,
+      "hauteur": 706,
+      "nombre": 10
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nom": "Illageois",
+  "cases": [
+   {
+    "id": "campement_illageois",
+    "nom": "Campement illageois",
+    "indice": "Des tentes et des haches",
+    "nombre": 108,
+    "images": [
+     {
+      "nom": "illager_camp",
+      "largeur": 1000,
+      "hauteur": 615,
+      "nombre": 108
+     }
+    ]
+   },
+   {
+    "id": "caserne_illageoise",
+    "nom": "Caserne illageoise",
+    "indice": "Des soldats à l'entraînement",
+    "nombre": 3,
+    "images": [
+     {
+      "nom": "illager_barracks",
+      "largeur": 1000,
+      "hauteur": 755,
+      "nombre": 3
+     }
+    ]
+   },
+   {
+    "id": "cabane_illageoise",
+    "nom": "Cabane illageoise",
+    "indice": "Ils guettent depuis les arbres",
+    "nombre": 32,
+    "images": [
+     {
+      "nom": "illager_treehouse",
+      "largeur": 867,
+      "hauteur": 838,
+      "nombre": 32
+     }
+    ]
+   },
+   {
+    "id": "planque",
+    "nom": "Planque illageoise",
+    "indice": "Une grotte bien gardée",
+    "nombre": 14,
+    "images": [
+     {
+      "nom": "illager_hideout",
+      "largeur": 1000,
+      "hauteur": 522,
+      "nombre": 14
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nom": "Campements et avant-postes",
+  "cases": [
+   {
+    "id": "campement_embourbes",
+    "nom": "Campement des embourbés",
+    "indice": "Des squelettes dans la vase",
+    "nombre": 3,
+    "images": [
+     {
+      "nom": "bogged_camp",
+      "largeur": 917,
+      "hauteur": 698,
+      "nombre": 3
+     }
+    ]
+   },
+   {
+    "id": "campement_desseche",
+    "nom": "Campement desséché",
+    "indice": "Au soleil du désert",
+    "nombre": 1,
+    "images": [
+     {
+      "nom": "parched_camp",
+      "largeur": 1000,
+      "hauteur": 855,
+      "nombre": 1
+     }
+    ]
+   },
+   {
+    "id": "avant_poste_minier",
+    "nom": "Avant-poste minier",
+    "indice": "Des mineurs dans les badlands",
+    "nombre": 4,
+    "images": [
+     {
+      "nom": "badlands_miner_outpost",
+      "largeur": 1000,
+      "hauteur": 342,
+      "nombre": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nom": "Donjons et repaires",
+  "cases": [
+   {
+    "id": "donjon_surface",
+    "nom": "Donjon de surface",
+    "indice": "Un donjon à ciel ouvert",
+    "nombre": 8,
+    "images": [
+     {
+      "nom": "surface_dungeon_default",
+      "largeur": 956,
+      "hauteur": 754,
+      "nombre": 7
+     },
+     {
+      "nom": "surface_dungeon_desert",
+      "largeur": 884,
+      "hauteur": 709,
+      "nombre": 1
+     }
+    ]
+   },
+   {
+    "id": "donjon_epreuve_surface",
+    "nom": "Donjon d'épreuve de surface",
+    "indice": "Des épreuves au grand jour",
+    "nombre": 61,
+    "images": [
+     {
+      "nom": "surface_trial_dungeon_default",
+      "largeur": 986,
+      "hauteur": 814,
+      "nombre": 56
+     },
+     {
+      "nom": "surface_trial_dungeon_desert",
+      "largeur": 1000,
+      "hauteur": 819,
+      "nombre": 5
+     }
+    ]
+   },
+   {
+    "id": "donjon_epreuve",
+    "nom": "Donjon d'épreuve",
+    "indice": "Des épreuves sous la terre",
+    "nombre": 227,
+    "images": [
+     {
+      "nom": "trial_dungeon",
+      "largeur": 793,
+      "hauteur": 664,
+      "nombre": 227
+     }
+    ]
+   },
+   {
+    "id": "crypte",
+    "nom": "Crypte des morts-vivants",
+    "indice": "Les morts n'y dorment pas",
+    "nombre": 88,
+    "images": [
+     {
+      "nom": "undead_crypt",
+      "largeur": 830,
+      "hauteur": 492,
+      "nombre": 88
+     }
+    ]
+   },
+   {
+    "id": "petite_crypte",
+    "nom": "Petite crypte des morts-vivants",
+    "indice": "Un caveau où rôdent les morts",
+    "nombre": 19,
+    "images": [
+     {
+      "nom": "small_undead_crypt",
+      "largeur": 894,
+      "hauteur": 791,
+      "nombre": 19
+     }
+    ]
+   },
+   {
+    "id": "crypte_rampante",
+    "nom": "Crypte rampante",
+    "indice": "Quelque chose y rampe",
+    "nombre": 7,
+    "images": [
+     {
+      "nom": "creeping_crypt",
+      "largeur": 872,
+      "hauteur": 784,
+      "nombre": 7
+     }
+    ]
+   },
+   {
+    "id": "petite_crypte_rampante",
+    "nom": "Petite crypte rampante",
+    "indice": "Un caveau qui grouille",
+    "nombre": 15,
+    "images": [
+     {
+      "nom": "small_creeping_crypt",
+      "largeur": 838,
+      "hauteur": 610,
+      "nombre": 15
+     }
+    ]
+   },
+   {
+    "id": "catacombes",
+    "nom": "Catacombes",
+    "indice": "Des os sous la terre",
+    "nombre": 50,
+    "images": [
+     {
+      "nom": "catacomb",
+      "largeur": 773,
+      "hauteur": 510,
+      "nombre": 50
+     }
+    ]
+   },
+   {
+    "id": "repaire_toxique",
+    "nom": "Repaire toxique",
+    "indice": "Ça sent le poison",
+    "nombre": 3,
+    "images": [
+     {
+      "nom": "toxic_lair",
+      "largeur": 1000,
+      "hauteur": 787,
+      "nombre": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nom": "Mines et souterrains",
+  "cases": [
+   {
+    "id": "salle_souterraine",
+    "nom": "Salle souterraine",
+    "indice": "Une grande salle creusée",
+    "nombre": 315,
+    "images": [
+     {
+      "nom": "cave_chamber",
+      "largeur": 542,
+      "hauteur": 482,
+      "nombre": 231
+     },
+     {
+      "nom": "cave_chamber_colony",
+      "largeur": 721,
+      "hauteur": 842,
+      "nombre": 84
+     }
+    ]
+   },
+   {
+    "id": "ruines_cavernes",
+    "nom": "Ruines des cavernes",
+    "indice": "Des ruines au fond des grottes",
+    "nombre": 80,
+    "images": [
+     {
+      "nom": "cave_chamber_archeology_ruins",
+      "largeur": 995,
+      "hauteur": 490,
+      "nombre": 80
+     }
+    ]
+   },
+   {
+    "id": "donjon_cavernes",
+    "nom": "Donjon des cavernes",
+    "indice": "Des monstres sous la roche",
+    "nombre": 81,
+    "images": [
+     {
+      "nom": "cave_chamber_dungeon_colony",
+      "largeur": 1000,
+      "hauteur": 399,
+      "nombre": 81
+     }
+    ]
+   },
+   {
+    "id": "hutte_cavernes",
+    "nom": "Hutte des cavernes",
+    "indice": "Une hutte au fond d'une grotte",
+    "nombre": 80,
+    "images": [
+     {
+      "nom": "cave_hut",
+      "largeur": 671,
+      "hauteur": 448,
+      "nombre": 80
+     }
+    ]
+   },
+   {
+    "id": "campement_abimes",
+    "nom": "Campement des abîmes",
+    "indice": "Un camp tout en bas",
+    "nombre": 422,
+    "images": [
+     {
+      "nom": "deepslate_camp",
+      "largeur": 475,
+      "hauteur": 410,
+      "nombre": 422
+     }
+    ]
+   },
+   {
+    "id": "maison_souterraine",
+    "nom": "Maison souterraine",
+    "indice": "Une maison sans fenêtres",
+    "nombre": 284,
+    "images": [
+     {
+      "nom": "underground_house",
+      "largeur": 567,
+      "hauteur": 441,
+      "nombre": 284
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nom": "Mers et côtes",
+  "cases": [
+   {
+    "id": "ruine_conduit",
+    "nom": "Ruine de conduit",
+    "indice": "Un conduit oublié",
+    "nombre": 14,
+    "images": [
+     {
+      "nom": "conduit_ruin",
+      "largeur": 1000,
+      "hauteur": 413,
+      "nombre": 14
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nom": "Nether",
+  "cases": [
+   {
+    "id": "hameau",
+    "nom": "Hameau du Nether",
+    "indice": "Des maisons dans l'enfer",
+    "nombre": 54,
+    "images": [
+     {
+      "nom": "hamlet",
+      "largeur": 998,
+      "hauteur": 555,
+      "nombre": 54
+     }
+    ]
+   },
+   {
+    "id": "donjon_nether",
+    "nom": "Donjon du Nether",
+    "indice": "Une tour de pierre noire",
+    "nombre": 20,
+    "images": [
+     {
+      "nom": "nether_keep",
+      "largeur": 1000,
+      "hauteur": 630,
+      "nombre": 20
+     }
+    ]
+   },
+   {
+    "id": "port_nether",
+    "nom": "Port du Nether",
+    "indice": "Des quais sur la lave",
+    "nombre": 36,
+    "images": [
+     {
+      "nom": "nether_port",
+      "largeur": 1000,
+      "hauteur": 582,
+      "nombre": 36
+     }
+    ]
+   },
+   {
+    "id": "campement_squelette",
+    "nom": "Campement squelette",
+    "indice": "Des archers autour du feu",
+    "nombre": 185,
+    "images": [
+     {
+      "nom": "nether_skeleton_camp_crimson",
+      "largeur": 852,
+      "hauteur": 604,
+      "nombre": 35
+     },
+     {
+      "nom": "nether_skeleton_camp_fort",
+      "largeur": 1000,
+      "hauteur": 470,
+      "nombre": 117
+     },
+     {
+      "nom": "nether_skeleton_camp_soul",
+      "largeur": 994,
+      "hauteur": 600,
+      "nombre": 22
+     },
+     {
+      "nom": "nether_skeleton_camp_warped",
+      "largeur": 892,
+      "hauteur": 795,
+      "nombre": 11
+     }
+    ]
+   },
+   {
+    "id": "tour_squelette",
+    "nom": "Tour squelette",
+    "indice": "Une tour pleine d'archers",
+    "nombre": 85,
+    "images": [
+     {
+      "nom": "nether_skeleton_tower_crimson",
+      "largeur": 905,
+      "hauteur": 713,
+      "nombre": 11
+     },
+     {
+      "nom": "nether_skeleton_tower_fort",
+      "largeur": 880,
+      "hauteur": 561,
+      "nombre": 60
+     },
+     {
+      "nom": "nether_skeleton_tower_soul",
+      "largeur": 975,
+      "hauteur": 443,
+      "nombre": 9
+     },
+     {
+      "nom": "nether_skeleton_tower_warped",
+      "largeur": 748,
+      "hauteur": 654,
+      "nombre": 5
+     }
+    ]
+   },
+   {
+    "id": "campement_piglin",
+    "nom": "Campement piglin",
+    "indice": "Des piglins autour du feu",
+    "nombre": 264,
+    "images": [
+     {
+      "nom": "piglin_camp",
+      "largeur": 1000,
+      "hauteur": 513,
+      "nombre": 203
+     },
+     {
+      "nom": "piglin_camp_collony",
+      "largeur": 1000,
+      "hauteur": 744,
+      "nombre": 61
+     }
+    ]
+   },
+   {
+    "id": "poste_piglin",
+    "nom": "Poste piglin",
+    "indice": "Une halte des piglins",
+    "nombre": 22,
+    "images": [
+     {
+      "nom": "piglin_outstation",
+      "largeur": 1000,
+      "hauteur": 730,
+      "nombre": 22
+     }
+    ]
+   },
+   {
+    "id": "donjon_piglin",
+    "nom": "Donjon piglin",
+    "indice": "La forteresse des piglins",
+    "nombre": 1,
+    "images": [
+     {
+      "nom": "piglin_donjon",
+      "largeur": 1000,
+      "hauteur": 586,
+      "nombre": 1
+     }
+    ]
+   },
+   {
+    "id": "salles_scellees",
+    "nom": "Salles scellées",
+    "indice": "Des portes qu'on a scellées",
+    "nombre": 7,
+    "images": [
+     {
+      "nom": "sealing_halls",
+      "largeur": 1000,
+      "hauteur": 678,
+      "nombre": 7
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "nom": "End",
+  "cases": [
+   {
+    "id": "chateau_end",
+    "nom": "Château de l'End",
+    "indice": "Un château au bord du vide",
+    "nombre": 17,
+    "images": [
+     {
+      "nom": "end_castle",
+      "largeur": 1000,
+      "hauteur": 656,
+      "nombre": 17
+     }
+    ]
+   },
+   {
+    "id": "phare_end",
+    "nom": "Phare de l'End",
+    "indice": "Une lumière dans le vide",
+    "nombre": 150,
+    "images": [
+     {
+      "nom": "end_lighthouse",
+      "largeur": 594,
+      "hauteur": 914,
+      "nombre": 150
+     }
+    ]
+   },
+   {
+    "id": "vaisseau_end",
+    "nom": "Vaisseau de l'End",
+    "indice": "Un navire qui vole",
+    "nombre": 24,
+    "images": [
+     {
+      "nom": "end_ship",
+      "largeur": 376,
+      "hauteur": 443,
+      "nombre": 24
+     }
+    ]
+   }
+  ]
+ }
+]

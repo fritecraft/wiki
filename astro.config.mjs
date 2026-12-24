@@ -80,6 +80,7 @@ export default defineConfig({
           ],
         },
         { label: 'Aventures', autogenerate: { directory: 'aventures' } },
+        { label: 'Structures', autogenerate: { directory: 'structures' } },
         { label: 'Lore', autogenerate: { directory: 'lore' } },
         { label: 'Adorations', autogenerate: { directory: 'adorations' } },
         { label: 'Tutoriels', autogenerate: { directory: 'tutoriels' } },
