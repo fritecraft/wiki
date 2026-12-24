@@ -39,8 +39,8 @@ Faites un clic droit sur le marchand. Deux choix s'offrent à vous :
 ## Les versions spéciales
 
 <figure class="fc-vignette">
-<img src="/pages/polaroids/versions.webp?v=058a8f6e" alt="Le même polaroïd en version normale, abîmée, à bord noir et légendaire" width="1680" height="424" loading="lazy">
-<figcaption>Normale (Épique), abîmée (Exotique), à bord noir (Anormal) et légendaire (Légendaire)</figcaption>
+<img src="/pages/polaroids/versions.webp?v=a5b63a9e" alt="Le même polaroïd en version abîmée, normale, à bord noir et légendaire" width="1680" height="424" loading="lazy">
+<figcaption>Abîmée (Exotique), normale (Épique), à bord noir (Anormal) et légendaire (Légendaire)</figcaption>
 </figure>
 
 Chaque polaroïd existe en **quatre versions**. Elles remplissent **la même place** dans l'album : à vous de choisir celle que vous exposez. Pour en changer, retirez d'abord la photo collée.
