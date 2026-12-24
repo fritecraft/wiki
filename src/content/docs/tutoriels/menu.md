@@ -28,7 +28,7 @@ Chaque menu s'ouvre depuis le menu principal ou avec sa propre commande. La flè
 | Commande | Menu | Ce qu'il contient |
 | --- | --- | --- |
 | `/talents` | Talents | Vos 17 talents, rangés en récolte, combat et artisanat, avec votre niveau et votre progression. Clic gauche : le détail du talent ; clic droit : son classement. |
-| `/adorations` | Adorations | Les neuf divinités, leurs domaines et leurs talents favoris, avec votre niveau d'adoration. Clic gauche : les actions récompensées ; clic droit : le classement des fidèles. |
+| `/adorations` | Adorations | Les neuf divinités, leurs domaines et leurs talents favoris, avec votre niveau d'adoration. Clic gauche : votre dévotion ; clic droit : le classement des fidèles. |
 | `/warps` | Warps | Les stations de Bouquenia. Chaque voyage coûte quelques émeraudes, prises sur votre compte en banque ; si le lieu n'est pas accessible depuis votre monde, rien n'est payé. |
 | `/serveurs` | Serveurs | Changer de serveur sur le réseau Fritecraft, gratuitement. |
 | `/parametres` | Paramètres | Vos réglages : le tableau de scores et ses lignes, les messages privés et les sons du tchat, les demandes de téléportation, les messages des talents… Un clic active ou désactive ; vos choix vous suivent sur tous les serveurs. |

@@ -48,7 +48,7 @@ Les objets à apporter pour chaque rang : chaque case montre l'objet et la quant
 Les avantages s'ajoutent : un rang garde tout ce que donnaient les rangs précédents.
 
 - <b>Laïc</b> : Accès au tutoriel, au tchat et au spawn. La construction et les boutiques s'ouvrent au rang Croyant.
-- <b>Croyant</b> : Construction, boutiques, 1 home, demandes de téléportation vers un autre joueur, autel des ventes (2 annonces), protection de vos constructions.
+- <b>Croyant</b> : Construction, boutiques, 1 home, demandes de téléportation vers un autre joueur, autel des ventes (2 annonces), protection de vos constructions, deux métiers d'artisan.
 - <b>Pèlerin</b> : Téléportation vers les lieux publics, retour au dernier lieu visité.
 - <b>Clerc</b> : 2 homes.
 - <b>Acolyte</b> : Autel des ventes : 3 annonces.

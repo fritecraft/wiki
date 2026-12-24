@@ -8,7 +8,7 @@ sidebar:
 
 <!-- Page générée par generators/gen_boutiques.py depuis les fichiers de boutique : ne pas modifier à la main. -->
 
-Outils de culture, produits animaux, cultures. **38 objets.**
+Outils de culture, produits animaux, cultures. **40 objets.**
 
 Prix de référence en émeraudes, pour un objet ou pour le lot indiqué. En jeu, les prix montent quand le stock baisse et descendent quand il monte : voir la [présentation des boutiques](/boutiques/). Un tiret (—) indique que l'opération est impossible.
 
@@ -48,6 +48,8 @@ Prix de référence en émeraudes, pour un objet ou pour le lot indiqué. En jeu
 | <img class="shop-ico" src="/boutiques/icones/flower_pot.png" alt="" width="32" height="32" loading="lazy"> Pot de fleurs | 0,33 | 0,06 |  |
 | <img class="shop-ico" src="/boutiques/icones/bone_meal.png" alt="" width="32" height="32" loading="lazy"> Poudre d'os (lot de 3) | 0,47 | 0,1 | Limite du jour : os et poudre d'os |
 | <img class="shop-ico" src="/boutiques/icones/cooked_chicken.png" alt="" width="32" height="32" loading="lazy"> Poulet rôti | 0,67 | 0,13 | Limite du jour : viandes cuites |
+| <img class="shop-ico" src="/boutiques/icones/lectern.png" alt="" width="32" height="32" loading="lazy"> Pupitre | 6,4 | 1,74 |  |
+| <img class="shop-ico" src="/boutiques/icones/milk_bucket.png" alt="" width="32" height="32" loading="lazy"> Seau de lait | 6,6 | 1,5 |  |
 | <img class="shop-ico" src="/boutiques/icones/saddle.png" alt="" width="32" height="32" loading="lazy"> Selle | 7,72 | 1,49 |  |
 | <img class="shop-ico" src="/boutiques/icones/enchanting_table.png" alt="" width="32" height="32" loading="lazy"> Table d'enchantement | 37,04 | 7,14 |  |
 | <img class="shop-ico" src="/boutiques/icones/cartography_table.png" alt="" width="32" height="32" loading="lazy"> Table de cartographie | 1,32 | 0,32 |  |

@@ -13,12 +13,12 @@ sidebar:
 
 ## Les quêtes des déesses
 
-Chaque jour, les huit déesses (toutes sauf Hollowgirl) vous demandent une **offrande** ; chaque semaine, elles vous confient une **quête**. La commande **`/quetes`** les réunit dans un menu : les offrandes du jour sur une ligne, les quêtes de la semaine sur une autre, une colonne par déesse.
+Chaque jour, les huit déesses (toutes sauf Hollowgirl) vous demandent un **service** ; chaque semaine, elles vous confient une **quête**. La commande **`/quetes`** les réunit dans un menu : les services du jour sur une ligne, les quêtes de la semaine sur une autre, une colonne par déesse.
 
-- **Les offrandes du jour** sont rapides : quelques minutes chacune (récolter du blé mûr, préparer des potions de soin, pêcher des poissons-globes…). Elles changent chaque jour à 4 h du matin.
+- **Les services du jour** sont rapides : quelques minutes chacune (récolter du blé mûr, préparer des potions de soin, pêcher des poissons-globes…). Elles changent chaque jour à 4 h du matin.
 - **Les quêtes de la semaine** sont plus longues : une à deux heures de jeu, à faire quand vous voulez dans la semaine. Elles changent chaque lundi à 4 h du matin.
 - Ce sont **les mêmes pour tous les joueurs**, sur tous les serveurs. Une quête ne revient pas tout de suite, et deux déesses ne demandent jamais la même chose le même jour.
-- Chaque quête accomplie rapporte des **émeraudes**, versées sur votre [compte en banque](/plugins/fritebank/), et de l'**expérience d'adoration** auprès de la déesse. Accomplir **les huit** offrandes du jour, ou les huit quêtes de la semaine, donne un **bonus**.
+- Chaque quête accomplie rapporte de la **[dévotion](/fritecraft/adorations/)** auprès de la déesse, et un peu de sa **Faveur**. Accomplir **les huit** services du jour, ou les huit quêtes de la semaine, donne un **bonus**.
 - À chaque progrès, votre avancement s'affiche au-dessus de la barre d'objets.
 
 ## Les collections

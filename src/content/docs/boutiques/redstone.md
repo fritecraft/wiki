@@ -3,12 +3,12 @@ title: "Boutique Redstone"
 description: "Tout pour les circuits de redstone."
 sidebar:
   label: "Redstone"
-  order: 14
+  order: 15
 ---
 
 <!-- Page générée par generators/gen_boutiques.py depuis les fichiers de boutique : ne pas modifier à la main. -->
 
-Tout pour les circuits de redstone. **25 objets.**
+Tout pour les circuits de redstone. **27 objets.**
 
 Prix de référence en émeraudes, pour un objet ou pour le lot indiqué. En jeu, les prix montent quand le stock baisse et descendent quand il monte : voir la [présentation des boutiques](/boutiques/). Un tiret (—) indique que l'opération est impossible.
 
@@ -26,6 +26,8 @@ Prix de référence en émeraudes, pour un objet ou pour le lot indiqué. En jeu
 | <img class="shop-ico" src="/boutiques/icones/dispenser.png" alt="" width="32" height="32" loading="lazy"> Distributeur | 10,33 | 1,29 |  |
 | <img class="shop-ico" src="/boutiques/icones/dropper.png" alt="" width="32" height="32" loading="lazy"> Dropper | 8,25 | 0,82 |  |
 | <img class="shop-ico" src="/boutiques/icones/hopper.png" alt="" width="32" height="32" loading="lazy"> Entonnoir | 11,88 | 2,74 |  |
+| <img class="shop-ico" src="/boutiques/icones/crafter.png" alt="" width="32" height="32" loading="lazy"> Fabricateur | 20,79 | 3,69 |  |
+| <img class="shop-ico" src="/boutiques/icones/firework_rocket.png" alt="" width="32" height="32" loading="lazy"> Fusée de feu d'artifice (lot de 3) | 1,14 | 0,25 |  |
 | <img class="shop-ico" src="/boutiques/icones/redstone_lamp.png" alt="" width="32" height="32" loading="lazy"> Lampe à redstone | 6,6 | 0,82 |  |
 | <img class="shop-ico" src="/boutiques/icones/lever.png" alt="" width="32" height="32" loading="lazy"> Levier (lot de 2) | 2,31 | 0,23 |  |
 | <img class="shop-ico" src="/boutiques/icones/observer.png" alt="" width="32" height="32" loading="lazy"> Observateur | 9,18 | 1,01 |  |

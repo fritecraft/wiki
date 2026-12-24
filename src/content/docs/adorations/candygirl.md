@@ -1,125 +1,61 @@
 ---
-title: "Adorations de Candygirl"
-description: "Les actions qui rapportent de l'XP d'adoration à Candygirl."
+title: "Adoration de Candygirl"
+description: "Les offrandes que désire Candygirl, sa bénédiction, ses talents favoris et les matériaux de son autel."
 sidebar:
   label: "Candygirl"
   order: 6
 ---
 
-<!-- Page générée par generators/gen_adorations.py depuis adorations.yml : ne pas modifier à la main. -->
+<!-- Page générée par generators/gen_adorations.py depuis les réglages de fritegods : ne pas modifier à la main. -->
 
-Sucre, miel, gâteaux, baies, abeilles. Retrouvez la déesse sur [sa page](/lore/candygirl/) et le fonctionnement des niveaux dans la page [Adorations](/fritecraft/adorations/).
+Ruse, discrétion et l'End. Retrouvez la déesse sur [sa page](/lore/candygirl/), et le fonctionnement de la dévotion, des autels et des fêtes dans la page [Adorations](/fritecraft/adorations/).
 
-Chaque action ci-dessous fait gagner de l'XP d'adoration à **Candygirl**. **60 actions** au total.
+| | |
+| --- | --- |
+| Bougie de son autel | <img class="shop-ico" src="/boutiques/icones/purple_candle.png" alt="" width="32" height="32" loading="lazy"> Bougie violette |
+| Bénédiction | Invisibilité |
+| Talents favoris | [Lances](/talents/combat/lances/), [Herboristerie](/talents/recolte/herboristerie/), [Excavation](/talents/recolte/excavation/), [Alchimie](/talents/artisanat/alchimie/) |
+| Une offrande | 60 points de dévotion |
 
-## Casser des blocs
+## Ses offrandes
 
-| Cible | XP |
+Chaque jour, Candygirl désire **une** de ces offrandes, la même pour tous les joueurs. Un clic droit sur son autel vous dit laquelle.
+
+| Offrande | Quantité |
 | --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/end_rod.png" alt="" width="32" height="32" loading="lazy"> Barre de l'End | 25 |
-| <img class="shop-ico" src="/boutiques/icones/sweet_berries.png" alt="" width="32" height="32" loading="lazy"> Buisson à baies sucrées | 10 |
-| <img class="shop-ico" src="/boutiques/icones/sugar_cane.png" alt="" width="32" height="32" loading="lazy"> Canne à sucre | 5 |
-| <img class="shop-ico" src="/boutiques/icones/pumpkin.png" alt="" width="32" height="32" loading="lazy"> Citrouille | 10 |
-| <img class="shop-ico" src="/boutiques/icones/chorus_flower.png" alt="" width="32" height="32" loading="lazy"> Fleur de chorus | 5 |
-| <img class="shop-ico" src="/boutiques/icones/bee_nest.png" alt="" width="32" height="32" loading="lazy"> Nid d'abeilles | 50 |
-| <img class="shop-ico" src="/boutiques/icones/blue_orchid.png" alt="" width="32" height="32" loading="lazy"> Orchidée bleue | 15 |
-| <img class="shop-ico" src="/boutiques/icones/melon.png" alt="" width="32" height="32" loading="lazy"> Pastèque | 10 |
-| <img class="shop-ico" src="/boutiques/icones/end_stone_bricks.png" alt="" width="32" height="32" loading="lazy"> Pierre taillée de l'End | 3 |
-| <img class="shop-ico" src="/boutiques/icones/chorus_plant.png" alt="" width="32" height="32" loading="lazy"> Plante de chorus | 4 |
+| <img class="shop-ico" src="/boutiques/icones/allium.png" alt="" width="32" height="32" loading="lazy"> Allium | 32 |
+| <img class="shop-ico" src="/boutiques/icones/glow_berries.png" alt="" width="32" height="32" loading="lazy"> Baies lumineuses | 32 |
+| <img class="shop-ico" src="/boutiques/icones/sweet_berries.png" alt="" width="32" height="32" loading="lazy"> Baies sucrées | 32 |
+| <img class="shop-ico" src="/boutiques/icones/chorus_fruit.png" alt="" width="32" height="32" loading="lazy"> Chorus | 32 |
+| <img class="shop-ico" src="/boutiques/icones/honey_bottle.png" alt="" width="32" height="32" loading="lazy"> Fiole de miel | 16 |
+| <img class="shop-ico" src="/boutiques/icones/ender_pearl.png" alt="" width="32" height="32" loading="lazy"> Perle de l'Ender | 6 |
+| <img class="shop-ico" src="/boutiques/icones/sugar.png" alt="" width="32" height="32" loading="lazy"> Sucre | 64 |
+| <img class="shop-ico" src="/boutiques/icones/pumpkin_pie.png" alt="" width="32" height="32" loading="lazy"> Tarte à la citrouille | 6 |
 
-## Récolter dans les blocs
+## Construire son autel
 
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/sweet_berries.png" alt="" width="32" height="32" loading="lazy"> Buisson à baies sucrées (à maturité) | 10 |
-| <img class="shop-ico" src="/boutiques/icones/bee_nest.png" alt="" width="32" height="32" loading="lazy"> Nid d'abeilles (pleine de miel) | 20 |
-| <img class="shop-ico" src="/boutiques/icones/beehive.png" alt="" width="32" height="32" loading="lazy"> Ruche (pleine de miel) | 20 |
+Pour élever le rang d'un autel de Candygirl, entourez-le de ces matériaux. Les quantités sont dans la page [Adorations](/fritecraft/adorations/#le-rang-dun-autel). Les escaliers, les dalles et les murets d'un bloc sacré comptent aussi.
 
-## Tuer des mobs
+### Blocs sacrés
 
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/end_crystal.png" alt="" width="32" height="32" loading="lazy"> Cristal de l'End | 25 |
-| <img class="shop-ico" src="/boutiques/icones/ender_dragon_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Ender Dragon | 500 |
-| <img class="shop-ico" src="/boutiques/icones/enderman_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Enderman | 20 |
-| <img class="shop-ico" src="/boutiques/icones/endermite_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Endermite | 20 |
-| <img class="shop-ico" src="/boutiques/icones/phantom_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Phantom | 85 |
-| <img class="shop-ico" src="/boutiques/icones/shulker_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Shulker | 85 |
-| <img class="shop-ico" src="/boutiques/icones/slime_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Slime | 15 |
-| <img class="shop-ico" src="/boutiques/icones/witch_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Sorcière | 25 |
-| <img class="shop-ico" src="/boutiques/icones/warden_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Warden | 500 |
+- <img class="shop-ico" src="/boutiques/icones/purpur_block.png" alt="" width="32" height="32" loading="lazy"> Bloc de purpur
+- <img class="shop-ico" src="/boutiques/icones/purpur_pillar.png" alt="" width="32" height="32" loading="lazy"> Pilier de purpur
+- <img class="shop-ico" src="/boutiques/icones/end_stone_bricks.png" alt="" width="32" height="32" loading="lazy"> Pierre taillée de l'End
+- <img class="shop-ico" src="/boutiques/icones/honeycomb_block.png" alt="" width="32" height="32" loading="lazy"> Bloc de rayon de miel
+- Béton, laine et terre cuite émaillée de la couleur de sa bougie
 
-## Manger
+### Ornements
 
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/sweet_berries.png" alt="" width="32" height="32" loading="lazy"> Baies sucrées | 10 |
-| <img class="shop-ico" src="/boutiques/icones/chorus_fruit.png" alt="" width="32" height="32" loading="lazy"> Chorus | 10 |
-| <img class="shop-ico" src="/boutiques/icones/pumpkin_pie.png" alt="" width="32" height="32" loading="lazy"> Tarte à la citrouille | 50 |
-| <img class="shop-ico" src="/boutiques/icones/melon_slice.png" alt="" width="32" height="32" loading="lazy"> Tranche de pastèque | 10 |
+- <img class="shop-ico" src="/boutiques/icones/allium.png" alt="" width="32" height="32" loading="lazy"> Allium en pot
+- <img class="shop-ico" src="/boutiques/icones/end_rod.png" alt="" width="32" height="32" loading="lazy"> Barre de l'End
+- <img class="shop-ico" src="/boutiques/icones/cake.png" alt="" width="32" height="32" loading="lazy"> Gâteau
+- <img class="shop-ico" src="/boutiques/icones/honey_block.png" alt="" width="32" height="32" loading="lazy"> Bloc de miel
+- Verre, vitres, tapis et bannières de la couleur de sa bougie
 
-## Fondre ou cuire (fourneau)
+### Relique
 
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/popped_chorus_fruit.png" alt="" width="32" height="32" loading="lazy"> Chorus éclaté | 10 |
+Il en faut une pour un Temple, au choix :
 
-## Fabriquer
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/purpur_block.png" alt="" width="32" height="32" loading="lazy"> Bloc de purpur | 2 |
-| <img class="shop-ico" src="/boutiques/icones/honeycomb_block.png" alt="" width="32" height="32" loading="lazy"> Bloc de rayon de miel | 100 |
-| <img class="shop-ico" src="/boutiques/icones/shulker_box.png" alt="" width="32" height="32" loading="lazy"> Boîte de Shulker | 250 |
-| <img class="shop-ico" src="/boutiques/icones/ender_chest.png" alt="" width="32" height="32" loading="lazy"> Coffre de l'Ender | 100 |
-| <img class="shop-ico" src="/boutiques/icones/end_crystal.png" alt="" width="32" height="32" loading="lazy"> Cristal de l'End | 100 |
-| <img class="shop-ico" src="/boutiques/icones/ender_eye.png" alt="" width="32" height="32" loading="lazy"> Oeil de l'Ender | 20 |
-| <img class="shop-ico" src="/boutiques/icones/end_stone_bricks.png" alt="" width="32" height="32" loading="lazy"> Pierre taillée de l'End | 2 |
-| <img class="shop-ico" src="/boutiques/icones/magenta_dye.png" alt="" width="32" height="32" loading="lazy"> Teinture magenta | 10 |
-| <img class="shop-ico" src="/boutiques/icones/purple_dye.png" alt="" width="32" height="32" loading="lazy"> Teinture violette | 10 |
-
-## Préparer des potions
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/slime_block.png" alt="" width="32" height="32" loading="lazy"> Bloc de slime | 40 |
-| <img class="shop-ico" src="/boutiques/icones/phantom_membrane.png" alt="" width="32" height="32" loading="lazy"> Membrane de Phantom | 100 |
-| <img class="shop-ico" src="/boutiques/icones/dragon_breath.png" alt="" width="32" height="32" loading="lazy"> Souffle de dragon | 100 |
-| <img class="shop-ico" src="/boutiques/icones/sugar.png" alt="" width="32" height="32" loading="lazy"> Sucre | 40 |
-
-## Réparer
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/elytra.png" alt="" width="32" height="32" loading="lazy"> Élytres | 75 |
-| <img class="shop-ico" src="/boutiques/icones/diamond_spear.png" alt="" width="32" height="32" loading="lazy"> Lance en diamant | 20 |
-| <img class="shop-ico" src="/boutiques/icones/iron_spear.png" alt="" width="32" height="32" loading="lazy"> Lance en fer | 10 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_spear.png" alt="" width="32" height="32" loading="lazy"> Lance en netherite | 30 |
-
-## Enchanter
-
-### Objets enchantés
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/elytra.png" alt="" width="32" height="32" loading="lazy"> Élytres | 75 |
-
-### Enchantements
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Élan I | 50 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Élan II | 75 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Élan III | 100 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Épines I | 50 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Épines II | 75 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Épines III | 100 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Furtivité rapide I | 75 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Furtivité rapide II | 100 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Furtivité rapide III | 150 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Raccommodage III | 100 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Tranchant I | 50 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Tranchant II | 75 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Tranchant III | 100 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Tranchant IV | 150 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Tranchant V | 200 |
+- <img class="shop-ico" src="/boutiques/icones/shulker_box.png" alt="" width="32" height="32" loading="lazy"> Boîte de Shulker
+- <img class="shop-ico" src="/boutiques/icones/dragon_head.png" alt="" width="32" height="32" loading="lazy"> Tête de dragon
+- Retable de Candygirl

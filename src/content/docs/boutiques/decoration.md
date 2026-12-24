@@ -3,7 +3,7 @@ title: "Boutique Décoration"
 description: "Fleurs, bougies, lits et lumières."
 sidebar:
   label: "Décoration"
-  order: 12
+  order: 13
 ---
 
 <!-- Page générée par generators/gen_boutiques.py depuis les fichiers de boutique : ne pas modifier à la main. -->

@@ -1,196 +1,58 @@
 ---
-title: "Adorations de Nuggetsgirl"
-description: "Les actions qui rapportent de l'XP d'adoration à Nuggetsgirl."
+title: "Adoration de Nuggetsgirl"
+description: "Les offrandes que désire Nuggetsgirl, sa bénédiction, ses talents favoris et les matériaux de son autel."
 sidebar:
   label: "Nuggetsgirl"
   order: 3
 ---
 
-<!-- Page générée par generators/gen_adorations.py depuis adorations.yml : ne pas modifier à la main. -->
+<!-- Page générée par generators/gen_adorations.py depuis les réglages de fritegods : ne pas modifier à la main. -->
 
-Cultures, animaux de ferme, laine, cuir. Retrouvez la déesse sur [sa page](/lore/nuggetsgirl/) et le fonctionnement des niveaux dans la page [Adorations](/fritecraft/adorations/).
+Paix, commerce, calme et agilité. Retrouvez la déesse sur [sa page](/lore/nuggetsgirl/), et le fonctionnement de la dévotion, des autels et des fêtes dans la page [Adorations](/fritecraft/adorations/).
 
-Chaque action ci-dessous fait gagner de l'XP d'adoration à **Nuggetsgirl**. **101 actions** au total.
+| | |
+| --- | --- |
+| Bougie de son autel | <img class="shop-ico" src="/boutiques/icones/blue_candle.png" alt="" width="32" height="32" loading="lazy"> Bougie bleue |
+| Bénédiction | Sauts améliorés |
+| Talents favoris | [Acrobaties](/talents/combat/acrobaties/), [Herboristerie](/talents/recolte/herboristerie/), [Bûcheronnage](/talents/recolte/bucheronnage/), [Excavation](/talents/recolte/excavation/) |
+| Une offrande | 60 points de dévotion |
 
-## Casser des blocs
+## Ses offrandes
 
-| Cible | XP |
+Chaque jour, Nuggetsgirl désire **une** de ces offrandes, la même pour tous les joueurs. Un clic droit sur son autel vous dit laquelle.
+
+| Offrande | Quantité |
 | --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/bamboo.png" alt="" width="32" height="32" loading="lazy"> Bambou | 1 |
-| <img class="shop-ico" src="/boutiques/icones/wheat.png" alt="" width="32" height="32" loading="lazy"> Blé (à maturité) | 2 |
-| <img class="shop-ico" src="/boutiques/icones/cornflower.png" alt="" width="32" height="32" loading="lazy"> Bleuet | 2 |
-| <img class="shop-ico" src="/boutiques/icones/carrot.png" alt="" width="32" height="32" loading="lazy"> Carottes (à maturité) | 2 |
-| <img class="shop-ico" src="/boutiques/icones/lapis_ore.png" alt="" width="32" height="32" loading="lazy"> Minerai de lapis-lazuli | 7 |
-| <img class="shop-ico" src="/boutiques/icones/deepslate_lapis_ore.png" alt="" width="32" height="32" loading="lazy"> Minerai de lapis-lazuli des abîmes | 12 |
+| <img class="shop-ico" src="/boutiques/icones/cornflower.png" alt="" width="32" height="32" loading="lazy"> Bleuet | 32 |
+| <img class="shop-ico" src="/boutiques/icones/hay_block.png" alt="" width="32" height="32" loading="lazy"> Botte de paille | 8 |
+| <img class="shop-ico" src="/boutiques/icones/white_wool.png" alt="" width="32" height="32" loading="lazy"> Laine blanche | 32 |
+| <img class="shop-ico" src="/boutiques/icones/lapis_lazuli.png" alt="" width="32" height="32" loading="lazy"> Lapis-lazuli | 32 |
+| <img class="shop-ico" src="/boutiques/icones/egg.png" alt="" width="32" height="32" loading="lazy"> Oeuf | 48 |
+| <img class="shop-ico" src="/boutiques/icones/bread.png" alt="" width="32" height="32" loading="lazy"> Pain | 24 |
+| <img class="shop-ico" src="/boutiques/icones/feather.png" alt="" width="32" height="32" loading="lazy"> Plume | 64 |
+| <img class="shop-ico" src="/boutiques/icones/cooked_chicken.png" alt="" width="32" height="32" loading="lazy"> Poulet rôti | 64 |
 
-## Poser des blocs
+## Construire son autel
 
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/sniffer_egg.png" alt="" width="32" height="32" loading="lazy"> Oeuf de renifleur | 40 |
+Pour élever le rang d'un autel de Nuggetsgirl, entourez-le de ces matériaux. Les quantités sont dans la page [Adorations](/fritecraft/adorations/#le-rang-dun-autel). Les escaliers, les dalles et les murets d'un bloc sacré comptent aussi.
 
-## Récolter dans les blocs
+### Blocs sacrés
 
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/composter.png" alt="" width="32" height="32" loading="lazy"> Composteur | 10 |
+- <img class="shop-ico" src="/boutiques/icones/hay_block.png" alt="" width="32" height="32" loading="lazy"> Botte de paille
+- <img class="shop-ico" src="/boutiques/icones/white_wool.png" alt="" width="32" height="32" loading="lazy"> Laine blanche
+- <img class="shop-ico" src="/boutiques/icones/lapis_block.png" alt="" width="32" height="32" loading="lazy"> Bloc de lapis-lazuli
+- Béton, laine et terre cuite émaillée de la couleur de sa bougie
 
-## Brosser
+### Ornements
 
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/suspicious_gravel.png" alt="" width="32" height="32" loading="lazy"> Gravier suspect | 15 |
-| <img class="shop-ico" src="/boutiques/icones/suspicious_sand.png" alt="" width="32" height="32" loading="lazy"> Sable suspect | 15 |
+- <img class="shop-ico" src="/boutiques/icones/cornflower.png" alt="" width="32" height="32" loading="lazy"> Bleuet en pot
+- <img class="shop-ico" src="/boutiques/icones/blue_orchid.png" alt="" width="32" height="32" loading="lazy"> Orchidée bleue en pot
+- <img class="shop-ico" src="/boutiques/icones/lantern.png" alt="" width="32" height="32" loading="lazy"> Lanterne
+- Verre, vitres, tapis et bannières de la couleur de sa bougie
 
-## Tuer des mobs
+### Relique
 
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/ravager_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Ravageur | 100 |
-| <img class="shop-ico" src="/boutiques/icones/vex_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Vex | 40 |
-| <img class="shop-ico" src="/boutiques/icones/warden_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Warden | 500 |
+Il en faut une pour un Temple, au choix :
 
-## Faire se reproduire des animaux
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/horse_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Cheval | 20 |
-| <img class="shop-ico" src="/boutiques/icones/wolf_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Loup | 20 |
-| <img class="shop-ico" src="/boutiques/icones/sheep_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Mouton | 20 |
-| <img class="shop-ico" src="/boutiques/icones/chicken_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Poule | 20 |
-| <img class="shop-ico" src="/boutiques/icones/sniffer_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Renifleur | 50 |
-| <img class="shop-ico" src="/boutiques/icones/armadillo_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Tatou | 30 |
-
-## Apprivoiser des animaux
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/horse_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Cheval | 50 |
-| <img class="shop-ico" src="/boutiques/icones/wolf_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Loup | 50 |
-
-## Tondre des moutons
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/white_wool.png" alt="" width="32" height="32" loading="lazy"> Blanc | 10 |
-| <img class="shop-ico" src="/boutiques/icones/blue_wool.png" alt="" width="32" height="32" loading="lazy"> Bleu | 10 |
-| <img class="shop-ico" src="/boutiques/icones/light_blue_wool.png" alt="" width="32" height="32" loading="lazy"> Bleu clair | 10 |
-| <img class="shop-ico" src="/boutiques/icones/cyan_wool.png" alt="" width="32" height="32" loading="lazy"> Cyan | 10 |
-| <img class="shop-ico" src="/boutiques/icones/gray_wool.png" alt="" width="32" height="32" loading="lazy"> Gris | 10 |
-| <img class="shop-ico" src="/boutiques/icones/light_gray_wool.png" alt="" width="32" height="32" loading="lazy"> Gris clair | 10 |
-| <img class="shop-ico" src="/boutiques/icones/yellow_wool.png" alt="" width="32" height="32" loading="lazy"> Jaune | 10 |
-| <img class="shop-ico" src="/boutiques/icones/magenta_wool.png" alt="" width="32" height="32" loading="lazy"> Magenta | 10 |
-| <img class="shop-ico" src="/boutiques/icones/brown_wool.png" alt="" width="32" height="32" loading="lazy"> Marron | 10 |
-| <img class="shop-ico" src="/boutiques/icones/black_wool.png" alt="" width="32" height="32" loading="lazy"> Noir | 10 |
-| <img class="shop-ico" src="/boutiques/icones/orange_wool.png" alt="" width="32" height="32" loading="lazy"> Orange | 10 |
-| <img class="shop-ico" src="/boutiques/icones/pink_wool.png" alt="" width="32" height="32" loading="lazy"> Rose | 10 |
-| <img class="shop-ico" src="/boutiques/icones/red_wool.png" alt="" width="32" height="32" loading="lazy"> Rouge | 10 |
-| <img class="shop-ico" src="/boutiques/icones/green_wool.png" alt="" width="32" height="32" loading="lazy"> Vert | 10 |
-| <img class="shop-ico" src="/boutiques/icones/lime_wool.png" alt="" width="32" height="32" loading="lazy"> Vert clair | 10 |
-| <img class="shop-ico" src="/boutiques/icones/purple_wool.png" alt="" width="32" height="32" loading="lazy"> Violet | 10 |
-
-## Manger
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/carrot.png" alt="" width="32" height="32" loading="lazy"> Carottes | 10 |
-| <img class="shop-ico" src="/boutiques/icones/bread.png" alt="" width="32" height="32" loading="lazy"> Pain | 30 |
-| <img class="shop-ico" src="/boutiques/icones/cooked_chicken.png" alt="" width="32" height="32" loading="lazy"> Poulet rôti | 50 |
-
-## Cuire (four, fumoir…)
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/cooked_chicken.png" alt="" width="32" height="32" loading="lazy"> Poulet rôti | 25 |
-
-## Fondre ou cuire (fourneau)
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/smooth_sandstone.png" alt="" width="32" height="32" loading="lazy"> Grès lisse | 5 |
-| <img class="shop-ico" src="/boutiques/icones/cooked_chicken.png" alt="" width="32" height="32" loading="lazy"> Poulet rôti | 25 |
-| <img class="shop-ico" src="/boutiques/icones/stone.png" alt="" width="32" height="32" loading="lazy"> Roche | 2 |
-
-## Fabriquer
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/bookshelf.png" alt="" width="32" height="32" loading="lazy"> Bibliothèque | 20 |
-| <img class="shop-ico" src="/boutiques/icones/compass.png" alt="" width="32" height="32" loading="lazy"> Boussole | 25 |
-| <img class="shop-ico" src="/boutiques/icones/map.png" alt="" width="32" height="32" loading="lazy"> Carte vierge | 13 |
-| <img class="shop-ico" src="/boutiques/icones/white_harness.png" alt="" width="32" height="32" loading="lazy"> Harnais blanc | 20 |
-| <img class="shop-ico" src="/boutiques/icones/blue_harness.png" alt="" width="32" height="32" loading="lazy"> Harnais bleu | 20 |
-| <img class="shop-ico" src="/boutiques/icones/light_blue_harness.png" alt="" width="32" height="32" loading="lazy"> Harnais bleu clair | 20 |
-| <img class="shop-ico" src="/boutiques/icones/cyan_harness.png" alt="" width="32" height="32" loading="lazy"> Harnais cyan | 20 |
-| <img class="shop-ico" src="/boutiques/icones/gray_harness.png" alt="" width="32" height="32" loading="lazy"> Harnais gris | 20 |
-| <img class="shop-ico" src="/boutiques/icones/light_gray_harness.png" alt="" width="32" height="32" loading="lazy"> Harnais gris clair | 20 |
-| <img class="shop-ico" src="/boutiques/icones/yellow_harness.png" alt="" width="32" height="32" loading="lazy"> Harnais jaune | 20 |
-| <img class="shop-ico" src="/boutiques/icones/magenta_harness.png" alt="" width="32" height="32" loading="lazy"> Harnais magenta | 20 |
-| <img class="shop-ico" src="/boutiques/icones/brown_harness.png" alt="" width="32" height="32" loading="lazy"> Harnais marron | 20 |
-| <img class="shop-ico" src="/boutiques/icones/black_harness.png" alt="" width="32" height="32" loading="lazy"> Harnais noir | 20 |
-| <img class="shop-ico" src="/boutiques/icones/orange_harness.png" alt="" width="32" height="32" loading="lazy"> Harnais orange | 20 |
-| <img class="shop-ico" src="/boutiques/icones/pink_harness.png" alt="" width="32" height="32" loading="lazy"> Harnais rose | 20 |
-| <img class="shop-ico" src="/boutiques/icones/red_harness.png" alt="" width="32" height="32" loading="lazy"> Harnais rouge | 20 |
-| <img class="shop-ico" src="/boutiques/icones/green_harness.png" alt="" width="32" height="32" loading="lazy"> Harnais vert | 20 |
-| <img class="shop-ico" src="/boutiques/icones/lime_harness.png" alt="" width="32" height="32" loading="lazy"> Harnais vert clair | 20 |
-| <img class="shop-ico" src="/boutiques/icones/purple_harness.png" alt="" width="32" height="32" loading="lazy"> Harnais violet | 20 |
-| <img class="shop-ico" src="/boutiques/icones/diamond_hoe.png" alt="" width="32" height="32" loading="lazy"> Houe en diamant | 35 |
-| <img class="shop-ico" src="/boutiques/icones/iron_hoe.png" alt="" width="32" height="32" loading="lazy"> Houe en fer | 20 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_hoe.png" alt="" width="32" height="32" loading="lazy"> Houe en netherite | 50 |
-| <img class="shop-ico" src="/boutiques/icones/lead.png" alt="" width="32" height="32" loading="lazy"> Laisse | 12 |
-| <img class="shop-ico" src="/boutiques/icones/spyglass.png" alt="" width="32" height="32" loading="lazy"> Longue-vue | 25 |
-| <img class="shop-ico" src="/boutiques/icones/loom.png" alt="" width="32" height="32" loading="lazy"> Métier à tisser | 25 |
-| <img class="shop-ico" src="/boutiques/icones/bread.png" alt="" width="32" height="32" loading="lazy"> Pain | 9 |
-| <img class="shop-ico" src="/boutiques/icones/cartography_table.png" alt="" width="32" height="32" loading="lazy"> Table de cartographie | 25 |
-| <img class="shop-ico" src="/boutiques/icones/white_carpet.png" alt="" width="32" height="32" loading="lazy"> Tapis blanc | 5 |
-| <img class="shop-ico" src="/boutiques/icones/blue_carpet.png" alt="" width="32" height="32" loading="lazy"> Tapis bleu | 5 |
-| <img class="shop-ico" src="/boutiques/icones/light_blue_carpet.png" alt="" width="32" height="32" loading="lazy"> Tapis bleu clair | 5 |
-| <img class="shop-ico" src="/boutiques/icones/cyan_carpet.png" alt="" width="32" height="32" loading="lazy"> Tapis cyan | 5 |
-| <img class="shop-ico" src="/boutiques/icones/gray_carpet.png" alt="" width="32" height="32" loading="lazy"> Tapis gris | 5 |
-| <img class="shop-ico" src="/boutiques/icones/light_gray_carpet.png" alt="" width="32" height="32" loading="lazy"> Tapis gris clair | 5 |
-| <img class="shop-ico" src="/boutiques/icones/yellow_carpet.png" alt="" width="32" height="32" loading="lazy"> Tapis jaune | 5 |
-| <img class="shop-ico" src="/boutiques/icones/magenta_carpet.png" alt="" width="32" height="32" loading="lazy"> Tapis magenta | 5 |
-| <img class="shop-ico" src="/boutiques/icones/orange_carpet.png" alt="" width="32" height="32" loading="lazy"> Tapis orange | 5 |
-| <img class="shop-ico" src="/boutiques/icones/pink_carpet.png" alt="" width="32" height="32" loading="lazy"> Tapis rose | 5 |
-| <img class="shop-ico" src="/boutiques/icones/red_carpet.png" alt="" width="32" height="32" loading="lazy"> Tapis rouge | 5 |
-| <img class="shop-ico" src="/boutiques/icones/green_carpet.png" alt="" width="32" height="32" loading="lazy"> Tapis vert | 5 |
-| <img class="shop-ico" src="/boutiques/icones/lime_carpet.png" alt="" width="32" height="32" loading="lazy"> Tapis vert clair | 5 |
-| <img class="shop-ico" src="/boutiques/icones/purple_carpet.png" alt="" width="32" height="32" loading="lazy"> Tapis violet | 5 |
-| <img class="shop-ico" src="/boutiques/icones/blue_dye.png" alt="" width="32" height="32" loading="lazy"> Teinture bleue | 12 |
-
-## Préparer des potions
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/rabbit_foot.png" alt="" width="32" height="32" loading="lazy"> Patte de lapin | 75 |
-
-## Réparer
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/copper_hoe.png" alt="" width="32" height="32" loading="lazy"> Houe en cuivre | 5 |
-| <img class="shop-ico" src="/boutiques/icones/diamond_hoe.png" alt="" width="32" height="32" loading="lazy"> Houe en diamant | 20 |
-| <img class="shop-ico" src="/boutiques/icones/iron_hoe.png" alt="" width="32" height="32" loading="lazy"> Houe en fer | 10 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_hoe.png" alt="" width="32" height="32" loading="lazy"> Houe en netherite | 30 |
-
-## Enchanter
-
-### Objets enchantés
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/copper_hoe.png" alt="" width="32" height="32" loading="lazy"> Houe en cuivre | 15 |
-| <img class="shop-ico" src="/boutiques/icones/diamond_hoe.png" alt="" width="32" height="32" loading="lazy"> Houe en diamant | 60 |
-| <img class="shop-ico" src="/boutiques/icones/iron_hoe.png" alt="" width="32" height="32" loading="lazy"> Houe en fer | 30 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_hoe.png" alt="" width="32" height="32" loading="lazy"> Houe en netherite | 90 |
-
-### Enchantements
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Chute amortie I | 50 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Chute amortie II | 100 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Chute amortie III | 150 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Chute amortie IV | 200 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Recul I | 50 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Recul II | 100 |
+- <img class="shop-ico" src="/boutiques/icones/bell.png" alt="" width="32" height="32" loading="lazy"> Cloche
+- Retable de Nuggetsgirl

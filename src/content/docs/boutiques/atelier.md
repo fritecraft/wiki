@@ -3,7 +3,7 @@ title: "Boutique Atelier"
 description: "Laine et tapis de toutes les couleurs."
 sidebar:
   label: "Atelier"
-  order: 11
+  order: 12
 ---
 
 <!-- Page générée par generators/gen_boutiques.py depuis les fichiers de boutique : ne pas modifier à la main. -->

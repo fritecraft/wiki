@@ -3,12 +3,12 @@ title: "Boutique Outils et armures de base"
 description: "Outils et armures en fer et en cuivre."
 sidebar:
   label: "Outils et armures de base"
-  order: 13
+  order: 14
 ---
 
 <!-- Page générée par generators/gen_boutiques.py depuis les fichiers de boutique : ne pas modifier à la main. -->
 
-Outils et armures en fer et en cuivre. **18 objets.**
+Outils et armures en fer et en cuivre. **21 objets.**
 
 Prix de référence en émeraudes, pour un objet ou pour le lot indiqué. En jeu, les prix montent quand le stock baisse et descendent quand il monte : voir la [présentation des boutiques](/boutiques/). Un tiret (—) indique que l'opération est impossible.
 
@@ -26,6 +26,9 @@ Prix de référence en émeraudes, pour un objet ou pour le lot indiqué. En jeu
 | <img class="shop-ico" src="/boutiques/icones/iron_hoe.png" alt="" width="32" height="32" loading="lazy"> Houe en fer | 4,51 | 1,03 |
 | <img class="shop-ico" src="/boutiques/icones/copper_leggings.png" alt="" width="32" height="32" loading="lazy"> Jambières en cuivre | 5,24 | 1,19 |
 | <img class="shop-ico" src="/boutiques/icones/iron_leggings.png" alt="" width="32" height="32" loading="lazy"> Jambières en fer | 15,4 | 3,5 |
+| <img class="shop-ico" src="/boutiques/icones/copper_spear.png" alt="" width="32" height="32" loading="lazy"> Lance en cuivre | 0,86 | 0,2 |
+| <img class="shop-ico" src="/boutiques/icones/diamond_spear.png" alt="" width="32" height="32" loading="lazy"> Lance en diamant | 8,91 | 2,03 |
+| <img class="shop-ico" src="/boutiques/icones/iron_spear.png" alt="" width="32" height="32" loading="lazy"> Lance en fer | 2,31 | 0,53 |
 | <img class="shop-ico" src="/boutiques/icones/copper_shovel.png" alt="" width="32" height="32" loading="lazy"> Pelle en cuivre | 0,86 | 0,2 |
 | <img class="shop-ico" src="/boutiques/icones/iron_shovel.png" alt="" width="32" height="32" loading="lazy"> Pelle en fer | 2,31 | 0,53 |
 | <img class="shop-ico" src="/boutiques/icones/copper_pickaxe.png" alt="" width="32" height="32" loading="lazy"> Pioche en cuivre | 2,36 | 0,54 |

@@ -3,7 +3,7 @@ title: "Objets rachetés"
 description: "Objets que les boutiques rachètent sans les proposer à l'achat."
 sidebar:
   label: "Objets rachetés"
-  order: 16
+  order: 19
 ---
 
 <!-- Page générée par generators/gen_boutiques.py depuis les fichiers de boutique : ne pas modifier à la main. -->

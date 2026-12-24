@@ -1,138 +1,61 @@
 ---
-title: "Adorations de Soupegirl"
-description: "Les actions qui rapportent de l'XP d'adoration à Soupegirl."
+title: "Adoration de Soupegirl"
+description: "Les offrandes que désire Soupegirl, sa bénédiction, ses talents favoris et les matériaux de son autel."
 sidebar:
   label: "Soupegirl"
   order: 4
 ---
 
-<!-- Page générée par generators/gen_adorations.py depuis adorations.yml : ne pas modifier à la main. -->
+<!-- Page générée par generators/gen_adorations.py depuis les réglages de fritegods : ne pas modifier à la main. -->
 
-Nether, lave, quartz, netherite. Retrouvez la déesse sur [sa page](/lore/soupegirl/) et le fonctionnement des niveaux dans la page [Adorations](/fritecraft/adorations/).
+Réparation, feu et Nether. Retrouvez la déesse sur [sa page](/lore/soupegirl/), et le fonctionnement de la dévotion, des autels et des fêtes dans la page [Adorations](/fritecraft/adorations/).
 
-Chaque action ci-dessous fait gagner de l'XP d'adoration à **Soupegirl**. **78 actions** au total.
+| | |
+| --- | --- |
+| Bougie de son autel | <img class="shop-ico" src="/boutiques/icones/orange_candle.png" alt="" width="32" height="32" loading="lazy"> Bougie orange |
+| Bénédiction | Résistance au feu |
+| Talents favoris | [Haches](/talents/combat/haches/), [Réparation](/talents/artisanat/reparation/), [Fonderie](/talents/artisanat/fonderie/), [Minage](/talents/recolte/minage/) |
+| Une offrande | 60 points de dévotion |
 
-## Casser des blocs
+## Ses offrandes
 
-| Cible | XP |
+Chaque jour, Soupegirl désire **une** de ces offrandes, la même pour tous les joueurs. Un clic droit sur son autel vous dit laquelle.
+
+| Offrande | Quantité |
 | --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/basalt.png" alt="" width="32" height="32" loading="lazy"> Basalte | 1 |
-| <img class="shop-ico" src="/boutiques/icones/beetroot.png" alt="" width="32" height="32" loading="lazy"> Betteraves (à maturité) | 4 |
-| <img class="shop-ico" src="/boutiques/icones/magma_block.png" alt="" width="32" height="32" loading="lazy"> Bloc de magma | 3 |
-| <img class="shop-ico" src="/boutiques/icones/brown_mushroom.png" alt="" width="32" height="32" loading="lazy"> Champignon brun | 10 |
-| <img class="shop-ico" src="/boutiques/icones/red_mushroom.png" alt="" width="32" height="32" loading="lazy"> Champignon rouge | 10 |
-| <img class="shop-ico" src="/boutiques/icones/shroomlight.png" alt="" width="32" height="32" loading="lazy"> Champilampe | 10 |
-| <img class="shop-ico" src="/boutiques/icones/ancient_debris.png" alt="" width="32" height="32" loading="lazy"> Débris antiques | 25 |
-| <img class="shop-ico" src="/boutiques/icones/pearlescent_froglight.png" alt="" width="32" height="32" loading="lazy"> Grelampe nacrée | 20 |
-| <img class="shop-ico" src="/boutiques/icones/ochre_froglight.png" alt="" width="32" height="32" loading="lazy"> Grelampe ocrée | 20 |
-| <img class="shop-ico" src="/boutiques/icones/verdant_froglight.png" alt="" width="32" height="32" loading="lazy"> Grelampe verdoyante | 20 |
-| <img class="shop-ico" src="/boutiques/icones/nether_quartz_ore.png" alt="" width="32" height="32" loading="lazy"> Minerai de quartz du Nether | 7 |
-| <img class="shop-ico" src="/boutiques/icones/obsidian.png" alt="" width="32" height="32" loading="lazy"> Obsidienne | 3 |
-| <img class="shop-ico" src="/boutiques/icones/glowstone.png" alt="" width="32" height="32" loading="lazy"> Pierre lumineuse | 10 |
-| <img class="shop-ico" src="/boutiques/icones/torchflower.png" alt="" width="32" height="32" loading="lazy"> Torche-fleur | 10 |
-| <img class="shop-ico" src="/boutiques/icones/sunflower.png" alt="" width="32" height="32" loading="lazy"> Tournesol | 6 |
+| <img class="shop-ico" src="/boutiques/icones/magma_cream.png" alt="" width="32" height="32" loading="lazy"> Crème de magma | 16 |
+| <img class="shop-ico" src="/boutiques/icones/anvil.png" alt="" width="32" height="32" loading="lazy"> Enclume | 1 |
+| <img class="shop-ico" src="/boutiques/icones/netherite_scrap.png" alt="" width="32" height="32" loading="lazy"> Fragments de netherite | 1 |
+| <img class="shop-ico" src="/boutiques/icones/quartz.png" alt="" width="32" height="32" loading="lazy"> Quartz du Nether | 32 |
+| <img class="shop-ico" src="/boutiques/icones/rabbit_stew.png" alt="" width="32" height="32" loading="lazy"> Ragoût de lapin | 8 |
+| <img class="shop-ico" src="/boutiques/icones/lava_bucket.png" alt="" width="32" height="32" loading="lazy"> Seau de lave | 4 |
+| <img class="shop-ico" src="/boutiques/icones/beetroot_soup.png" alt="" width="32" height="32" loading="lazy"> Soupe de betteraves | 4 |
+| <img class="shop-ico" src="/boutiques/icones/mushroom_stew.png" alt="" width="32" height="32" loading="lazy"> Soupe de champignons | 8 |
 
-## Tuer des mobs
+## Construire son autel
 
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/magma_cube_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Cube de magma | 50 |
-| <img class="shop-ico" src="/boutiques/icones/husk_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Momifié | 50 |
-| <img class="shop-ico" src="/boutiques/icones/warden_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Warden | 500 |
-| <img class="shop-ico" src="/boutiques/icones/wither_skeleton_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Wither squelette | 85 |
+Pour élever le rang d'un autel de Soupegirl, entourez-le de ces matériaux. Les quantités sont dans la page [Adorations](/fritecraft/adorations/#le-rang-dun-autel). Les escaliers, les dalles et les murets d'un bloc sacré comptent aussi.
 
-## Manger
+### Blocs sacrés
 
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/beetroot.png" alt="" width="32" height="32" loading="lazy"> Betterave | 40 |
-| <img class="shop-ico" src="/boutiques/icones/rabbit_stew.png" alt="" width="32" height="32" loading="lazy"> Ragoût de lapin | 150 |
-| <img class="shop-ico" src="/boutiques/icones/beetroot_soup.png" alt="" width="32" height="32" loading="lazy"> Soupe de betteraves | 75 |
-| <img class="shop-ico" src="/boutiques/icones/mushroom_stew.png" alt="" width="32" height="32" loading="lazy"> Soupe de champignons | 75 |
+- <img class="shop-ico" src="/boutiques/icones/nether_bricks.png" alt="" width="32" height="32" loading="lazy"> Briques du Nether
+- <img class="shop-ico" src="/boutiques/icones/polished_blackstone_bricks.png" alt="" width="32" height="32" loading="lazy"> Pierre noire taillée
+- <img class="shop-ico" src="/boutiques/icones/polished_basalt.png" alt="" width="32" height="32" loading="lazy"> Basalte poli
+- <img class="shop-ico" src="/boutiques/icones/cut_copper.png" alt="" width="32" height="32" loading="lazy"> Cuivre taillé
+- Béton, laine et terre cuite émaillée de la couleur de sa bougie
 
-## Fondre ou cuire (fourneau)
+### Ornements
 
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/nether_brick.png" alt="" width="32" height="32" loading="lazy"> Brique du Nether | 1 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_scrap.png" alt="" width="32" height="32" loading="lazy"> Fragments de netherite | 50 |
+- <img class="shop-ico" src="/boutiques/icones/cauldron.png" alt="" width="32" height="32" loading="lazy"> Chaudron de lave
+- <img class="shop-ico" src="/boutiques/icones/campfire.png" alt="" width="32" height="32" loading="lazy"> Feu de camp
+- <img class="shop-ico" src="/boutiques/icones/copper_lantern.png" alt="" width="32" height="32" loading="lazy"> Lanterne en cuivre
+- <img class="shop-ico" src="/boutiques/icones/iron_chain.png" alt="" width="32" height="32" loading="lazy"> Chaîne en fer
+- Verre, vitres, tapis et bannières de la couleur de sa bougie
 
-## Fabriquer
+### Relique
 
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/netherite_boots.png" alt="" width="32" height="32" loading="lazy"> Bottes en netherite | 40 |
-| <img class="shop-ico" src="/boutiques/icones/nether_bricks.png" alt="" width="32" height="32" loading="lazy"> Briques du Nether | 2 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_helmet.png" alt="" width="32" height="32" loading="lazy"> Casque en netherite | 50 |
-| <img class="shop-ico" src="/boutiques/icones/fire_charge.png" alt="" width="32" height="32" loading="lazy"> Charge de feu | 20 |
-| <img class="shop-ico" src="/boutiques/icones/anvil.png" alt="" width="32" height="32" loading="lazy"> Enclume | 250 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_sword.png" alt="" width="32" height="32" loading="lazy"> Épée en netherite | 30 |
-| <img class="shop-ico" src="/boutiques/icones/dried_ghast.png" alt="" width="32" height="32" loading="lazy"> Ghast desséché | 150 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_axe.png" alt="" width="32" height="32" loading="lazy"> Hache en netherite | 30 |
-| <img class="shop-ico" src="/boutiques/icones/blast_furnace.png" alt="" width="32" height="32" loading="lazy"> Haut fourneau | 20 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_hoe.png" alt="" width="32" height="32" loading="lazy"> Houe en netherite | 30 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_leggings.png" alt="" width="32" height="32" loading="lazy"> Jambières en netherite | 70 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_ingot.png" alt="" width="32" height="32" loading="lazy"> Lingot de netherite | 200 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_shovel.png" alt="" width="32" height="32" loading="lazy"> Pelle en netherite | 30 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_pickaxe.png" alt="" width="32" height="32" loading="lazy"> Pioche en netherite | 30 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_chestplate.png" alt="" width="32" height="32" loading="lazy"> Plastron en netherite | 80 |
-| <img class="shop-ico" src="/boutiques/icones/rabbit_stew.png" alt="" width="32" height="32" loading="lazy"> Ragoût de lapin | 100 |
-| <img class="shop-ico" src="/boutiques/icones/beetroot_soup.png" alt="" width="32" height="32" loading="lazy"> Soupe de betteraves | 50 |
-| <img class="shop-ico" src="/boutiques/icones/mushroom_stew.png" alt="" width="32" height="32" loading="lazy"> Soupe de champignons | 50 |
-| <img class="shop-ico" src="/boutiques/icones/smithing_table.png" alt="" width="32" height="32" loading="lazy"> Table de forge | 3 |
-| <img class="shop-ico" src="/boutiques/icones/orange_dye.png" alt="" width="32" height="32" loading="lazy"> Teinture orange | 20 |
+Il en faut une pour un Temple, au choix :
 
-## Préparer des potions
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/magma_cream.png" alt="" width="32" height="32" loading="lazy"> Crème de magma | 50 |
-| <img class="shop-ico" src="/boutiques/icones/glowstone_dust.png" alt="" width="32" height="32" loading="lazy"> Poudre lumineuse | 20 |
-
-## Réparer
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/netherite_boots.png" alt="" width="32" height="32" loading="lazy"> Bottes en netherite | 40 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_helmet.png" alt="" width="32" height="32" loading="lazy"> Casque en netherite | 50 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_sword.png" alt="" width="32" height="32" loading="lazy"> Épée en netherite | 30 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_axe.png" alt="" width="32" height="32" loading="lazy"> Hache en netherite | 30 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_hoe.png" alt="" width="32" height="32" loading="lazy"> Houe en netherite | 30 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_leggings.png" alt="" width="32" height="32" loading="lazy"> Jambières en netherite | 70 |
-| <img class="shop-ico" src="/boutiques/icones/copper_shovel.png" alt="" width="32" height="32" loading="lazy"> Pelle en cuivre | 10 |
-| <img class="shop-ico" src="/boutiques/icones/diamond_shovel.png" alt="" width="32" height="32" loading="lazy"> Pelle en diamant | 30 |
-| <img class="shop-ico" src="/boutiques/icones/iron_shovel.png" alt="" width="32" height="32" loading="lazy"> Pelle en fer | 20 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_shovel.png" alt="" width="32" height="32" loading="lazy"> Pelle en netherite | 30 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_pickaxe.png" alt="" width="32" height="32" loading="lazy"> Pioche en netherite | 30 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_chestplate.png" alt="" width="32" height="32" loading="lazy"> Plastron en netherite | 80 |
-
-## Enchanter
-
-### Objets enchantés
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/netherite_boots.png" alt="" width="32" height="32" loading="lazy"> Bottes en netherite | 40 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_helmet.png" alt="" width="32" height="32" loading="lazy"> Casque en netherite | 50 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_sword.png" alt="" width="32" height="32" loading="lazy"> Épée en netherite | 30 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_axe.png" alt="" width="32" height="32" loading="lazy"> Hache en netherite | 30 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_hoe.png" alt="" width="32" height="32" loading="lazy"> Houe en netherite | 30 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_leggings.png" alt="" width="32" height="32" loading="lazy"> Jambières en netherite | 70 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_shovel.png" alt="" width="32" height="32" loading="lazy"> Pelle en netherite | 30 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_pickaxe.png" alt="" width="32" height="32" loading="lazy"> Pioche en netherite | 30 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_chestplate.png" alt="" width="32" height="32" loading="lazy"> Plastron en netherite | 80 |
-
-### Enchantements
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Aura de feu I | 50 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Aura de feu II | 75 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Flamme I | 75 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Protection contre le feu I | 25 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Protection contre le feu II | 50 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Protection contre le feu III | 75 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Protection contre le feu IV | 100 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Solidité I | 50 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Solidité II | 75 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Solidité III | 100 |
+- <img class="shop-ico" src="/boutiques/icones/anvil.png" alt="" width="32" height="32" loading="lazy"> Enclume
+- <img class="shop-ico" src="/boutiques/icones/netherite_block.png" alt="" width="32" height="32" loading="lazy"> Bloc de netherite
+- Retable de Soupegirl

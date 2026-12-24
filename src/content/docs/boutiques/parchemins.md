@@ -3,7 +3,7 @@ title: "Boutique Parchemins et grimoires"
 description: "Parchemins et grimoires : soins, réparations, savoirs… et un rayon interdit."
 sidebar:
   label: "Parchemins et grimoires"
-  order: 15
+  order: 18
 ---
 
 <!-- Page générée par generators/gen_boutiques.py depuis les fichiers de boutique : ne pas modifier à la main. -->

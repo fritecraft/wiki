@@ -33,7 +33,7 @@ Sur Fritecraft, chaque joueur honore **les neuf divinités à la fois**. Chacune
 Les divinités structurent toute la progression du serveur. Voici les systèmes qui leur sont liés, et la page où les retrouver.
 
 <nav class="fc-cartes" aria-label="Les systèmes liés aux divinités">
-<a href="/fritecraft/adorations/" style="--fc-c:#5e9e2b"><img src="/pages/accueil/experience_bottle.png" alt="" width="48" height="48"><span><b>Adorations</b><small>Neuf adorations qui progressent en même temps, selon vos actions</small></span></a>
+<a href="/fritecraft/adorations/" style="--fc-c:#5e9e2b"><img src="/pages/accueil/experience_bottle.png" alt="" width="48" height="48"><span><b>Adorations</b><small>Prières, offrandes et autels : honorer les neuf divinités</small></span></a>
 <a href="/boutiques/" style="--fc-c:#e0b000"><img src="/pages/accueil/barrel.png" alt="" width="48" height="48"><span><b>Boutiques</b><small>Une boutique par divinité, rangée par affinité</small></span></a>
 <a href="/talents/" style="--fc-c:#5e9e2b"><img src="/pages/accueil/iron_pickaxe.png" alt="" width="48" height="48"><span><b>Talents</b><small>Chaque divinité a ses talents favoris, qui progressent plus vite</small></span></a>
 <a href="/rangs/presentation/" style="--fc-c:#ffaa00"><img src="/theme/menu/rangs.png" alt="" width="48" height="48"><span><b>Rangs</b><small>Pour monter dans le clergé, il faut de l'adoration</small></span></a>

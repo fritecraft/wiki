@@ -23,7 +23,7 @@ Le staff juge selon l'esprit des règles, pas seulement selon leur lettre : ce q
 
 ## 2. Les divinités
 
-Les neuf divinités sont au cœur de Fritecraft : le [lore](/lore/divinites/), les [adorations](/fritecraft/adorations/) et les [rangs du clergé](/rangs/) en dépendent.
+Les neuf divinités sont au cœur de Fritecraft : le [lore](/lore/divinites/), les [adorations](/fritecraft/adorations/) et les [rangs du clergé](/rangs/presentation/) en dépendent.
 
 1. **Manquer de respect aux divinités est interdit.** Cela comprend : les insulter, les rendre obscènes ou les sexualiser (texte, skin, image, construction), se moquer d'elles pour rabaisser ceux qui jouent avec, se faire passer pour l'une d'elles (pseudo, skin, compte Discord), et dégrader leurs lieux sacrés, comme la Grande Cathédrale ou l'Île Divine.
 2. **Croire n'est pas obligatoire.** Vous pouvez jouer sans suivre le lore, sans chercher les adorations, sans monter dans les rangs et sans faire de jeu de rôle. Personne ne vous le reprochera, et vous ne le reprocherez pas aux autres.

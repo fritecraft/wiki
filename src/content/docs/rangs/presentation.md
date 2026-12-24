@@ -52,7 +52,7 @@ Dès que tout est réuni, le serveur vous propose le rang suivant : il suffit de
 | `/rankup` | Monter de rang quand tout est prêt |
 | `/playtime` | Votre temps de jeu |
 | `/mcstats` | Vos niveaux de talents et leur total |
-| `/jobs stats` | Vos niveaux d'adoration |
+| `/devotion` | Votre dévotion pour les neuf divinités |
 | `/balance` | Les émeraudes de votre compte |
 
 Dans les commandes, le nom du rang s'écrit sans accent : `pelerin`, `abbe`, `eveque`, `apotre`…

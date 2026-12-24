@@ -1,128 +1,59 @@
 ---
-title: "Adorations de Chocogirl"
-description: "Les actions qui rapportent de l'XP d'adoration à Chocogirl."
+title: "Adoration de Chocogirl"
+description: "Les offrandes que désire Chocogirl, sa bénédiction, ses talents favoris et les matériaux de son autel."
 sidebar:
   label: "Chocogirl"
   order: 8
 ---
 
-<!-- Page générée par generators/gen_adorations.py depuis adorations.yml : ne pas modifier à la main. -->
+<!-- Page générée par generators/gen_adorations.py depuis les réglages de fritegods : ne pas modifier à la main. -->
 
-Cacao, bois, arcs, montures. Retrouvez la déesse sur [sa page](/lore/chocogirl/) et le fonctionnement des niveaux dans la page [Adorations](/fritecraft/adorations/).
+Bois, forêts, tir à l'arc et montures. Retrouvez la déesse sur [sa page](/lore/chocogirl/), et le fonctionnement de la dévotion, des autels et des fêtes dans la page [Adorations](/fritecraft/adorations/).
 
-Chaque action ci-dessous fait gagner de l'XP d'adoration à **Chocogirl**. **63 actions** au total.
+| | |
+| --- | --- |
+| Bougie de son autel | <img class="shop-ico" src="/boutiques/icones/brown_candle.png" alt="" width="32" height="32" loading="lazy"> Bougie marron |
+| Bénédiction | Vision nocturne |
+| Talents favoris | [Archerie](/talents/combat/archerie/), [Bûcheronnage](/talents/recolte/bucheronnage/), [Herboristerie](/talents/recolte/herboristerie/), [Fonderie](/talents/artisanat/fonderie/) |
+| Une offrande | 60 points de dévotion |
 
-## Casser des blocs
+## Ses offrandes
 
-| Cible | XP |
+Chaque jour, Chocogirl désire **une** de ces offrandes, la même pour tous les joueurs. Un clic droit sur son autel vous dit laquelle.
+
+| Offrande | Quantité |
 | --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/allium.png" alt="" width="32" height="32" loading="lazy"> Allium | 10 |
-| <img class="shop-ico" src="/boutiques/icones/acacia_log.png" alt="" width="32" height="32" loading="lazy"> Bûche d'acacia | 3 |
-| <img class="shop-ico" src="/boutiques/icones/jungle_log.png" alt="" width="32" height="32" loading="lazy"> Bûche d'acajou | 3 |
-| <img class="shop-ico" src="/boutiques/icones/birch_log.png" alt="" width="32" height="32" loading="lazy"> Bûche de bouleau | 3 |
-| <img class="shop-ico" src="/boutiques/icones/oak_log.png" alt="" width="32" height="32" loading="lazy"> Bûche de chêne | 3 |
-| <img class="shop-ico" src="/boutiques/icones/dark_oak_log.png" alt="" width="32" height="32" loading="lazy"> Bûche de chêne noir | 3 |
-| <img class="shop-ico" src="/boutiques/icones/spruce_log.png" alt="" width="32" height="32" loading="lazy"> Bûche de sapin | 3 |
-| <img class="shop-ico" src="/boutiques/icones/cocoa_beans.png" alt="" width="32" height="32" loading="lazy"> Cacao (à maturité) | 15 |
-| <img class="shop-ico" src="/boutiques/icones/creaking_heart.png" alt="" width="32" height="32" loading="lazy"> Coeur de grinceur | 30 |
-| <img class="shop-ico" src="/boutiques/icones/warped_stem.png" alt="" width="32" height="32" loading="lazy"> Tige biscornue | 4 |
-| <img class="shop-ico" src="/boutiques/icones/crimson_stem.png" alt="" width="32" height="32" loading="lazy"> Tige carmin | 4 |
+| <img class="shop-ico" src="/boutiques/icones/bow.png" alt="" width="32" height="32" loading="lazy"> Arc | 4 |
+| <img class="shop-ico" src="/boutiques/icones/dark_oak_log.png" alt="" width="32" height="32" loading="lazy"> Bûche de chêne noir | 32 |
+| <img class="shop-ico" src="/boutiques/icones/cookie.png" alt="" width="32" height="32" loading="lazy"> Cookie | 128 |
+| <img class="shop-ico" src="/boutiques/icones/cocoa_beans.png" alt="" width="32" height="32" loading="lazy"> Fèves de cacao | 64 |
+| <img class="shop-ico" src="/boutiques/icones/arrow.png" alt="" width="32" height="32" loading="lazy"> Flèche | 64 |
+| <img class="shop-ico" src="/boutiques/icones/rabbit_hide.png" alt="" width="32" height="32" loading="lazy"> Peau de lapin | 16 |
+| <img class="shop-ico" src="/boutiques/icones/apple.png" alt="" width="32" height="32" loading="lazy"> Pomme | 32 |
+| <img class="shop-ico" src="/boutiques/icones/saddle.png" alt="" width="32" height="32" loading="lazy"> Selle | 4 |
 
-## Tuer des mobs
+## Construire son autel
 
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/ghast_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Ghast | 85 |
-| <img class="shop-ico" src="/boutiques/icones/creaking_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Grinceur | 50 |
-| <img class="shop-ico" src="/boutiques/icones/warden_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Warden | 500 |
-| <img class="shop-ico" src="/boutiques/icones/zombie_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Zombie | 15 |
-| <img class="shop-ico" src="/boutiques/icones/zombie_villager_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Zombie-villageois | 50 |
+Pour élever le rang d'un autel de Chocogirl, entourez-le de ces matériaux. Les quantités sont dans la page [Adorations](/fritecraft/adorations/#le-rang-dun-autel). Les escaliers, les dalles et les murets d'un bloc sacré comptent aussi.
 
-## Faire se reproduire des animaux
+### Blocs sacrés
 
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/camel_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Dromadaire | 25 |
-| <img class="shop-ico" src="/boutiques/icones/ocelot_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Ocelot | 50 |
+- <img class="shop-ico" src="/boutiques/icones/oak_planks.png" alt="" width="32" height="32" loading="lazy"> Planches de tous les bois
+- <img class="shop-ico" src="/boutiques/icones/stripped_oak_log.png" alt="" width="32" height="32" loading="lazy"> Bûches et bois écorcés
+- Béton, laine et terre cuite émaillée de la couleur de sa bougie
 
-## Apprivoiser des animaux
+### Ornements
 
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/ocelot_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> Ocelot | 50 |
+- <img class="shop-ico" src="/boutiques/icones/oak_sapling.png" alt="" width="32" height="32" loading="lazy"> Pousse d'arbre en pot
+- <img class="shop-ico" src="/boutiques/icones/fern.png" alt="" width="32" height="32" loading="lazy"> Fougère en pot
+- <img class="shop-ico" src="/boutiques/icones/target.png" alt="" width="32" height="32" loading="lazy"> Cible
+- <img class="shop-ico" src="/boutiques/icones/oak_shelf.png" alt="" width="32" height="32" loading="lazy"> Étagère
+- Verre, vitres, tapis et bannières de la couleur de sa bougie
 
-## Manger
+### Relique
 
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/cookie.png" alt="" width="32" height="32" loading="lazy"> Cookie | 12 |
+Il en faut une pour un Temple, au choix :
 
-## Fondre ou cuire (fourneau)
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/charcoal.png" alt="" width="32" height="32" loading="lazy"> Charbon de bois | 4 |
-
-## Fabriquer
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/crossbow.png" alt="" width="32" height="32" loading="lazy"> Arbalète | 25 |
-| <img class="shop-ico" src="/boutiques/icones/bow.png" alt="" width="32" height="32" loading="lazy"> Arc | 15 |
-| <img class="shop-ico" src="/boutiques/icones/cookie.png" alt="" width="32" height="32" loading="lazy"> Cookie | 8 |
-| <img class="shop-ico" src="/boutiques/icones/arrow.png" alt="" width="32" height="32" loading="lazy"> Flèche | 3 |
-| <img class="shop-ico" src="/boutiques/icones/red_sandstone.png" alt="" width="32" height="32" loading="lazy"> Grès rouge | 1 |
-| <img class="shop-ico" src="/boutiques/icones/diamond_axe.png" alt="" width="32" height="32" loading="lazy"> Hache en diamant | 20 |
-| <img class="shop-ico" src="/boutiques/icones/iron_axe.png" alt="" width="32" height="32" loading="lazy"> Hache en fer | 10 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_axe.png" alt="" width="32" height="32" loading="lazy"> Hache en netherite | 30 |
-| <img class="shop-ico" src="/boutiques/icones/warped_planks.png" alt="" width="32" height="32" loading="lazy"> Planches biscornues | 1 |
-| <img class="shop-ico" src="/boutiques/icones/crimson_planks.png" alt="" width="32" height="32" loading="lazy"> Planches carmin | 1 |
-| <img class="shop-ico" src="/boutiques/icones/acacia_planks.png" alt="" width="32" height="32" loading="lazy"> Planches d'acacia | 1 |
-| <img class="shop-ico" src="/boutiques/icones/jungle_planks.png" alt="" width="32" height="32" loading="lazy"> Planches d'acajou | 1 |
-| <img class="shop-ico" src="/boutiques/icones/birch_planks.png" alt="" width="32" height="32" loading="lazy"> Planches de bouleau | 1 |
-| <img class="shop-ico" src="/boutiques/icones/oak_planks.png" alt="" width="32" height="32" loading="lazy"> Planches de chêne | 1 |
-| <img class="shop-ico" src="/boutiques/icones/dark_oak_planks.png" alt="" width="32" height="32" loading="lazy"> Planches de chêne noir | 1 |
-| <img class="shop-ico" src="/boutiques/icones/spruce_planks.png" alt="" width="32" height="32" loading="lazy"> Planches de sapin | 1 |
-| <img class="shop-ico" src="/boutiques/icones/fletching_table.png" alt="" width="32" height="32" loading="lazy"> Table d'archerie | 1 |
-| <img class="shop-ico" src="/boutiques/icones/brown_dye.png" alt="" width="32" height="32" loading="lazy"> Teinture marron | 15 |
-
-## Réparer
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/crossbow.png" alt="" width="32" height="32" loading="lazy"> Arbalète | 50 |
-| <img class="shop-ico" src="/boutiques/icones/bow.png" alt="" width="32" height="32" loading="lazy"> Arc | 50 |
-| <img class="shop-ico" src="/boutiques/icones/copper_axe.png" alt="" width="32" height="32" loading="lazy"> Hache en cuivre | 5 |
-| <img class="shop-ico" src="/boutiques/icones/diamond_axe.png" alt="" width="32" height="32" loading="lazy"> Hache en diamant | 20 |
-| <img class="shop-ico" src="/boutiques/icones/iron_axe.png" alt="" width="32" height="32" loading="lazy"> Hache en fer | 10 |
-| <img class="shop-ico" src="/boutiques/icones/netherite_axe.png" alt="" width="32" height="32" loading="lazy"> Hache en netherite | 30 |
-
-## Enchanter
-
-### Objets enchantés
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/crossbow.png" alt="" width="32" height="32" loading="lazy"> Arbalète | 50 |
-| <img class="shop-ico" src="/boutiques/icones/bow.png" alt="" width="32" height="32" loading="lazy"> Arc | 50 |
-
-### Enchantements
-
-| Cible | XP |
-| --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Charge rapide I | 75 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Charge rapide II | 100 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Charge rapide III | 125 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Frappe I | 50 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Frappe II | 100 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Infinité I | 100 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Perforation I | 50 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Perforation II | 75 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Perforation III | 100 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Perforation IV | 125 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Puissance I | 50 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Puissance II | 75 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Puissance III | 100 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Puissance IV | 125 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Puissance V | 150 |
-| <img class="shop-ico" src="/boutiques/icones/enchanted_book.png" alt="" width="32" height="32" loading="lazy"> Tir multiple I | 100 |
+- <img class="shop-ico" src="/boutiques/icones/creaking_heart.png" alt="" width="32" height="32" loading="lazy"> Coeur de grinceur
+- <img class="shop-ico" src="/boutiques/icones/jukebox.png" alt="" width="32" height="32" loading="lazy"> Jukebox
+- Retable de Chocogirl

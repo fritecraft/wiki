@@ -8,14 +8,14 @@ L'économie de Fritecraft repose sur une seule monnaie : les **émeraudes**. Ell
 - des **émeraudes en poche** : de vrais objets, que l'on garde dans son inventaire ou dans ses coffres, comme dans le jeu de base, où les villageois échangent déjà contre des émeraudes. Neuf émeraudes forment un bloc d'émeraude ;
 - un **compte en banque**, compté en émeraudes, à virgules (par exemple 10,90 émeraudes).
 
-On passe librement de l'une à l'autre au [guichet de la banque](#la-banque). Les émeraudes se gagnent surtout en vendant ses butins dans les [boutiques](/boutiques/), et servent à y acheter des ressources, à commercer entre joueurs et à monter dans les [rangs](/rangs/presentation/).
+On passe librement de l'une à l'autre au [guichet de la banque](#la-banque). Les émeraudes se gagnent surtout en vendant ses butins dans les [boutiques](/boutiques/) et en livrant les commandes de ses [métiers](/metiers/), et servent à y acheter des ressources, à commercer entre joueurs et à monter dans les [rangs](/rangs/presentation/).
 
 ## La banque
 
 Chaque joueur a un compte en banque, ouvert dès sa première connexion, avec un solde de départ de **0 émeraude**.
 
 - **Le même compte partout** : votre compte est le même sur tous les mondes et tous les serveurs de Fritecraft. Ce que vous gagnez dans un monde vous attend dans tous les autres.
-- **Les boutiques, les quêtes et les récompenses** paient directement sur votre compte, et les achats en boutique y sont prélevés. Les centimes (0,25, 0,66…) y sont gardés : rien ne se perd dans les arrondis.
+- **Les boutiques, les métiers et les récompenses** paient directement sur votre compte, et les achats en boutique y sont prélevés. Les centimes (0,25, 0,66…) y sont gardés : rien ne se perd dans les arrondis.
 - **Rien ne se perd** : un achat ou un paiement se fait entièrement ou pas du tout. Si la banque ne répond pas, elle refuse l'opération et votre argent ne bouge pas.
 
 ### Le guichet
@@ -63,6 +63,10 @@ Une émeraude a de la valeur : au prix normal, la boutique vous donne deux émer
 Un objet se revend en général environ **quatre fois moins cher** qu'il ne s'achète : mieux vaut chercher ses ressources soi-même que les acheter. Les objets rares qui ne se fabriquent pas (disques, têtes…) s'achètent très cher, pour que les trouver reste une vraie récompense.
 
 Ces prix bougent en jeu : ils montent quand le stock d'un objet se vide et baissent quand il déborde. Le fonctionnement complet (stocks, plafond de ventes par jour, limites) est expliqué dans la [présentation des boutiques](/boutiques/).
+
+## Le travail des artisans
+
+Chaque joueur peut exercer deux [métiers](/metiers/). Chaque jour, ils demandent quelques livraisons, payées jusqu'à **deux fois** le prix de vente des boutiques : c'est le meilleur moyen de tirer un bon prix de ce que l'on fabrique. Les objets livrés remplissent les stocks, ce qui profite à tous les acheteurs.
 
 ## Et les villageois ?
 

@@ -3,7 +3,7 @@ title: "Boutique Bâtisseur"
 description: "Blocs de construction."
 sidebar:
   label: "Bâtisseur"
-  order: 10
+  order: 11
 ---
 
 <!-- Page générée par generators/gen_boutiques.py depuis les fichiers de boutique : ne pas modifier à la main. -->

@@ -29,6 +29,7 @@ FRITECRAFT = {
     'grimoire_cages': ('Grimoire des cages', '/pages/spawners/grimoire_cages.png'),
     'grimoire_funeste': ('Grimoire funeste', '/pages/spawners/grimoire_funeste.png'),
 }
+SANS_NIVEAU = {'silk_touch', 'aqua_affinity', 'flame', 'infinity', 'multishot', 'channeling'}   # un seul niveau dans le jeu
 NOMS = {'potion/water': "Fiole d'eau"}
 # Cuivre oxydé ou ciré : racheté au même prix que la version neuve, donc pas répété dans la page des objets rachetés.
 PATINE = re.compile(r'^minecraft:(waxed_)?(exposed_|weathered_|oxidized_)?(?<=_)\w*(copper|lightning_rod)\w*$')
@@ -60,6 +61,10 @@ def objet(L, ident):
             ignores.add(ident)  # objet pas encore documenté sur le wiki : ignoré (compléter FRITECRAFT pour le publier)
             return None, None
         return FRITECRAFT[cle]
+    if cle.startswith('enchanted_book/'):   # un livre = un enchantement à un niveau
+        ench, _, niveau = cle.split('/')[1].rpartition('_')
+        seul = ench in SANS_NIVEAU
+        return f"Livre {L[f'enchantment.minecraft.{ench}']}" + ('' if seul else ' ' + ga.roman(L, int(niveau))), ga.icone('enchanted_book')
     if cle in NOMS:
         return NOMS[cle], ga.icone(cle.split('/')[0])
     return ga.nom_objet(L, cle), ga.icone(cle)
@@ -223,7 +228,7 @@ Pour vendre sans passer par les menus :
 | <code>/sellhand</code> | Vend la pile que vous tenez en main. |
 | <code>/plafond</code> | Affiche vos ventes du jour et ce qu'il vous reste à vendre. |
 
-Hors des menus, chaque objet est vendu à la boutique qui le paie le mieux. Seuls les objets « neufs » se vendent : ni renommés, ni enchantés, ni abîmés.{lien_revente}
+Hors des menus, chaque objet est vendu à la boutique qui le paie le mieux. Seuls les objets « neufs » se vendent : ni renommés, ni enchantés, ni abîmés. Les livres enchantés font exception s'ils ne portent qu'un seul enchantement, au niveau de la [boutique](/boutiques/livres/) ; ils se vendent un par un, et <code>/sellall</code> les laisse dans votre sac.{lien_revente}
 
 ## Des prix qui suivent le stock
 
@@ -242,6 +247,7 @@ Les **butins rares** (disques, têtes, butins de monstres rares…) ne se fabriq
 - **Plafond du jour** : chaque joueur peut vendre pour un certain nombre d'émeraudes par jour, toutes boutiques confondues. Si une vente le dépasse, la partie qui passe est vendue et le reste vous est rendu.
 - **Limites par catégorie** : les ressources faciles à produire en grande quantité (cultures, bois, pierre, butins des fermes à monstres…) ont en plus une limite de piles vendues par jour, commune à toute leur catégorie. Elle est indiquée dans la colonne « Remarques » des boutiques et dans la description de l'objet en jeu. Là aussi, le surplus vous est rendu. Après chaque vente, le chat récapitule ce qui a été vendu et pour combien.
 
+- **Pour les artisans** : exercer un [métier](/metiers/) augmente la limite et le prix de vente des objets de ce métier.
 - **Chez les villageois** : les émeraudes qu'ils vous donnent ne comptent pas dans ce plafond, mais elles ont leur propre limite, voir [Économie et banque](/fritecraft/economie/).
 
 Le jour change à **4 h du matin** (heure de Paris) : plafond et limites repartent à zéro.

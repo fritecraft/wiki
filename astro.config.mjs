@@ -87,6 +87,7 @@ export default defineConfig({
         // Plugins écrits pour Fritecraft : une page par plugin (écrites à la main)
         { label: 'Plugins Fritecraft', autogenerate: { directory: 'plugins' } },
         { label: 'Packs', autogenerate: { directory: 'packs' } },
+        { label: 'Métiers', autogenerate: { directory: 'metiers' } },
         { label: 'Boutiques', autogenerate: { directory: 'boutiques' } },
         { label: 'Objets', autogenerate: { directory: 'objets' } },
         { label: 'Armes', autogenerate: { directory: 'armes' } },

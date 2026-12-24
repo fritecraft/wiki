@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
-"""Génère la section « Adorations » du wiki : une page par divinité avec les actions qui rapportent de l'XP d'adoration.
+"""Génère la section « Adorations » du wiki : une page par divinité (offrandes, bénédiction, talents favoris, construction de l'autel).
 
-Usage :  python3 generators/gen_adorations.py [chemin/vers/adorations.yml]
+Usage :  python3 generators/gen_adorations.py [dossier des réglages de fritegods]
 
-Source : code/adorations/adorations.yml (source unique des adorations, voir code/adorations/README.md). Les valeurs d'XP publiées
-sont celles du fichier (« experience » de chaque action), sans multiplicateur de niveau de métier.
-Les noms français viennent du fichier de langue du jeu 26.3 (téléchargé une fois dans generators/.cache, non commité) : objets, blocs,
-mobs, enchantements et disques de musique (titre du morceau).
+Source : les réglages du plugin des adorations (code/fritegods, fichiers divinites.yml, autels.yml et rangs.yml). Avant le 25/12/2026,
+cette section listait les actions de l'ancien plugin Jobs.
+La page « Adorations » (src/content/docs/fritecraft/adorations.md : dévotion, paliers, autels, fêtes) est écrite à la main : la
+relire quand un réglage change.
+Les noms français viennent du fichier de langue du jeu 26.3 (téléchargé une fois dans generators/.cache, non commité).
 Icônes : rendus d'inventaire de mc.nerothe.com (comme les boutiques), sinon dessinées depuis les textures du client 26.3
-(objets plats agrandis, blocs pleins en cube isométrique). Les icônes sont téléchargées une fois dans public/boutiques/icones/.
+(objets plats agrandis, blocs pleins en cube isométrique), dans public/boutiques/icones/.
+Ce fichier sert aussi de boîte à outils aux autres générateurs (lang, icone, nom_objet, tri_cle…).
 Les pages générées sont commitées ; ne PAS les éditer à la main.
 """
 import io, json, re, shutil, sys, urllib.error, urllib.request, zipfile
@@ -16,7 +18,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT.parent / 'code/adorations/adorations.yml'
+SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT.parent / 'code/fritegods/fritegods-plugin/src/main/resources'
 OUT = ROOT / 'src/content/docs/adorations'
 CACHE = ROOT / 'generators/.cache/fr_fr_26.3.json'
 VERSION = '26.3'
@@ -29,40 +31,28 @@ ICON_ALIAS = {'beetroots': 'beetroot', 'carrots': 'carrot', 'potatoes': 'potato'
               'sweet_berry_bush': 'sweet_berries', 'end_crystal_spawn_egg': 'end_crystal'}
 CUBES = {'potent_sulfur'}   # blocs pleins à dessiner en cube isométrique quand il n'existe pas de rendu
 
-DIVINITES = [  # identifiant Jobs -> (nom, thème en une phrase)
-    ('Frite', 'Fritegirl', "Or, butins de monstres, exploration, épées."),
-    ('Burger', 'Hamburgirl', "Armures, viandes, briques, terrain."),
-    ('Nuggets', 'Nuggetsgirl', "Cultures, animaux de ferme, laine, cuir."),
-    ('Soupe', 'Soupegirl', "Nether, lave, quartz, netherite."),
-    ('Soda', 'Sodagirl', "Océan, pêche, coraux."),
-    ('Candy', 'Candygirl', "Sucre, miel, gâteaux, baies, abeilles."),
-    ('Flurry', 'Flurrygirl', "Glace, neige, cavernes, minerais."),
-    ('Choco', 'Chocogirl', "Cacao, bois, arcs, montures."),
-    ('Faim', 'Hollowgirl', "La faim, la nourriture avariée."),
+DIVINITES = [  # identifiant de fritegods -> domaine en une phrase
+    ('fritegirl', "Combat, force et magie."),
+    ('hamburgirl', "Barbarie, résistance et terre."),
+    ('nuggetsgirl', "Paix, commerce, calme et agilité."),
+    ('soupegirl', "Réparation, feu et Nether."),
+    ('sodagirl', "Eau, océan, pêche et potions."),
+    ('candygirl', "Ruse, discrétion et l'End."),
+    ('flurrygirl', "Minage, TNT, glace et neige."),
+    ('chocogirl', "Bois, forêts, tir à l'arc et montures."),
+    ('hollowgirl', "Faim, mort et malédictions."),
 ]
-
-# section Jobs -> (titre de la rubrique, phrase d'introduction, genre de cible)
-SECTIONS = [
-    ('Break', "Casser des blocs", "Casser ces blocs.", 'bloc'),
-    ('TNTBreak', "Casser avec de la TNT", "Faire sauter ces blocs avec de la TNT.", 'bloc'),
-    ('Place', "Poser des blocs", "Poser ces blocs.", 'bloc'),
-    ('Collect', "Récolter dans les blocs", "Récolter dans ces blocs (baies, miel, compost…).", 'bloc'),
-    ('Brush', "Brosser", "Brosser ces blocs avec un pinceau.", 'bloc'),
-    ('Fish', "Pêcher", "Pêcher ces objets.", 'objet'),
-    ('Kill', "Tuer des mobs", "Tuer ces créatures.", 'mob'),
-    ('Breed', "Faire se reproduire des animaux", "Faire se reproduire ces animaux.", 'mob'),
-    ('Tame', "Apprivoiser des animaux", "Apprivoiser ces animaux.", 'mob'),
-    ('Milk', "Traire", "Traire ces animaux.", 'mob'),
-    ('Shear', "Tondre des moutons", "Tondre des moutons de ces couleurs.", 'couleur'),
-    ('Eat', "Manger", "Manger ces aliments.", 'objet'),
-    ('Bake', "Cuire (four, fumoir…)", "Faire cuire ces aliments.", 'objet'),
-    ('Smelt', "Fondre ou cuire (fourneau)", "Obtenir ces objets au fourneau.", 'objet'),
-    ('Craft', "Fabriquer", "Fabriquer ces objets.", 'objet'),
-    ('Brew', "Préparer des potions", "Préparer des potions avec ces ingrédients.", 'objet'),
-    ('Repair', "Réparer", "Réparer ces objets.", 'objet'),
-    ('Enchant', "Enchanter", "Enchanter ces objets, ou obtenir ces enchantements.", 'enchant'),
-]
-COULEURS = {'light_gray': 'light_gray', 'light_blue': 'light_blue'}
+TALENTS = {  # identifiant mcMMO -> (nom, page)
+    'acrobatics': ('Acrobaties', 'combat/acrobaties'), 'alchemy': ('Alchimie', 'artisanat/alchimie'), 'archery': ('Archerie', 'combat/archerie'),
+    'axes': ('Haches', 'combat/haches'), 'crossbows': ('Arbalètes', 'combat/arbaletes'), 'excavation': ('Excavation', 'recolte/excavation'),
+    'fishing': ('Pêche', 'recolte/peche'), 'herbalism': ('Herboristerie', 'recolte/herboristerie'), 'maces': ('Masses', 'combat/masses'),
+    'mining': ('Minage', 'recolte/minage'), 'repair': ('Réparation', 'artisanat/reparation'), 'smelting': ('Fonderie', 'artisanat/fonderie'),
+    'spears': ('Lances', 'combat/lances'), 'swords': ('Épées', 'combat/epees'), 'tridents': ('Tridents', 'combat/tridents'),
+    'woodcutting': ('Bûcheronnage', 'recolte/bucheronnage'),
+}
+# Icône affichée pour un matériau écrit avec « * » ou sans rendu d'objet.
+ICONES_MATERIAUX = {'*_planks': 'oak_planks', 'stripped_*': 'stripped_oak_log', 'potted_*_sapling': 'oak_sapling', '*_shelf': 'oak_shelf',
+                    '*shulker_box': 'shulker_box', 'water_cauldron': 'cauldron', 'lava_cauldron': 'cauldron'}
 
 
 def lang():
@@ -169,30 +159,6 @@ def nom_objet(L, ident):
     return ident
 
 
-def nom(L, genre, cle, section):
-    base = cle
-    m = re.match(r'^(.*?)-(\d+)$', cle)
-    suffixe = ''
-    if m:
-        base, n = m.group(1), int(m.group(2))
-        if genre == 'enchant':
-            k = base.lower()
-            nm = L.get(f'enchantment.minecraft.{k}')
-            if nm is None:
-                manquants.add(cle); nm = base
-            return nm + ' ' + roman(L, n), 'enchantement'
-        # ex. WHEAT-7, COCOA-4 : stade de croissance ; BEEHIVE-5 : niveau de miel
-        suffixe = ' (pleine de miel)' if base.lower() in ('beehive', 'bee_nest') else ' (à maturité)'
-    k = base.lower()
-    if genre == 'mob':
-        return L.get(f'entity.minecraft.{k}', nom_objet(L, base)), 'x'
-    if genre == 'couleur':
-        return L.get(f'color.minecraft.{k}', base), 'x'
-    if genre == 'enchant':
-        return nom_objet(L, base), 'objet'
-    return nom_objet(L, base) + suffixe, 'x'
-
-
 def fmt(x):
     s = f'{x:.2f}'.rstrip('0').rstrip('.')
     return s.replace('.', ',')
@@ -203,80 +169,111 @@ def tri_cle(s):
     return unicodedata.normalize('NFKD', s.lower()).encode('ascii', 'ignore').decode()
 
 
-def icone_ident(genre, cle, type_):
-    base = re.sub(r'-\d+$', '', cle).lower().replace(' ', '_')
-    if type_ == 'enchantement': return 'enchanted_book'
-    if genre == 'mob': return base + '_spawn_egg'
-    if genre == 'couleur': return base + '_wool'
-    return base
+def img(ident):
+    ic = icone(ident)
+    return f'<img class="shop-ico" src="{ic}" alt="" width="32" height="32" loading="lazy"> ' if ic else ''
 
 
-def tableau(lignes):
-    out = ['| Cible | XP |', '| --- | ---: |']
-    for n, xp, ic in lignes:
-        img = f'<img class="shop-ico" src="{ic}" alt="" width="32" height="32" loading="lazy"> ' if ic else ''
-        out.append(f'| {img}{n} | {fmt(xp)} |')
-    return '\n'.join(out)
+def materiau(L, noms, ident):
+    """« icône nom » d'un matériau d'autel, ou d'un objet religieux (fritecraft:…)."""
+    if ident.startswith('fritecraft:'):
+        return noms[ident]
+    ic = ICONES_MATERIAUX.get(ident, ident.removeprefix('potted_'))
+    return img(ic) + (noms.get(ident) or nom_objet(L, ident))
+
+
+def page(L, ordre, cle, domaine, div, autel, rangs, reglages):
+    nom, points = div['nom'], autel.get('points-offrande', reglages['points-offrande'])
+    couleur = div['bougie']
+    favoris = [f"[{TALENTS[f][0]}](/talents/{TALENTS[f][1]}/)" for f in div['favoris'] if f in TALENTS]
+    effet = L[f"effect.minecraft.{autel['benediction']}"] if autel.get('benediction') else None
+    offrandes = sorted(((nom_objet(L, o), o, q) for o, q in autel['offrandes'].items()), key=lambda x: tri_cle(x[0]))
+    mat = rangs['divinites'][cle]
+    liste = lambda ids: '\n'.join('- ' + materiau(L, rangs['noms'], i) for i in ids)
+    lignes = [f'| Bougie de son autel | {img(couleur + "_candle")}{nom_objet(L, couleur + "_candle")} |',
+              f'| Bénédiction | {effet or "aucune pour le moment"} |',
+              f"| Talents favoris | {', '.join(favoris) or 'aucun'} |",
+              f'| Une offrande | {points} points de dévotion |']
+    note = ("\n\nHollowgirl ne confie ni service ni quête, et n'a pas de jour sacré : ses offrandes rapportent davantage en échange."
+            if cle == 'hollowgirl' else '')
+    (OUT / f'{cle}.md').write_text(f'''---
+title: "Adoration de {nom}"
+description: "Les offrandes que désire {nom}, sa bénédiction, ses talents favoris et les matériaux de son autel."
+sidebar:
+  label: "{nom}"
+  order: {ordre}
+---
+
+<!-- Page générée par generators/gen_adorations.py depuis les réglages de fritegods : ne pas modifier à la main. -->
+
+{domaine} Retrouvez la déesse sur [sa page](/lore/{cle}/), et le fonctionnement de la dévotion, des autels et des fêtes dans la page [Adorations](/fritecraft/adorations/).
+
+| | |
+| --- | --- |
+{chr(10).join(lignes)}{note}
+
+## Ses offrandes
+
+Chaque jour, {nom} désire **une** de ces offrandes, la même pour tous les joueurs. Un clic droit sur son autel vous dit laquelle.
+
+| Offrande | Quantité |
+| --- | ---: |
+{chr(10).join(f"| {img(o)}{n} | {q} |" for n, o, q in offrandes)}
+
+## Construire son autel
+
+Pour élever le rang d'un autel de {nom}, entourez-le de ces matériaux. Les quantités sont dans la page [Adorations](/fritecraft/adorations/#le-rang-dun-autel). Les escaliers, les dalles et les murets d'un bloc sacré comptent aussi.
+
+### Blocs sacrés
+
+{liste(mat['sacres'])}
+- Béton, laine et terre cuite émaillée de la couleur de sa bougie
+
+### Ornements
+
+{liste(mat['ornements'])}
+- Verre, vitres, tapis et bannières de la couleur de sa bougie
+
+### Relique
+
+Il en faut une pour un Temple, au choix :
+
+{liste(mat['reliques'])}
+''', encoding='utf-8')
+    return nom, domaine, effet, couleur
 
 
 def main():
-    doc = yaml.safe_load(SRC.read_text(encoding='utf-8'))
+    lire = lambda f: yaml.safe_load((SRC / f).read_text(encoding='utf-8'))
+    divinites, autels, rangs = lire('divinites.yml')['divinites'], lire('autels.yml'), lire('rangs.yml')
     L = lang()
     if OUT.exists(): shutil.rmtree(OUT)
     OUT.mkdir(parents=True)
-    index = []
-    for ordre, (jid, nomdiv, theme) in enumerate(DIVINITES, start=1):
-        actions = doc['divinities'][jid].get('actions') or {}
-        corps, total = [], 0
-        sommaire = []
-        for sec, titre, intro, genre in SECTIONS:
-            entrees = actions.get(sec) or {}
-            if not entrees: continue
-            lignes, ench = [], []
-            for cle, val in entrees.items():
-                xp = (val or {}).get('experience')
-                if xp is None: continue
-                n, type_ = nom(L, genre, str(cle), sec)
-                ic = icone(icone_ident(genre, str(cle), type_))
-                (ench if type_ == 'enchantement' else lignes).append((n, xp, ic))
-                total += 1
-            lignes.sort(key=lambda t: tri_cle(t[0])); ench.sort(key=lambda t: tri_cle(t[0]))
-            corps.append(f'## {titre}\n')
-            if genre == 'enchant':
-                if lignes:
-                    corps.append("### Objets enchantés\n")
-                    corps.append(tableau(lignes) + '\n')
-                if ench:
-                    corps.append("### Enchantements\n")
-                    corps.append(tableau(ench) + '\n')
-            else:
-                corps.append(tableau(lignes) + '\n')
-            sommaire.append((titre, len(lignes) + len(ench)))
-        entete = (f'---\ntitle: "Adorations de {nomdiv}"\n'
-                  f'description: "Les actions qui rapportent de l\'XP d\'adoration à {nomdiv}."\n'
-                  f'sidebar:\n  label: "{nomdiv}"\n  order: {ordre}\n---\n\n'
-                  '<!-- Page générée par generators/gen_adorations.py depuis adorations.yml : ne pas modifier à la main. -->\n\n')
-        intro = (f"{theme} Retrouvez la déesse sur [sa page](/lore/{nomdiv.lower()}/) et le fonctionnement des niveaux dans la page "
-                 f"[Adorations](/fritecraft/adorations/).\n\n"
-                 f"Chaque action ci-dessous fait gagner de l'XP d'adoration à **{nomdiv}**. **{total} actions** au total.\n\n")
-        (OUT / f'{nomdiv.lower()}.md').write_text(entete + intro + '\n'.join(corps), encoding='utf-8')
-        index.append((nomdiv, theme, total, ordre))
-    idx = ['---', 'title: "Actions des adorations"',
-           'description: "Toutes les actions qui font gagner de l\'XP d\'adoration, par divinité."',
-           'sidebar:\n  label: "Présentation"\n  order: 0', '---', '',
-           '<!-- Page générée par generators/gen_adorations.py depuis adorations.yml : ne pas modifier à la main. -->', '',
-           "Chaque divinité récompense des actions précises : casser un bloc, tuer un mob, fabriquer, enchanter, pêcher… "
-           "Une page par divinité liste ces actions avec l'XP d'adoration qu'elles rapportent. "
-           "Le principe des adorations, les niveaux et leurs bonus sont expliqués dans la page [Adorations](/fritecraft/adorations/).", '',
-           '| Divinité | Thème | Actions |', '| --- | --- | ---: |']
-    for nomdiv, theme, total, _ in index:
-        idx.append(f'| [{nomdiv}](/adorations/{nomdiv.lower()}/) | {theme} | {total} |')
-    (OUT / 'index.md').write_text('\n'.join(idx) + '\n', encoding='utf-8')
+    index = [page(L, n, cle, domaine, divinites[cle], autels['divinites'][cle], rangs, autels['reglages'])
+             for n, (cle, domaine) in enumerate(DIVINITES, start=1)]
+    tableau = '\n'.join(f'| {img(couleur + "_candle")}[{nom}](/adorations/{nom.lower()}/) | {domaine} | {effet or "–"} |'
+                        for nom, domaine, effet, couleur in index)
+    (OUT / 'index.md').write_text(f'''---
+title: "Les autels des divinités"
+description: "Ce que chaque divinité désire en offrande, sa bénédiction et les matériaux de son autel."
+sidebar:
+  label: "Présentation"
+  order: 0
+---
+
+<!-- Page générée par generators/gen_adorations.py depuis les réglages de fritegods : ne pas modifier à la main. -->
+
+Chaque divinité a ses offrandes préférées, sa bénédiction et les matériaux qui lui plaisent autour de son autel. Une page par divinité les réunit. Le fonctionnement de la dévotion, des autels et des fêtes est expliqué dans la page [Adorations](/fritecraft/adorations/).
+
+| Divinité | Domaine | Bénédiction |
+| --- | --- | --- |
+{tableau}
+''', encoding='utf-8')
     if manquants_icones:
         print('Icônes introuvables (lignes sans icône) :', ', '.join(sorted(manquants_icones)))
     if manquants:
         print('Noms français manquants (affichés tels quels) :', ', '.join(sorted(manquants)))
-    print('Pages écrites :', len(index) + 1, '| actions :', sum(t for _, _, t, _ in index))
+    print('Pages écrites :', len(index) + 1)
 
 
 if __name__ == '__main__':

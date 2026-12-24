@@ -24,15 +24,16 @@ Tout ce qui récompense votre façon de jouer.
 
 <nav class="fc-cartes" aria-label="Progresser">
 <a href="/talents/" style="--fc-c:#5e9e2b"><img src="/pages/accueil/iron_pickaxe.png" alt="" width="48" height="48"><span><b>Talents</b><small>Combat, récolte, artisanat : 17 talents</small></span></a>
-<a href="/fritecraft/adorations/" style="--fc-c:#5e9e2b"><img src="/pages/accueil/experience_bottle.png" alt="" width="48" height="48"><span><b>Adorations</b><small>Progresser auprès de chaque divinité</small></span></a>
-<a href="/adorations/" style="--fc-c:#5e9e2b"><img src="/theme/menu/adorations.png" alt="" width="48" height="48"><span><b>Actions d’adoration</b><small>Ce qui rapporte de l’XP à chaque divinité</small></span></a>
+<a href="/fritecraft/adorations/" style="--fc-c:#5e9e2b"><img src="/pages/accueil/experience_bottle.png" alt="" width="48" height="48"><span><b>Adorations</b><small>Prier, offrir, construire son autel</small></span></a>
+<a href="/adorations/" style="--fc-c:#5e9e2b"><img src="/theme/menu/adorations.png" alt="" width="48" height="48"><span><b>Autels des divinités</b><small>Offrandes, bénédictions et matériaux de chacune</small></span></a>
 </nav>
 
 ## Commerce
 
-Les émeraudes et les boutiques.
+Les émeraudes, les métiers et les boutiques.
 
 <nav class="fc-cartes" aria-label="Commerce">
+<a href="/metiers/" style="--fc-c:#e0b000"><img src="/boutiques/icones/smithing_table.png" alt="" width="48" height="48"><span><b>Métiers</b><small>Onze artisans : livrer, vendre mieux, gagner des jetons</small></span></a>
 <a href="/boutiques/" style="--fc-c:#e0b000"><img src="/pages/accueil/barrel.png" alt="" width="48" height="48"><span><b>Boutiques</b><small>Acheter et vendre : prix, stocks et limites</small></span></a>
 <a href="/fritecraft/economie/" style="--fc-c:#e0b000"><img src="/pages/accueil/emerald.png" alt="" width="48" height="48"><span><b>Économie et banque</b><small>Les émeraudes, la banque et les paiements</small></span></a>
 </nav>

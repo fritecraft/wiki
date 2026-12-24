@@ -8,11 +8,11 @@ sidebar:
 
 <!-- Page générée par generators/gen_boutiques.py depuis les fichiers de boutique : ne pas modifier à la main. -->
 
-Les boutiques permettent d'acheter des ressources et de vendre vos butins contre des émeraudes, la monnaie de Fritecraft. Elles sont rangées par affinité : une boutique par divinité, et quelques boutiques pratiques (redstone, construction, décoration…). **15 boutiques, 421 objets.**
+Les boutiques permettent d'acheter des ressources et de vendre vos butins contre des émeraudes, la monnaie de Fritecraft. Elles sont rangées par affinité : une boutique par divinité, et quelques boutiques pratiques (redstone, construction, décoration…). **18 boutiques, 551 objets.**
 
 | Boutique | Contenu | Objets |
 | --- | --- | ---: |
-| <img class="shop-ico" src="/boutiques/icones/blue_candle.png" alt="" width="32" height="32" loading="lazy"> [Nuggetsgirl](/boutiques/nuggetsgirl/) | Outils de culture, produits animaux, cultures. | 38 |
+| <img class="shop-ico" src="/boutiques/icones/blue_candle.png" alt="" width="32" height="32" loading="lazy"> [Nuggetsgirl](/boutiques/nuggetsgirl/) | Outils de culture, produits animaux, cultures. | 40 |
 | <img class="shop-ico" src="/boutiques/icones/yellow_candle.png" alt="" width="32" height="32" loading="lazy"> [Fritegirl](/boutiques/fritegirl/) | Butins d'exploration et de monstres, objets en or. | 41 |
 | <img class="shop-ico" src="/boutiques/icones/red_candle.png" alt="" width="32" height="32" loading="lazy"> [Hamburgirl](/boutiques/hamburgirl/) | Protection, viandes, construction et terrain. | 28 |
 | <img class="shop-ico" src="/boutiques/icones/orange_candle.png" alt="" width="32" height="32" loading="lazy"> [Soupegirl](/boutiques/soupegirl/) | Objets du Nether. | 35 |
@@ -21,11 +21,14 @@ Les boutiques permettent d'acheter des ressources et de vendre vos butins contre
 | <img class="shop-ico" src="/boutiques/icones/purple_candle.png" alt="" width="32" height="32" loading="lazy"> [Candygirl](/boutiques/candygirl/) | Objets de l'End et nourritures sucrées. | 28 |
 | <img class="shop-ico" src="/boutiques/icones/light_blue_candle.png" alt="" width="32" height="32" loading="lazy"> [Flurrygirl](/boutiques/flurrygirl/) | Minerais, pierres et équipement d'exploration. | 39 |
 | <img class="shop-ico" src="/boutiques/icones/brown_candle.png" alt="" width="32" height="32" loading="lazy"> [Chocogirl](/boutiques/chocogirl/) | Arbres, jungle et équipement de chasseur. | 34 |
+| <img class="shop-ico" src="/boutiques/icones/oak_door.png" alt="" width="32" height="32" loading="lazy"> [Menuiserie](/boutiques/menuiserie/) | Portes, pancartes, étagères et coffres. | 37 |
 | <img class="shop-ico" src="/boutiques/icones/brick.png" alt="" width="32" height="32" loading="lazy"> [Bâtisseur](/boutiques/batisseur/) | Blocs de construction. | 20 |
 | <img class="shop-ico" src="/boutiques/icones/shears.png" alt="" width="32" height="32" loading="lazy"> [Atelier](/boutiques/atelier/) | Laine et tapis de toutes les couleurs. | 32 |
 | <img class="shop-ico" src="/boutiques/icones/flower_pot.png" alt="" width="32" height="32" loading="lazy"> [Décoration](/boutiques/decoration/) | Fleurs, bougies, lits et lumières. | 19 |
-| <img class="shop-ico" src="/boutiques/icones/anvil.png" alt="" width="32" height="32" loading="lazy"> [Outils et armures de base](/boutiques/outils/) | Outils et armures en fer et en cuivre. | 18 |
-| <img class="shop-ico" src="/boutiques/icones/redstone.png" alt="" width="32" height="32" loading="lazy"> [Redstone](/boutiques/redstone/) | Tout pour les circuits de redstone. | 25 |
+| <img class="shop-ico" src="/boutiques/icones/anvil.png" alt="" width="32" height="32" loading="lazy"> [Outils et armures de base](/boutiques/outils/) | Outils et armures en fer et en cuivre. | 21 |
+| <img class="shop-ico" src="/boutiques/icones/redstone.png" alt="" width="32" height="32" loading="lazy"> [Redstone](/boutiques/redstone/) | Tout pour les circuits de redstone. | 27 |
+| <img class="shop-ico" src="/boutiques/icones/light_blue_stained_glass.png" alt="" width="32" height="32" loading="lazy"> [Verrerie et béton](/boutiques/verrerie/) | Verres, vitres et béton de toutes les couleurs. | 50 |
+| <img class="shop-ico" src="/boutiques/icones/enchanting_table.png" alt="" width="32" height="32" loading="lazy"> [Livres enchantés](/boutiques/livres/) | Les livres des enchanteurs : outils, armures, armes et pêche. | 36 |
 | <img class="shop-ico" src="/boutiques/icones/lectern.png" alt="" width="32" height="32" loading="lazy"> [Parchemins et grimoires](/boutiques/parchemins/) | Parchemins et grimoires : soins, réparations, savoirs… et un rayon interdit. | 3 |
 
 ## Acheter et vendre
@@ -44,7 +47,7 @@ Pour vendre sans passer par les menus :
 | <code>/sellhand</code> | Vend la pile que vous tenez en main. |
 | <code>/plafond</code> | Affiche vos ventes du jour et ce qu'il vous reste à vendre. |
 
-Hors des menus, chaque objet est vendu à la boutique qui le paie le mieux. Seuls les objets « neufs » se vendent : ni renommés, ni enchantés, ni abîmés.
+Hors des menus, chaque objet est vendu à la boutique qui le paie le mieux. Seuls les objets « neufs » se vendent : ni renommés, ni enchantés, ni abîmés. Les livres enchantés font exception s'ils ne portent qu'un seul enchantement, au niveau de la [boutique](/boutiques/livres/) ; ils se vendent un par un, et <code>/sellall</code> les laisse dans votre sac.
 
 Certains objets courants (fleurs, petites plantes…) ne sont proposés dans aucune boutique mais se revendent quand même avec ces commandes : voir les [objets rachetés](/boutiques/revente/).
 
@@ -65,6 +68,7 @@ Les **butins rares** (disques, têtes, butins de monstres rares…) ne se fabriq
 - **Plafond du jour** : chaque joueur peut vendre pour un certain nombre d'émeraudes par jour, toutes boutiques confondues. Si une vente le dépasse, la partie qui passe est vendue et le reste vous est rendu.
 - **Limites par catégorie** : les ressources faciles à produire en grande quantité (cultures, bois, pierre, butins des fermes à monstres…) ont en plus une limite de piles vendues par jour, commune à toute leur catégorie. Elle est indiquée dans la colonne « Remarques » des boutiques et dans la description de l'objet en jeu. Là aussi, le surplus vous est rendu. Après chaque vente, le chat récapitule ce qui a été vendu et pour combien.
 
+- **Pour les artisans** : exercer un [métier](/metiers/) augmente la limite et le prix de vente des objets de ce métier.
 - **Chez les villageois** : les émeraudes qu'ils vous donnent ne comptent pas dans ce plafond, mais elles ont leur propre limite, voir [Économie et banque](/fritecraft/economie/).
 
 Le jour change à **4 h du matin** (heure de Paris) : plafond et limites repartent à zéro.
