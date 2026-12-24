@@ -46,7 +46,7 @@ Un bloc d'émeraude vaut **9 émeraudes**. On ne retire que des émeraudes enti�
 
 ## Ce que valent les émeraudes
 
-Une émeraude a de la valeur : les boutiques paient à peu près ce que paierait un villageois, un peu plus pour récompenser l'effort (par exemple un villageois donne une émeraude pour quatre lingots de fer, la boutique en donne deux). Quelques prix de référence, pour se faire une idée :
+Une émeraude a de la valeur : au prix normal, la boutique vous donne deux émeraudes pour quatre lingots de fer. Quelques prix de référence, pour se faire une idée :
 
 | Objet | Achat | Vente |
 | --- | ---: | ---: |
@@ -63,3 +63,13 @@ Une émeraude a de la valeur : les boutiques paient à peu près ce que paierait
 Un objet se revend en général environ **quatre fois moins cher** qu'il ne s'achète : mieux vaut chercher ses ressources soi-même que les acheter. Les objets rares qui ne se fabriquent pas (disques, têtes…) s'achètent très cher, pour que les trouver reste une vraie récompense.
 
 Ces prix bougent en jeu : ils montent quand le stock d'un objet se vide et baissent quand il déborde. Le fonctionnement complet (stocks, plafond de ventes par jour, limites) est expliqué dans la [présentation des boutiques](/boutiques/).
+
+## Et les villageois ?
+
+Les villageois et le marchand ambulant dépannent, sans remplacer les boutiques :
+
+- **ils achètent** vos ressources à la moitié du prix normal des boutiques (par exemple deux émeraudes pour huit lingots de fer) : c'est utile quand le stock d'une boutique déborde ou que votre plafond de ventes du jour est atteint ;
+- **ils vendent** les objets des boutiques un peu moins cher qu'elles, environ 20 % de moins, et proposent aussi des cartes, des livres enchantés et des bannières ;
+- **64 émeraudes par jour** au plus : c'est ce qu'un joueur peut recevoir des villageois et du marchand ambulant, tous mondes confondus. Au-delà, ils refusent l'échange et vous gardez vos objets. Leur acheter quelque chose reste sans limite. Le compte repart à zéro à 4 h du matin (heure de Paris).
+
+Le trident et les débris de netherite ne se trouvent pas chez eux : ce sont des récompenses d'exploration.

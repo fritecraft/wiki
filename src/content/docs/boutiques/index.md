@@ -8,7 +8,7 @@ sidebar:
 
 <!-- Page générée par generators/gen_boutiques.py depuis les fichiers de boutique : ne pas modifier à la main. -->
 
-Les boutiques permettent d'acheter des ressources et de vendre vos butins contre des émeraudes, la monnaie de Fritecraft. Elles sont rangées par affinité : une boutique par divinité, et quelques boutiques pratiques (redstone, construction, décoration…). **15 boutiques, 420 objets.**
+Les boutiques permettent d'acheter des ressources et de vendre vos butins contre des émeraudes, la monnaie de Fritecraft. Elles sont rangées par affinité : une boutique par divinité, et quelques boutiques pratiques (redstone, construction, décoration…). **15 boutiques, 421 objets.**
 
 | Boutique | Contenu | Objets |
 | --- | --- | ---: |
@@ -23,7 +23,7 @@ Les boutiques permettent d'acheter des ressources et de vendre vos butins contre
 | <img class="shop-ico" src="/boutiques/icones/brown_candle.png" alt="" width="32" height="32" loading="lazy"> [Chocogirl](/boutiques/chocogirl/) | Arbres, jungle et équipement de chasseur. | 34 |
 | <img class="shop-ico" src="/boutiques/icones/brick.png" alt="" width="32" height="32" loading="lazy"> [Bâtisseur](/boutiques/batisseur/) | Blocs de construction. | 20 |
 | <img class="shop-ico" src="/boutiques/icones/shears.png" alt="" width="32" height="32" loading="lazy"> [Atelier](/boutiques/atelier/) | Laine et tapis de toutes les couleurs. | 32 |
-| <img class="shop-ico" src="/boutiques/icones/flower_pot.png" alt="" width="32" height="32" loading="lazy"> [Décoration](/boutiques/decoration/) | Fleurs, bougies, lits et lumières. | 18 |
+| <img class="shop-ico" src="/boutiques/icones/flower_pot.png" alt="" width="32" height="32" loading="lazy"> [Décoration](/boutiques/decoration/) | Fleurs, bougies, lits et lumières. | 19 |
 | <img class="shop-ico" src="/boutiques/icones/anvil.png" alt="" width="32" height="32" loading="lazy"> [Outils et armures de base](/boutiques/outils/) | Outils et armures en fer et en cuivre. | 18 |
 | <img class="shop-ico" src="/boutiques/icones/redstone.png" alt="" width="32" height="32" loading="lazy"> [Redstone](/boutiques/redstone/) | Tout pour les circuits de redstone. | 25 |
 | <img class="shop-ico" src="/boutiques/icones/lectern.png" alt="" width="32" height="32" loading="lazy"> [Parchemins et grimoires](/boutiques/parchemins/) | Parchemins et grimoires : soins, réparations, savoirs… et un rayon interdit. | 3 |
@@ -54,6 +54,8 @@ Les stocks sont **communs à tous les joueurs** et à tous les mondes. Ce que le
 
 Les objets fabriqués n'ont pas de stock à eux : ils utilisent celui de leurs **matériaux**. Une torche est faite de charbon et d'un peu de bois, un bloc d'or de neuf lingots d'or : acheter un bloc d'or retire neuf lingots du stock, en vendre un en rajoute neuf. La description de l'objet en jeu indique de quoi il est fait et le stock de chaque matériau. Les matériaux d'une même vente sont additionnés avant d'être rajoutés au stock : un bâton vendu seul ne suffit pas à rajouter une bûche, mais une pile entière, si.
 
+Un objet fabriqué s'achète un peu plus cher que ses matériaux, et se revend ce que valent ses matériaux : fabriquer pour revendre ne rapporte donc rien de plus que vendre les matériaux eux-mêmes.
+
 Le prix suit ce stock : au stock normal, l'objet est au **prix de référence** indiqué dans ce wiki. Quand le stock se vide, le prix monte, jusqu'au double ; quand il est bien rempli, il baisse, jusqu'à la moitié. Un objet fait de plusieurs matériaux suit surtout le stock de son matériau le plus précieux. Le prix du moment et sa tendance sont affichés dans la description de l'objet. Acheter pour revendre plus tard n'est donc pas une source de profit. Quelques objets ont un prix fixe.
 
 Les **butins rares** (disques, têtes, butins de monstres rares…) ne se fabriquent pas : leur stock part de zéro, et on ne peut les acheter que si des joueurs en ont vendu.
@@ -62,5 +64,7 @@ Les **butins rares** (disques, têtes, butins de monstres rares…) ne se fabriq
 
 - **Plafond du jour** : chaque joueur peut vendre pour un certain nombre d'émeraudes par jour, toutes boutiques confondues. Le plafond augmente avec les [rangs](/rangs/presentation/). Si une vente le dépasse, la partie qui passe est vendue et le reste vous est rendu.
 - **Limites par catégorie** : les ressources faciles à produire en grande quantité (cultures, bois, pierre, butins des fermes à monstres…) ont en plus une limite de piles vendues par jour, commune à toute leur catégorie. Elle est indiquée dans la colonne « Remarques » des boutiques et dans la description de l'objet en jeu. Là aussi, le surplus vous est rendu. Après chaque vente, le chat récapitule ce qui a été vendu et pour combien.
+
+- **Chez les villageois** : les émeraudes qu'ils vous donnent ne comptent pas dans ce plafond, mais elles ont leur propre limite, voir [Économie et banque](/fritecraft/economie/).
 
 Le jour change à **4 h du matin** (heure de Paris) : plafond et limites repartent à zéro.

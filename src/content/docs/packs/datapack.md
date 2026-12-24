@@ -9,7 +9,7 @@ Le datapack de Fritecraft adapte certaines règles de Minecraft au serveur. Il f
 
 ## Les échanges des villageois
 
-Les échanges des villageois ont été entièrement refaits, métier par métier et niveau par niveau, et ceux du marchand ambulant ont été triés. Leurs prix vont de pair avec ceux des [boutiques](/boutiques/).
+Les échanges des villageois ont été entièrement refaits, métier par métier et niveau par niveau, et ceux du marchand ambulant ont été triés. Leurs prix vont de pair avec ceux des [boutiques](/boutiques/) : voir [Et les villageois ?](/fritecraft/economie/#et-les-villageois).
 
 ## Les succès
 
