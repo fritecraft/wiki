@@ -23,7 +23,7 @@ sidebar:
 <div><dt>Fidèles</dt><dd>Marchands, éleveurs, fermiers, voyageurs pacifiques</dd></div>
 </dl>
 </div>
-<img class="fc-portrait" src="/pages/divinites/skins/nuggetsgirl.webp?v=e6bf812b19" alt="Nuggetsgirl, en pied" title="Nuggetsgirl" width="93" height="220" loading="lazy">
+<img class="fc-portrait" src="/pages/divinites/skins/nuggetsgirl.webp?v=d3b3ca8b59" alt="Nuggetsgirl, en pied" title="Nuggetsgirl" width="92" height="220" loading="lazy">
 </div>
 
 Nuggetsgirl est la plus paisible des déesses. Elle ne porte pas d'arme et n'en a jamais voulu : là où les autres tranchent ou frappent, elle négocie, elle esquive, elle s'en va. On raconte qu'aucun être de Bouquenia n'a jamais réussi à l'attraper.

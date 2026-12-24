@@ -23,7 +23,7 @@ sidebar:
 <div><dt>Fidèles</dt><dd>Chasseurs, bûcherons, cavaliers, dresseurs</dd></div>
 </dl>
 </div>
-<img class="fc-portrait" src="/pages/divinites/skins/chocogirl.webp?v=660a500d08" alt="Chocogirl, en pied" title="Chocogirl" width="97" height="220" loading="lazy">
+<img class="fc-portrait" src="/pages/divinites/skins/chocogirl.webp?v=ee0580311d" alt="Chocogirl, en pied" title="Chocogirl" width="92" height="220" loading="lazy">
 </div>
 
 Chocogirl est la gourmandise faite déesse. Le cacao pousse dans les jungles, et c'est là, entre les troncs immenses et les lianes, qu'elle a établi son royaume : elle est la déesse des forêts, du bois et de ceux qui les parcourent.

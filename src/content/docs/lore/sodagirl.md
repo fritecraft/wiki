@@ -23,7 +23,7 @@ sidebar:
 <div><dt>Fidèles</dt><dd>Pêcheurs, marins, plongeurs, brasseurs de potions</dd></div>
 </dl>
 </div>
-<img class="fc-portrait" src="/pages/divinites/skins/sodagirl.webp?v=4125869a35" alt="Sodagirl, en pied" title="Sodagirl" width="97" height="220" loading="lazy">
+<img class="fc-portrait" src="/pages/divinites/skins/sodagirl.webp?v=a97ef0e8f3" alt="Sodagirl, en pied" title="Sodagirl" width="97" height="220" loading="lazy">
 </div>
 
 Sodagirl pétille. Déesse des boissons, de l'eau et de tout ce qui se boit, elle règne sur l'océan, les rivières et les fioles des alchimistes. Ses bulles remontent des abysses, et les marins disent qu'une mer calme est une mer où Sodagirl s'est endormie.

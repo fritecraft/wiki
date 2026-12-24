@@ -23,7 +23,7 @@ sidebar:
 <div><dt>Fidèles</dt><dd>Les affamés, les maudits, et quelques adorateurs que personne ne connaît</dd></div>
 </dl>
 </div>
-<img class="fc-portrait" src="/pages/divinites/skins/hollowgirl.webp?v=ed111aabfc" alt="Hollowgirl, en pied" title="Hollowgirl" width="94" height="220" loading="lazy">
+<img class="fc-portrait" src="/pages/divinites/skins/hollowgirl.webp?v=25315f6d1c" alt="Hollowgirl, en pied" title="Hollowgirl" width="97" height="220" loading="lazy">
 </div>
 
 Hollowgirl n'est pas une déesse comme les autres. Elle n'incarne aucun aliment : elle est leur absence. Son nom le dit : *hollow*, le creux. La faim, le vide, l'assiette qu'on ne remplira plus. Les huit déesses, si différentes soient-elles, s'accordent sur un point : Hollowgirl est leur ennemie commune.

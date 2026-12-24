@@ -23,7 +23,7 @@ sidebar:
 <div><dt>Fidèles</dt><dd>Barbares, terrassiers, fondeurs, bâtisseurs</dd></div>
 </dl>
 </div>
-<img class="fc-portrait" src="/pages/divinites/skins/hamburgirl.webp?v=d48893e846" alt="Hamburgirl, en pied" title="Hamburgirl" width="97" height="220" loading="lazy">
+<img class="fc-portrait" src="/pages/divinites/skins/hamburgirl.webp?v=bb8347cb0f" alt="Hamburgirl, en pied" title="Hamburgirl" width="97" height="220" loading="lazy">
 </div>
 
 Hamburgirl est apparue vers 2014, avec les autres déesses venues étoffer la mythologie de Bouquenia. Elle est aussi solide que ses sandwichs : couche sur couche, du pain, de la viande, et une résistance à toute épreuve.

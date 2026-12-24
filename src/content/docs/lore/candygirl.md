@@ -23,7 +23,7 @@ sidebar:
 <div><dt>Fidèles</dt><dd>Voleurs, espions, farceurs, voyageurs de l’End</dd></div>
 </dl>
 </div>
-<img class="fc-portrait" src="/pages/divinites/skins/candygirl.webp?v=09ab170b02" alt="Candygirl, en pied" title="Candygirl" width="97" height="220" loading="lazy">
+<img class="fc-portrait" src="/pages/divinites/skins/candygirl.webp?v=e8e17cbaa3" alt="Candygirl, en pied" title="Candygirl" width="97" height="220" loading="lazy">
 </div>
 
 Candygirl a le sourire d'une confiserie et le cœur d'une voleuse. Déesse de la ruse et de la discrétion, elle protège ceux qui avancent sans bruit : voleurs, espions, farceurs, et tous ceux qui préfèrent ne pas être vus.

@@ -23,7 +23,7 @@ sidebar:
 <div><dt>Fidèles</dt><dd>Forgerons, réparateurs, explorateurs du Nether</dd></div>
 </dl>
 </div>
-<img class="fc-portrait" src="/pages/divinites/skins/soupegirl.webp?v=704d5a7f80" alt="Soupegirl, en pied" title="Soupegirl" width="97" height="220" loading="lazy">
+<img class="fc-portrait" src="/pages/divinites/skins/soupegirl.webp?v=cea9d2e590" alt="Soupegirl, en pied" title="Soupegirl" width="97" height="220" loading="lazy">
 </div>
 
 Une soupe, c'est ce qu'on fait avec les restes : on rassemble ce qui était dispersé, on laisse mijoter, et tout redevient bon. Soupegirl est ainsi la déesse de la réparation et du raccommodage. Elle recoud ce qui est déchiré, ressoude ce qui est brisé et rend aux outils usés leur éclat d'origine. Ses fidèles tiennent l'enchantement Raccommodage pour l'un de ses dons.

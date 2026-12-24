@@ -17,15 +17,15 @@ Sur Fritecraft, chaque joueur honore **les neuf divinités à la fois**. Chacune
 </figure>
 
 <nav class="fc-pantheon" aria-label="Les neuf divinités">
-<a href="/lore/nuggetsgirl/" style="--fc-c:#3c44aa"><img class="fc-avatar" src="/pages/divinites/skins/nuggetsgirl-tete.webp?v=68ec64ba3c" alt="" width="48" height="48" loading="lazy"><span><b>Nuggetsgirl</b><small>Pacifisme et commerce</small></span></a>
+<a href="/lore/nuggetsgirl/" style="--fc-c:#3c44aa"><img class="fc-avatar" src="/pages/divinites/skins/nuggetsgirl-tete.webp?v=44263d13ac" alt="" width="48" height="48" loading="lazy"><span><b>Nuggetsgirl</b><small>Pacifisme et commerce</small></span></a>
 <a href="/lore/fritegirl/" style="--fc-c:#fed83d"><img class="fc-avatar" src="/pages/divinites/skins/fritegirl-tete.webp?v=6e89c8e77d" alt="" width="48" height="48" loading="lazy"><span><b>Fritegirl</b><small>Combat, force et magie</small></span></a>
-<a href="/lore/hamburgirl/" style="--fc-c:#b02e26"><img class="fc-avatar" src="/pages/divinites/skins/hamburgirl-tete.webp?v=6343a9e6d1" alt="" width="48" height="48" loading="lazy"><span><b>Hamburgirl</b><small>Barbarie, résistance et terre</small></span></a>
-<a href="/lore/soupegirl/" style="--fc-c:#f9801d"><img class="fc-avatar" src="/pages/divinites/skins/soupegirl-tete.webp?v=853b7ae58f" alt="" width="48" height="48" loading="lazy"><span><b>Soupegirl</b><small>Réparation et feu</small></span></a>
-<a href="/lore/sodagirl/" style="--fc-c:#80c71f"><img class="fc-avatar" src="/pages/divinites/skins/sodagirl-tete.webp?v=a60dc80193" alt="" width="48" height="48" loading="lazy"><span><b>Sodagirl</b><small>L’eau, la mer et les potions</small></span></a>
-<a href="/lore/candygirl/" style="--fc-c:#8932b8"><img class="fc-avatar" src="/pages/divinites/skins/candygirl-tete.webp?v=9cabc028f2" alt="" width="48" height="48" loading="lazy"><span><b>Candygirl</b><small>Ruse et discrétion</small></span></a>
-<a href="/lore/flurrygirl/" style="--fc-c:#3ab3da"><img class="fc-avatar" src="/pages/divinites/skins/flurrygirl-tete.webp?v=0ae4254a72" alt="" width="48" height="48" loading="lazy"><span><b>Flurrygirl</b><small>Minage, explosifs et glace</small></span></a>
-<a href="/lore/chocogirl/" style="--fc-c:#835432"><img class="fc-avatar" src="/pages/divinites/skins/chocogirl-tete.webp?v=697b34f9f2" alt="" width="48" height="48" loading="lazy"><span><b>Chocogirl</b><small>Forêts, chasse et montures</small></span></a>
-<a href="/lore/hollowgirl/" style="--fc-c:#4b4452"><img class="fc-avatar" src="/pages/divinites/skins/hollowgirl-tete.webp?v=fb3158615d" alt="" width="48" height="48" loading="lazy"><span><b>Hollowgirl</b><small>La Faim, la mort, les malédictions</small></span></a>
+<a href="/lore/hamburgirl/" style="--fc-c:#b02e26"><img class="fc-avatar" src="/pages/divinites/skins/hamburgirl-tete.webp?v=87e957957d" alt="" width="48" height="48" loading="lazy"><span><b>Hamburgirl</b><small>Barbarie, résistance et terre</small></span></a>
+<a href="/lore/soupegirl/" style="--fc-c:#f9801d"><img class="fc-avatar" src="/pages/divinites/skins/soupegirl-tete.webp?v=785f68b045" alt="" width="48" height="48" loading="lazy"><span><b>Soupegirl</b><small>Réparation et feu</small></span></a>
+<a href="/lore/sodagirl/" style="--fc-c:#80c71f"><img class="fc-avatar" src="/pages/divinites/skins/sodagirl-tete.webp?v=4e336264f0" alt="" width="48" height="48" loading="lazy"><span><b>Sodagirl</b><small>L’eau, la mer et les potions</small></span></a>
+<a href="/lore/candygirl/" style="--fc-c:#8932b8"><img class="fc-avatar" src="/pages/divinites/skins/candygirl-tete.webp?v=af993b9907" alt="" width="48" height="48" loading="lazy"><span><b>Candygirl</b><small>Ruse et discrétion</small></span></a>
+<a href="/lore/flurrygirl/" style="--fc-c:#3ab3da"><img class="fc-avatar" src="/pages/divinites/skins/flurrygirl-tete.webp?v=02d77dc185" alt="" width="48" height="48" loading="lazy"><span><b>Flurrygirl</b><small>Minage, explosifs et glace</small></span></a>
+<a href="/lore/chocogirl/" style="--fc-c:#835432"><img class="fc-avatar" src="/pages/divinites/skins/chocogirl-tete.webp?v=96039cf5b2" alt="" width="48" height="48" loading="lazy"><span><b>Chocogirl</b><small>Forêts, chasse et montures</small></span></a>
+<a href="/lore/hollowgirl/" style="--fc-c:#4b4452"><img class="fc-avatar" src="/pages/divinites/skins/hollowgirl-tete.webp?v=724fe58479" alt="" width="48" height="48" loading="lazy"><span><b>Hollowgirl</b><small>La Faim, la mort, les malédictions</small></span></a>
 </nav>
 
 ## Ce que les divinités apportent en jeu

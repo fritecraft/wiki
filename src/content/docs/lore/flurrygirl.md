@@ -23,7 +23,7 @@ sidebar:
 <div><dt>Fidèles</dt><dd>Mineurs, artificiers, explorateurs des cavernes</dd></div>
 </dl>
 </div>
-<img class="fc-portrait" src="/pages/divinites/skins/flurrygirl.webp?v=4a6f3c538f" alt="Flurrygirl, en pied" title="Flurrygirl" width="97" height="220" loading="lazy">
+<img class="fc-portrait" src="/pages/divinites/skins/flurrygirl.webp?v=af9bf89a46" alt="Flurrygirl, en pied" title="Flurrygirl" width="97" height="220" loading="lazy">
 </div>
 
 Flurrygirl creuse. Avec la cuillère divine qui lui sert de pioche, elle s'enfonce dans la roche comme dans de la crème glacée, toujours plus loin, toujours plus profond. Déesse du minage, elle guide tous ceux qui manient la pioche et rêvent de filons de diamant.
