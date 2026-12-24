@@ -164,6 +164,6 @@ Les nombres vont du **plus petit** au **plus grand** relevé dans le monde resso
 
 ## Crédits
 
-Les structures montrées ici viennent de [Dungeons and Taverns](https://modrinth.com/datapack/dungeons-and-taverns), créé par **Nova_Ember** et ses contributeurs, et de [Terralith](https://modrinth.com/datapack/terralith), créé par **Stardust Labs**. Les images ont été réalisées pour le wiki de Fritecraft.'''
+Les structures montrées ici viennent de [Dungeons and Taverns](https://modrinth.com/datapack/dungeons-and-taverns), créé par **Nova_Ember** et ses contributeurs, ainsi que de [Terralith](https://modrinth.com/datapack/terralith) et [Nullscape](https://modrinth.com/datapack/nullscape), créés par **Stardust Labs**. Les épaves et les ruines sous-marines sont celles du jeu. Les images ont été réalisées pour le wiki de Fritecraft.'''
 (OUT / 'index.md').write_text(page('Les structures', 'Aperçu des villages, donjons et ruines à découvrir dans le monde ressources.', 0, intro), encoding='utf-8')
 print(total, 'aperçus,', len(familles), 'familles', '(brouillon)' if BROUILLON else '(publié)')

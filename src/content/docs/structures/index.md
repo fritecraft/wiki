@@ -7,7 +7,7 @@ sidebar:
 
 <!-- Page générée par generators/gen_structures.py : ne pas modifier à la main. -->
 
-Pour pimenter l'exploration, Fritecraft ajoute des **structures personnalisées** au **monde ressources** : villages, donjons, ruines et repaires, jusque dans le Nether et l'End. Cette section en montre **147 aperçus**, pour vous donner envie de partir. À vous de les trouver : aucune coordonnée ici !
+Pour pimenter l'exploration, Fritecraft ajoute des **structures personnalisées** au **monde ressources** : villages, donjons, ruines et repaires, jusque dans le Nether et l'End. Cette section en montre **154 aperçus**, pour vous donner envie de partir. À vous de les trouver : aucune coordonnée ici !
 
 <div class="fc-structures">
 <figure><a href="/structures/villages/"><img src="/pages/structures/tavern_cherry.webp?v=c7627020" alt="" width="1000" height="736" loading="lazy"></a><figcaption><a href="/structures/villages/"><strong>Villages et lieux habités</strong></a><small>41 aperçus</small></figcaption></figure>
@@ -17,9 +17,9 @@ Pour pimenter l'exploration, Fritecraft ajoute des **structures personnalisées*
 <figure><a href="/structures/campements/"><img src="/pages/structures/badlands_miner_outpost.webp?v=7a31d90c" alt="" width="1000" height="342" loading="lazy"></a><figcaption><a href="/structures/campements/"><strong>Campements et avant-postes</strong></a><small>5 aperçus</small></figcaption></figure>
 <figure><a href="/structures/donjons/"><img src="/pages/structures/toxic_lair.webp?v=c5c80ef4" alt="" width="1000" height="787" loading="lazy"></a><figcaption><a href="/structures/donjons/"><strong>Donjons et repaires</strong></a><small>12 aperçus</small></figcaption></figure>
 <figure><a href="/structures/souterrains/"><img src="/pages/structures/underground_house.webp?v=7a752016" alt="" width="567" height="441" loading="lazy"></a><figcaption><a href="/structures/souterrains/"><strong>Mines et souterrains</strong></a><small>15 aperçus</small></figcaption></figure>
-<figure><a href="/structures/mers/"><img src="/pages/structures/minecraft_monument.webp?v=07d79d72" alt="" width="1000" height="867" loading="lazy"></a><figcaption><a href="/structures/mers/"><strong>Mers et côtes</strong></a><small>2 aperçus</small></figcaption></figure>
+<figure><a href="/structures/mers/"><img src="/pages/structures/minecraft_monument.webp?v=07d79d72" alt="" width="1000" height="867" loading="lazy"></a><figcaption><a href="/structures/mers/"><strong>Mers et côtes</strong></a><small>6 aperçus</small></figcaption></figure>
 <figure><a href="/structures/nether/"><img src="/pages/structures/nether_skeleton_camp_warped.webp?v=8b7806f2" alt="" width="892" height="795" loading="lazy"></a><figcaption><a href="/structures/nether/"><strong>Nether</strong></a><small>17 aperçus</small></figcaption></figure>
-<figure><a href="/structures/end/"><img src="/pages/structures/end_castle.webp?v=9264e6b1" alt="" width="1000" height="656" loading="lazy"></a><figcaption><a href="/structures/end/"><strong>End</strong></a><small>3 aperçus</small></figcaption></figure>
+<figure><a href="/structures/end/"><img src="/pages/structures/end_castle.webp?v=9264e6b1" alt="" width="1000" height="656" loading="lazy"></a><figcaption><a href="/structures/end/"><strong>End</strong></a><small>6 aperçus</small></figcaption></figure>
 </div>
 
 ## Bon à savoir
@@ -49,4 +49,4 @@ Les nombres vont du **plus petit** au **plus grand** relevé dans le monde resso
 
 ## Crédits
 
-Les structures montrées ici viennent de [Dungeons and Taverns](https://modrinth.com/datapack/dungeons-and-taverns), créé par **Nova_Ember** et ses contributeurs, et de [Terralith](https://modrinth.com/datapack/terralith), créé par **Stardust Labs**. Les images ont été réalisées pour le wiki de Fritecraft.
+Les structures montrées ici viennent de [Dungeons and Taverns](https://modrinth.com/datapack/dungeons-and-taverns), créé par **Nova_Ember** et ses contributeurs, ainsi que de [Terralith](https://modrinth.com/datapack/terralith) et [Nullscape](https://modrinth.com/datapack/nullscape), créés par **Stardust Labs**. Les épaves et les ruines sous-marines sont celles du jeu. Les images ont été réalisées pour le wiki de Fritecraft.

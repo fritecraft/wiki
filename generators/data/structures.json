@@ -3698,6 +3698,109 @@
     ]
    },
    {
+    "id": "epave",
+    "nom": "Épave",
+    "indice": "Un navire au fond de l'eau",
+    "nombre": 316,
+    "images": [
+     {
+      "nom": "minecraft_shipwreck",
+      "largeur": 578,
+      "hauteur": 347,
+      "nombre": 316,
+      "contenu": {
+       "exemplaires": 290,
+       "coffres": {
+        "min": 1,
+        "median": 2.0,
+        "moyenne": 2.2,
+        "max": 4,
+        "avec": 290
+       },
+       "tonneaux": {
+        "min": 0,
+        "median": 0.0,
+        "moyenne": 0.0,
+        "max": 1,
+        "avec": 1
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "epave_echouee",
+    "nom": "Épave échouée",
+    "indice": "Un navire échoué sur la plage",
+    "nombre": 37,
+    "images": [
+     {
+      "nom": "minecraft_shipwreck_beached",
+      "largeur": 576,
+      "hauteur": 507,
+      "nombre": 37,
+      "contenu": {
+       "exemplaires": 33,
+       "coffres": {
+        "min": 1,
+        "median": 2,
+        "moyenne": 2.1,
+        "max": 3,
+        "avec": 33
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "ruines_froides",
+    "nom": "Ruines sous-marines",
+    "indice": "Des pierres sous les vagues",
+    "nombre": 278,
+    "images": [
+     {
+      "nom": "minecraft_ocean_ruin_cold",
+      "largeur": 406,
+      "hauteur": 447,
+      "nombre": 278,
+      "contenu": {
+       "exemplaires": 254,
+       "coffres": {
+        "min": 0,
+        "median": 1.0,
+        "moyenne": 2.8,
+        "max": 11,
+        "avec": 253
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "ruines_chaudes",
+    "nom": "Ruines des mers chaudes",
+    "indice": "Du grès sous les mers chaudes",
+    "nombre": 134,
+    "images": [
+     {
+      "nom": "minecraft_ocean_ruin_warm",
+      "largeur": 720,
+      "hauteur": 661,
+      "nombre": 134,
+      "contenu": {
+       "exemplaires": 123,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 2.1,
+        "max": 9,
+        "avec": 123
+       }
+      }
+     }
+    ]
+   },
+   {
     "id": "ruine_conduit",
     "nom": "Ruine de conduit",
     "indice": "Un conduit oublié",
@@ -4417,6 +4520,57 @@
         "max": 1,
         "avec": 20
        }
+      }
+     }
+    ]
+   },
+   {
+    "id": "vaisseau_ecrase",
+    "nom": "Vaisseau écrasé",
+    "indice": "Il est tombé du ciel",
+    "nombre": 71,
+    "images": [
+     {
+      "nom": "nullscape_crashed_ship",
+      "largeur": 568,
+      "hauteur": 697,
+      "nombre": 71,
+      "contenu": {
+       "exemplaires": 70
+      }
+     }
+    ]
+   },
+   {
+    "id": "squelette_dragon",
+    "nom": "Squelette de dragon",
+    "indice": "Les os d'un ancien dragon",
+    "nombre": 108,
+    "images": [
+     {
+      "nom": "nullscape_dragon_skeleton",
+      "largeur": 862,
+      "hauteur": 550,
+      "nombre": 108,
+      "contenu": {
+       "exemplaires": 100
+      }
+     }
+    ]
+   },
+   {
+    "id": "faille",
+    "nom": "Faille",
+    "indice": "Le vide s'est ouvert ici",
+    "nombre": 15,
+    "images": [
+     {
+      "nom": "nullscape_rift",
+      "largeur": 399,
+      "hauteur": 297,
+      "nombre": 15,
+      "contenu": {
+       "exemplaires": 15
       }
      }
     ]
