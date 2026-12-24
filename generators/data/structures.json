@@ -3,6 +3,126 @@
   "nom": "Villages et lieux habités",
   "cases": [
    {
+    "id": "village_plaines",
+    "nom": "Village des plaines",
+    "indice": "Des maisons au milieu des prés",
+    "nombre": 48,
+    "images": [
+     {
+      "nom": "minecraft_village_plains",
+      "largeur": 1000,
+      "hauteur": 611,
+      "nombre": 48,
+      "contenu": {
+       "exemplaires": 44,
+       "coffres": {
+        "min": 0,
+        "median": 2.0,
+        "moyenne": 1.9,
+        "max": 5,
+        "avec": 34
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "village_desert",
+    "nom": "Village du désert",
+    "indice": "Des maisons de grès",
+    "nombre": 12,
+    "images": [
+     {
+      "nom": "minecraft_village_desert",
+      "largeur": 1000,
+      "hauteur": 713,
+      "nombre": 12,
+      "contenu": {
+       "exemplaires": 12,
+       "coffres": {
+        "min": 0,
+        "median": 2.0,
+        "moyenne": 2.3,
+        "max": 7,
+        "avec": 11
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "village_savane",
+    "nom": "Village de la savane",
+    "indice": "Des toits d'acacia au soleil",
+    "nombre": 17,
+    "images": [
+     {
+      "nom": "minecraft_village_savanna",
+      "largeur": 1000,
+      "hauteur": 544,
+      "nombre": 17,
+      "contenu": {
+       "exemplaires": 15,
+       "coffres": {
+        "min": 1,
+        "median": 4,
+        "moyenne": 3.8,
+        "max": 10,
+        "avec": 15
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "village_taiga",
+    "nom": "Village de la taïga",
+    "indice": "Des maisons parmi les sapins",
+    "nombre": 16,
+    "images": [
+     {
+      "nom": "minecraft_village_taiga",
+      "largeur": 1000,
+      "hauteur": 500,
+      "nombre": 16,
+      "contenu": {
+       "exemplaires": 16,
+       "coffres": {
+        "min": 1,
+        "median": 6.0,
+        "moyenne": 5.6,
+        "max": 10,
+        "avec": 16
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "village_neige",
+    "nom": "Village enneigé",
+    "indice": "Des maisons sous la neige",
+    "nombre": 2,
+    "images": [
+     {
+      "nom": "minecraft_village_snowy",
+      "largeur": 1000,
+      "hauteur": 643,
+      "nombre": 2,
+      "contenu": {
+       "exemplaires": 2,
+       "coffres": {
+        "min": 1,
+        "median": 1.0,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 2
+       }
+      }
+     }
+    ]
+   },
+   {
     "id": "village_bouleaux",
     "nom": "Village des bouleaux",
     "indice": "Des maisons parmi les bouleaux",
@@ -839,6 +959,47 @@
     ]
    },
    {
+    "id": "igloo",
+    "nom": "Igloo",
+    "indice": "Un abri de neige… et dessous ?",
+    "nombre": 9,
+    "images": [
+     {
+      "nom": "minecraft_igloo",
+      "largeur": 638,
+      "hauteur": 907,
+      "nombre": 9,
+      "contenu": {
+       "exemplaires": 9,
+       "coffres": {
+        "min": 0,
+        "median": 1,
+        "moyenne": 0.6,
+        "max": 1,
+        "avec": 5
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "cabane_sorciere",
+    "nom": "Cabane de sorcière",
+    "indice": "Sur pilotis, au fond du marais",
+    "nombre": 2,
+    "images": [
+     {
+      "nom": "minecraft_swamp_hut",
+      "largeur": 958,
+      "hauteur": 821,
+      "nombre": 2,
+      "contenu": {
+       "exemplaires": 2
+      }
+     }
+    ]
+   },
+   {
     "id": "hutte_sorciere",
     "nom": "Hutte de sorcière",
     "indice": "Une marmite qui bouillonne",
@@ -942,6 +1103,23 @@
         "max": 6,
         "avec": 29
        }
+      }
+     }
+    ]
+   },
+   {
+    "id": "ruines_piste",
+    "nom": "Ruines de piste",
+    "indice": "Des poteries sous la terre",
+    "nombre": 45,
+    "images": [
+     {
+      "nom": "minecraft_trail_ruins",
+      "largeur": 691,
+      "hauteur": 566,
+      "nombre": 45,
+      "contenu": {
+       "exemplaires": 42
       }
      }
     ]
@@ -1693,6 +1871,110 @@
       }
      }
     ]
+   },
+   {
+    "id": "portail_ruine",
+    "nom": "Portail en ruine",
+    "indice": "Un portail brisé",
+    "nombre": 219,
+    "images": [
+     {
+      "nom": "minecraft_ruined_portal",
+      "largeur": 492,
+      "hauteur": 550,
+      "nombre": 117,
+      "contenu": {
+       "exemplaires": 111,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 111
+       }
+      }
+     },
+     {
+      "nom": "minecraft_ruined_portal_desert",
+      "largeur": 585,
+      "hauteur": 587,
+      "nombre": 6,
+      "contenu": {
+       "exemplaires": 6,
+       "coffres": {
+        "min": 1,
+        "median": 1.0,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 6
+       }
+      }
+     },
+     {
+      "nom": "minecraft_ruined_portal_jungle",
+      "largeur": 896,
+      "hauteur": 574,
+      "nombre": 15,
+      "contenu": {
+       "exemplaires": 15,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 15
+       }
+      }
+     },
+     {
+      "nom": "minecraft_ruined_portal_mountain",
+      "largeur": 549,
+      "hauteur": 559,
+      "nombre": 26,
+      "contenu": {
+       "exemplaires": 23,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 23
+       }
+      }
+     },
+     {
+      "nom": "minecraft_ruined_portal_ocean",
+      "largeur": 930,
+      "hauteur": 560,
+      "nombre": 53,
+      "contenu": {
+       "exemplaires": 49,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 49
+       }
+      }
+     },
+     {
+      "nom": "minecraft_ruined_portal_swamp",
+      "largeur": 952,
+      "hauteur": 535,
+      "nombre": 2,
+      "contenu": {
+       "exemplaires": 2,
+       "coffres": {
+        "min": 1,
+        "median": 1.0,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 2
+       }
+      }
+     }
+    ]
    }
   ]
  },
@@ -2389,6 +2671,351 @@
     "nombre": 54,
     "images": [
      {
+      "nom": "minecraft_abandoned_camp_bamboo_jungle",
+      "largeur": 1000,
+      "hauteur": 786,
+      "nombre": 4,
+      "contenu": {
+       "exemplaires": 4,
+       "coffres": {
+        "min": 1,
+        "median": 1.0,
+        "moyenne": 1.8,
+        "max": 4,
+        "avec": 4
+       },
+       "tonneaux": {
+        "min": 0,
+        "median": 1.0,
+        "moyenne": 0.8,
+        "max": 1,
+        "avec": 3
+       }
+      }
+     },
+     {
+      "nom": "minecraft_abandoned_camp_birch_forest",
+      "largeur": 935,
+      "hauteur": 803,
+      "nombre": 3,
+      "contenu": {
+       "exemplaires": 2,
+       "coffres": {
+        "min": 1,
+        "median": 1.0,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 2
+       },
+       "tonneaux": {
+        "min": 2,
+        "median": 2.5,
+        "moyenne": 2.5,
+        "max": 3,
+        "avec": 2
+       }
+      }
+     },
+     {
+      "nom": "minecraft_abandoned_camp_cherry_grove",
+      "largeur": 978,
+      "hauteur": 802,
+      "nombre": 1,
+      "contenu": {
+       "exemplaires": 1,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 1
+       },
+       "tonneaux": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 1
+       }
+      }
+     },
+     {
+      "nom": "minecraft_abandoned_camp_forest",
+      "largeur": 965,
+      "hauteur": 823,
+      "nombre": 8,
+      "contenu": {
+       "exemplaires": 8,
+       "coffres": {
+        "min": 0,
+        "median": 1.0,
+        "moyenne": 1.2,
+        "max": 2,
+        "avec": 7
+       },
+       "tonneaux": {
+        "min": 0,
+        "median": 1.0,
+        "moyenne": 1.6,
+        "max": 4,
+        "avec": 6
+       }
+      }
+     },
+     {
+      "nom": "minecraft_abandoned_camp_meadow",
+      "largeur": 1000,
+      "hauteur": 608,
+      "nombre": 3,
+      "contenu": {
+       "exemplaires": 3,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 3
+       },
+       "tonneaux": {
+        "min": 1,
+        "median": 2,
+        "moyenne": 2.7,
+        "max": 5,
+        "avec": 3
+       }
+      }
+     },
+     {
+      "nom": "minecraft_abandoned_camp_old_growth_birch_forest",
+      "largeur": 1000,
+      "hauteur": 784,
+      "nombre": 2,
+      "contenu": {
+       "exemplaires": 2,
+       "coffres": {
+        "min": 1,
+        "median": 2.0,
+        "moyenne": 2,
+        "max": 3,
+        "avec": 2
+       },
+       "tonneaux": {
+        "min": 1,
+        "median": 1.5,
+        "moyenne": 1.5,
+        "max": 2,
+        "avec": 2
+       }
+      }
+     },
+     {
+      "nom": "minecraft_abandoned_camp_old_growth_pine_taiga",
+      "largeur": 1000,
+      "hauteur": 732,
+      "nombre": 4,
+      "contenu": {
+       "exemplaires": 4,
+       "coffres": {
+        "min": 1,
+        "median": 1.0,
+        "moyenne": 1.8,
+        "max": 4,
+        "avec": 4
+       },
+       "tonneaux": {
+        "min": 1,
+        "median": 1.5,
+        "moyenne": 1.5,
+        "max": 2,
+        "avec": 4
+       }
+      }
+     },
+     {
+      "nom": "minecraft_abandoned_camp_old_growth_spruce_taiga",
+      "largeur": 982,
+      "hauteur": 743,
+      "nombre": 1,
+      "contenu": {
+       "exemplaires": 1,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 1
+       },
+       "tonneaux": {
+        "min": 2,
+        "median": 2,
+        "moyenne": 2,
+        "max": 2,
+        "avec": 1
+       }
+      }
+     },
+     {
+      "nom": "minecraft_abandoned_camp_pale_garden",
+      "largeur": 1000,
+      "hauteur": 685,
+      "nombre": 2,
+      "contenu": {
+       "exemplaires": 2,
+       "coffres": {
+        "min": 1,
+        "median": 1.5,
+        "moyenne": 1.5,
+        "max": 2,
+        "avec": 2
+       },
+       "tonneaux": {
+        "min": 1,
+        "median": 1.5,
+        "moyenne": 1.5,
+        "max": 2,
+        "avec": 2
+       }
+      }
+     },
+     {
+      "nom": "minecraft_abandoned_camp_savanna",
+      "largeur": 1000,
+      "hauteur": 661,
+      "nombre": 6,
+      "contenu": {
+       "exemplaires": 6,
+       "coffres": {
+        "min": 0,
+        "median": 1.5,
+        "moyenne": 1.7,
+        "max": 3,
+        "avec": 5
+       },
+       "tonneaux": {
+        "min": 0,
+        "median": 1.0,
+        "moyenne": 1,
+        "max": 2,
+        "avec": 5
+       }
+      }
+     },
+     {
+      "nom": "minecraft_abandoned_camp_snowy_taiga",
+      "largeur": 955,
+      "hauteur": 829,
+      "nombre": 1,
+      "contenu": {
+       "exemplaires": 1,
+       "coffres": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 1
+       },
+       "tonneaux": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 1
+       }
+      }
+     },
+     {
+      "nom": "minecraft_abandoned_camp_sparse_jungle",
+      "largeur": 976,
+      "hauteur": 748,
+      "nombre": 10,
+      "contenu": {
+       "exemplaires": 9,
+       "coffres": {
+        "min": 0,
+        "median": 2,
+        "moyenne": 1.4,
+        "max": 3,
+        "avec": 6
+       },
+       "tonneaux": {
+        "min": 0,
+        "median": 2,
+        "moyenne": 1.4,
+        "max": 2,
+        "avec": 8
+       }
+      }
+     },
+     {
+      "nom": "minecraft_abandoned_camp_swamp",
+      "largeur": 977,
+      "hauteur": 743,
+      "nombre": 1,
+      "contenu": {
+       "exemplaires": 1,
+       "coffres": {
+        "min": 2,
+        "median": 2,
+        "moyenne": 2,
+        "max": 2,
+        "avec": 1
+       },
+       "tonneaux": {
+        "min": 1,
+        "median": 1,
+        "moyenne": 1,
+        "max": 1,
+        "avec": 1
+       }
+      }
+     },
+     {
+      "nom": "minecraft_abandoned_camp_taiga",
+      "largeur": 1000,
+      "hauteur": 677,
+      "nombre": 5,
+      "contenu": {
+       "exemplaires": 5,
+       "coffres": {
+        "min": 0,
+        "median": 1,
+        "moyenne": 1.2,
+        "max": 3,
+        "avec": 4
+       },
+       "tonneaux": {
+        "min": 0,
+        "median": 1,
+        "moyenne": 1.2,
+        "max": 2,
+        "avec": 4
+       }
+      }
+     },
+     {
+      "nom": "minecraft_abandoned_camp_wooded_badlands",
+      "largeur": 1000,
+      "hauteur": 620,
+      "nombre": 2,
+      "contenu": {
+       "exemplaires": 2,
+       "coffres": {
+        "min": 0,
+        "median": 1.0,
+        "moyenne": 1,
+        "max": 2,
+        "avec": 1
+       },
+       "tonneaux": {
+        "min": 1,
+        "median": 3.0,
+        "moyenne": 3,
+        "max": 5,
+        "avec": 2
+       }
+      }
+     },
+     {
       "nom": "terralith_abandoned_camp_alpine_highlands",
       "largeur": 1000,
       "hauteur": 742,
@@ -2704,6 +3331,79 @@
         "moyenne": 2.7,
         "max": 8,
         "avec": 204
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "chambres_epreuves",
+    "nom": "Chambres des épreuves",
+    "indice": "Du cuivre et des clés",
+    "nombre": 348,
+    "images": [
+     {
+      "nom": "minecraft_trial_chambers",
+      "largeur": 1000,
+      "hauteur": 643,
+      "nombre": 348,
+      "contenu": {
+       "exemplaires": 315,
+       "coffres": {
+        "min": 2,
+        "median": 6,
+        "moyenne": 5.9,
+        "max": 10,
+        "avec": 315
+       },
+       "tonneaux": {
+        "min": 1,
+        "median": 8,
+        "moyenne": 7.5,
+        "max": 15,
+        "avec": 315
+       },
+       "tombes": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.0,
+        "max": 6,
+        "avec": 2
+       },
+       "coffres_vides": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.0,
+        "max": 3,
+        "avec": 3
+       },
+       "spawners": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.2,
+        "max": 3,
+        "avec": 50
+       },
+       "trial_spawners": {
+        "min": 8,
+        "median": 17,
+        "moyenne": 17.4,
+        "max": 30,
+        "avec": 315
+       },
+       "vaults": {
+        "min": 3,
+        "median": 18,
+        "moyenne": 18.6,
+        "max": 50,
+        "avec": 315
+       },
+       "vaults_sinistres": {
+        "min": 3,
+        "median": 7,
+        "moyenne": 6.5,
+        "max": 10,
+        "avec": 315
        }
       }
      }
@@ -3837,6 +4537,30 @@
   "nom": "Nether",
   "cases": [
    {
+    "id": "portail_ruine_nether",
+    "nom": "Portail en ruine du Nether",
+    "indice": "Brisé, de l'autre côté",
+    "nombre": 261,
+    "images": [
+     {
+      "nom": "minecraft_ruined_portal_nether",
+      "largeur": 509,
+      "hauteur": 481,
+      "nombre": 261,
+      "contenu": {
+       "exemplaires": 246,
+       "coffres": {
+        "min": 0,
+        "median": 1.0,
+        "moyenne": 0.8,
+        "max": 1,
+        "avec": 197
+       }
+      }
+     }
+    ]
+   },
+   {
     "id": "forteresse",
     "nom": "Forteresse du Nether",
     "indice": "Des blazes sur les remparts",
@@ -3869,6 +4593,68 @@
         "moyenne": 4.5,
         "max": 11,
         "avec": 278
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "bastion",
+    "nom": "Vestiges de bastion",
+    "indice": "L'or des piglins",
+    "nombre": 268,
+    "images": [
+     {
+      "nom": "minecraft_bastion_remnant",
+      "largeur": 1000,
+      "hauteur": 889,
+      "nombre": 268,
+      "contenu": {
+       "exemplaires": 246,
+       "coffres": {
+        "min": 3,
+        "median": 8.0,
+        "moyenne": 8.4,
+        "max": 16,
+        "avec": 246
+       },
+       "tonneaux": {
+        "min": 0,
+        "median": 0.0,
+        "moyenne": 0.0,
+        "max": 4,
+        "avec": 3
+       },
+       "spawners": {
+        "min": 0,
+        "median": 0.0,
+        "moyenne": 0.3,
+        "max": 1,
+        "avec": 62
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "fossile_nether",
+    "nom": "Fossile du Nether",
+    "indice": "Des os dans la vallée des âmes",
+    "nombre": 13560,
+    "images": [
+     {
+      "nom": "minecraft_nether_fossil",
+      "largeur": 210,
+      "hauteur": 238,
+      "nombre": 13560,
+      "contenu": {
+       "exemplaires": 12359,
+       "coffres": {
+        "min": 0,
+        "median": 0,
+        "moyenne": 0.0,
+        "max": 1,
+        "avec": 2
        }
       }
      }
@@ -4382,6 +5168,30 @@
  {
   "nom": "End",
   "cases": [
+   {
+    "id": "cite_end",
+    "nom": "Cité de l'End",
+    "indice": "Des tours violettes",
+    "nombre": 207,
+    "images": [
+     {
+      "nom": "minecraft_end_city",
+      "largeur": 787,
+      "hauteur": 1000,
+      "nombre": 207,
+      "contenu": {
+       "exemplaires": 189,
+       "coffres": {
+        "min": 0,
+        "median": 4,
+        "moyenne": 3.9,
+        "max": 15,
+        "avec": 161
+       }
+      }
+     }
+    ]
+   },
    {
     "id": "chateau_end",
     "nom": "Château de l'End",

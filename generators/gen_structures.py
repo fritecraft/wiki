@@ -40,7 +40,11 @@ SORTES = {
     'acacia': 'acacia', 'birch': 'bouleau', 'cherry': 'cerisier', 'dark_oak': 'chêne noir', 'desert': 'désert',
     'jungle': 'jungle', 'mangrove': 'palétuvier', 'oak': 'chêne', 'pale': 'jardin pâle', 'snowy': 'neige',
     'spruce': 'sapin', 'swamp': 'marais', 'dappled': 'forêt mouchetée', 'savanna': 'savane', 'taiga': 'taïga',
-    'forest': 'forêt', 'mesa': 'badlands', 'mountain': 'montagne', 'default': 'classique', 'crimson': 'forêt carmin', 'warped': 'forêt biscornue',
+    'forest': 'forêt', 'mesa': 'badlands', 'ruined_portal': 'classique', 'ocean': 'océan',
+    'bamboo_jungle': 'jungle de bambous', 'birch_forest': 'forêt de bouleaux', 'cherry_grove': 'bosquet de cerisiers',
+    'meadow': 'prairie', 'old_growth_birch_forest': 'vieille forêt de bouleaux', 'old_growth_pine_taiga': 'vieille taïga de pins',
+    'old_growth_spruce_taiga': 'vieille taïga de sapins', 'pale_garden': 'jardin pâle', 'snowy_taiga': 'taïga enneigée',
+    'sparse_jungle': 'jungle clairsemée', 'wooded_badlands': 'badlands boisées', 'alpine_highlands': 'hautes terres alpines', 'mountain': 'montagne', 'default': 'classique', 'crimson': 'forêt carmin', 'warped': 'forêt biscornue',
     'soul': 'vallée des âmes', 'fort': 'forteresse', 'cold': 'eaux froides', 'warm': 'eaux chaudes',
     'mangrove_witch_hut': 'palétuvier', 'dappled_witch_hut': 'forêt mouchetée', 'piglin_camp': 'petit',
     'piglin_camp_collony': 'grand', 'cave_chamber': 'petite', 'cave_chamber_colony': 'colonie',
@@ -139,7 +143,7 @@ for ordre, fam in enumerate(familles, 1):
                     f'height="{vedette["hauteur"]}" loading="lazy"></a><figcaption><a href="/structures/{adresse}/">'
                     f'<strong>{fam["nom"]}</strong></a><small>{sum(len(c["images"]) for c in fam["cases"])} aperçus</small>'
                     '</figcaption></figure>')
-intro = f'''Pour pimenter l'exploration, Fritecraft ajoute des **structures personnalisées** au **monde ressources** : villages, donjons, ruines et repaires, jusque dans le Nether et l'End. Cette section en montre **{total} aperçus**, pour vous donner envie de partir. À vous de les trouver : aucune coordonnée ici !
+intro = f'''Pour pimenter l'exploration, Fritecraft ajoute des **structures personnalisées** au **monde ressources** : villages, donjons, ruines et repaires, jusque dans le Nether et l'End. Elles côtoient les classiques du jeu, dont plusieurs ont été **entièrement remaniés**. Cette section en montre **{total} aperçus**, pour vous donner envie de partir. À vous de les trouver : aucune coordonnée ici !
 
 <div class="fc-structures">
 {chr(10).join(sommaire)}
@@ -164,6 +168,6 @@ Les nombres vont du **plus petit** au **plus grand** relevé dans le monde resso
 
 ## Crédits
 
-Les structures montrées ici viennent de [Dungeons and Taverns](https://modrinth.com/datapack/dungeons-and-taverns), créé par **Nova_Ember** et ses contributeurs, ainsi que de [Terralith](https://modrinth.com/datapack/terralith) et [Nullscape](https://modrinth.com/datapack/nullscape), créés par **Stardust Labs**. Les épaves et les ruines sous-marines sont celles du jeu. Les images ont été réalisées pour le wiki de Fritecraft.'''
+Les structures montrées ici viennent de [Dungeons and Taverns](https://modrinth.com/datapack/dungeons-and-taverns), créé par **Nova_Ember** et ses contributeurs, ainsi que de [Terralith](https://modrinth.com/datapack/terralith) et [Nullscape](https://modrinth.com/datapack/nullscape), créés par **Stardust Labs**. Les classiques non modifiés (villages, épaves, bastions, cités de l'End…) sont ceux de Minecraft. Les images ont été réalisées pour le wiki de Fritecraft.'''
 (OUT / 'index.md').write_text(page('Les structures', 'Aperçu des villages, donjons et ruines à découvrir dans le monde ressources.', 0, intro), encoding='utf-8')
 print(total, 'aperçus,', len(familles), 'familles', '(brouillon)' if BROUILLON else '(publié)')
