@@ -43,6 +43,8 @@ Sous chaque image, des **icônes** indiquent ce que la structure peut contenir :
 <li><img src="/pages/structures/icones/vault_sinistre.png" alt="" width="20" height="20"> Coffres-forts sinistres</li>
 </ul>
 
+Les **coffres** cachent le plus souvent les trésors : lingots, expérience, et parfois un objet précieux. Les **tonneaux** gardent surtout des provisions et des matériaux : nourriture, torches, rails, minerais bruts… mais certains réservent de bonnes surprises.
+
 Les nombres vont du **plus petit** au **plus grand** relevé dans le monde ressources : « 28 à 49 » veut dire que tous les exemplaires en ont entre 28 et 49. Ce qui est exceptionnel (moins d'un exemplaire sur dix) n'est pas indiqué.
 
 ## Crédits
