@@ -33,7 +33,7 @@ Prix de référence en émeraudes, pour un objet ou pour le lot indiqué. En jeu
 | <img class="shop-ico" src="/boutiques/icones/music_disc_wait.png" alt="" width="32" height="32" loading="lazy"> Disque : C418 - wait | 96 | 5,33 | Butin rare |
 | <img class="shop-ico" src="/boutiques/icones/music_disc_ward.png" alt="" width="32" height="32" loading="lazy"> Disque : C418 - ward | 96 | 5,33 | Butin rare |
 | <img class="shop-ico" src="/boutiques/icones/diamond_sword.png" alt="" width="32" height="32" loading="lazy"> Épée en diamant | 17,66 | 4,01 |  |
-| <img class="shop-ico" src="/boutiques/icones/netherite_sword.png" alt="" width="32" height="32" loading="lazy"> Épée en netherite | 128 | 30 | Débloqué par : Adoration de Fritegirl, niveau 3 |
+| <img class="shop-ico" src="/boutiques/icones/netherite_sword.png" alt="" width="32" height="32" loading="lazy"> Épée en netherite | 128 | 30 | Débloqué par : Adoration de Fritegirl, niveau 6 (Partisan) |
 | <img class="shop-ico" src="/boutiques/icones/campfire.png" alt="" width="32" height="32" loading="lazy"> Feu de camp | 2,37 | 0,6 |  |
 | <img class="shop-ico" src="/boutiques/icones/string.png" alt="" width="32" height="32" loading="lazy"> Ficelle | 0,58 | 0,14 | Limite du jour : ficelle et toiles |
 | <img class="shop-ico" src="/boutiques/icones/jukebox.png" alt="" width="32" height="32" loading="lazy"> Jukebox | 9,68 | 2,24 |  |

@@ -95,6 +95,8 @@ Il y a **20 niveaux** par divinité, et chacun demande un peu plus de dévotion 
 
 « Favoris » désigne les talents favoris de la divinité, « tous » l'ensemble de vos talents. Les bonus ne s'additionnent pas : pour chaque talent, c'est **le meilleur** qui compte. Le titre se choisit avec `/tags` et s'affiche dans le tchat.
 
+Au **niveau 6** de Fritegirl, l'[épée en netherite](/boutiques/fritegirl/) devient disponible dans sa boutique.
+
 ## Les talents favoris
 
 Chaque divinité a ses talents favoris : ce sont eux qui profitent de votre adoration.
