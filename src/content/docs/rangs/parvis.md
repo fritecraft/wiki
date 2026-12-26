@@ -26,7 +26,7 @@ Les premiers pas sur le serveur : on apprend les bases et on découvre les monde
 | --- | :---: | :---: | :---: | :---: | :---: |
 | <b>Talents</b><br><small>niveau total</small> | – | – | 25 | 50 | 75 |
 | <b>Temps de jeu</b> | – | 30 min | 2 h | 4 h | 6 h |
-| <b>Exploit</b> | – | Terminer le tutoriel, dormir dans un lit | Parcourir 10 000 blocs | Fabriquer 200 objets | 10 échanges avec des villageois |
+| <b>Exploit</b> | – | Terminer le tutoriel | Parcourir 10 000 blocs | Fabriquer 200 objets | 10 échanges avec des villageois |
 | <b>Émeraudes</b> | – | – | 64 | 96 | 128 |
 | <b>Faveur</b><br><small>points d'expérience</small> | – | – | 55 | 91 | 112 |
 
