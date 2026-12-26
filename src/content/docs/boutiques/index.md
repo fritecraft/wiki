@@ -42,7 +42,7 @@ Pour vendre sans passer par les menus :
 
 | Commande | Effet |
 | --- | --- |
-| <code>/sell</code> | Ouvre le menu de vente : déposez-y les objets, puis vendez (ou fermez le menu). Il s'ouvre aussi depuis <code>/shop</code>, par l'entonnoir. |
+| <code>/sell</code> | Ouvre le menu de vente : déposez-y les objets, la caisse annonce le total, puis cliquez sur « Vendre ». Si vous fermez le menu, rien n'est vendu et vos objets vous sont rendus. Il s'ouvre aussi depuis <code>/shop</code>, par le bouton « Vendre ». |
 | <code>/sellall</code> | Vend tout ce qui peut l'être dans votre inventaire (l'armure portée et la seconde main ne sont pas vendues). |
 | <code>/sellhand</code> | Vend la pile que vous tenez en main. |
 | <code>/plafond</code> | Affiche vos ventes du jour et ce qu'il vous reste à vendre. |
