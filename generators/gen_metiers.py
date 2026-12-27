@@ -120,7 +120,7 @@ sidebar:
 
 Un artisan fournit les [boutiques](/boutiques/) de Fritecraft. Chaque jour, son métier lui demande quelques **livraisons** : il apporte les objets, il est payé sur son [compte en banque](/fritecraft/economie/#la-banque), et ce qu'il livre remplit les stocks pour tout le monde.
 
-Les métiers s'ouvrent au rang **Croyant**, dès la fin du tutoriel. Tout se passe dans le menu **`/metiers`**.
+Les métiers sont ouverts à tous, dès votre arrivée. Tout se passe dans le menu **`/metiers`**.
 
 <nav class="fc-cartes" aria-label="Les métiers">
 {chr(10).join(cartes)}
