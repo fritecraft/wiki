@@ -85,6 +85,18 @@ Chaque collection réunit **neuf photos**, une par divinité, sur sa propre page
 | 9 | **Cuisine** | tabliers, fourneaux et spécialités de chacune |
 | 10 | **Le camp** | tente et feu de camp sous les étoiles |
 | 11 | **La foire de Bouquenia** | grande roue, stands et barbe à papa |
+| 12 | **Anniversaire** | bougies, confettis et cadeaux secoués |
+| 13 | **Dans la mine** | pioches, pépites et lanternes dans le noir |
+| 14 | **La plage** | sable, vagues et châteaux de sable |
+| 15 | **Cinéma 1** | pop-corn, projecteur et salle obscure |
+| 16 | **Bal Masqué** | masques, robes de soirée et couloirs de marbre |
+| 17 | **Hellfest 1** | festival de metal, scène et liberté |
+| 18 | **Extreme Camping** | camping sauvage et petites mésaventures |
+| 19 | **Douche du festival** | douches de fortune, au lendemain du concert |
+| 20 | **Extreme Market** | stands et curiosités entre deux concerts |
+| 21 | **Opération Cinéma** | tournage façon grand écran, tenues d'un autre temps |
+| 22 | **Fin de soirée** | trois heures du matin et quelques catastrophes |
+| 23 | **Monument marin** | exploration sous-marine, cheveux mouillés |
 
 ## L'album
 
@@ -176,4 +188,76 @@ Les neuf photos des nouvelles collections. Cliquez sur une planche pour l'agrand
 
 <figure class="fc-vignette">
 <a href="/pages/polaroids/planche-foire.webp?v=9a9fddee" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-foire.webp?v=9a9fddee" alt="Les neuf polaroïds de la collection La foire de Bouquenia, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Anniversaire
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-anniversaire.webp?v=9aa2386c" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-anniversaire.webp?v=9aa2386c" alt="Les neuf polaroïds de la collection Anniversaire, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Dans la mine
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-mine.webp?v=9f7b96ec" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-mine.webp?v=9f7b96ec" alt="Les neuf polaroïds de la collection Dans la mine, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### La plage
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-plage.webp?v=5fac7d7a" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-plage.webp?v=5fac7d7a" alt="Les neuf polaroïds de la collection La plage, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Cinéma 1
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-cinema1.webp?v=a30443f3" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-cinema1.webp?v=a30443f3" alt="Les neuf polaroïds de la collection Cinéma 1, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Bal Masqué
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-bal.webp?v=b3f880c3" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-bal.webp?v=b3f880c3" alt="Les neuf polaroïds de la collection Bal Masqué, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Hellfest 1
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-hellfest1.webp?v=5ccfbc3a" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-hellfest1.webp?v=5ccfbc3a" alt="Les neuf polaroïds de la collection Hellfest 1, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Extreme Camping
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-campextreme.webp?v=de5eb29d" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-campextreme.webp?v=de5eb29d" alt="Les neuf polaroïds de la collection Extreme Camping, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Douche du festival
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-douche.webp?v=684f2825" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-douche.webp?v=684f2825" alt="Les neuf polaroïds de la collection Douche du festival, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Extreme Market
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-market.webp?v=0285754d" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-market.webp?v=0285754d" alt="Les neuf polaroïds de la collection Extreme Market, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Opération Cinéma
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-cinema2.webp?v=2a7ee062" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-cinema2.webp?v=2a7ee062" alt="Les neuf polaroïds de la collection Opération Cinéma, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Fin de soirée
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-finsoiree.webp?v=276fdb1e" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-finsoiree.webp?v=276fdb1e" alt="Les neuf polaroïds de la collection Fin de soirée, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Monument marin
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-monument.webp?v=9084e82d" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-monument.webp?v=9084e82d" alt="Les neuf polaroïds de la collection Monument marin, un par divinité" width="1500" height="1500" loading="lazy"></a>
 </figure>
