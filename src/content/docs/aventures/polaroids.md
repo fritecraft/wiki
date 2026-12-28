@@ -97,6 +97,11 @@ Chaque collection réunit **neuf photos**, une par divinité, sur sa propre page
 | 21 | **Opération Cinéma** | tournage façon grand écran, tenues d'un autre temps |
 | 22 | **Fin de soirée** | trois heures du matin et quelques catastrophes |
 | 23 | **Monument marin** | exploration sous-marine, cheveux mouillés |
+| 24 | **Enchantements** | table d’enchantement, grimoires et lueurs violettes |
+| 25 | **Défilé de mode** | grandes tenues sur le podium, sous les projecteurs |
+| 26 | **Le donjon** | perdues dans les ruines, à la lueur des torches |
+| 27 | **La Crypte** | colonnes, bougies et présences inquiétantes |
+| 28 | **Jardin étrange** | forêt pâle et regards orange entre les troncs |
 
 ## L'album
 
@@ -260,4 +265,34 @@ Les neuf photos des nouvelles collections. Cliquez sur une planche pour l'agrand
 
 <figure class="fc-vignette">
 <a href="/pages/polaroids/planche-monument.webp?v=9084e82d" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-monument.webp?v=9084e82d" alt="Les neuf polaroïds de la collection Monument marin, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Enchantements
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-enchant.webp?v=c5f90898" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-enchant.webp?v=c5f90898" alt="Les neuf polaroïds de la collection Enchantements, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Défilé de mode
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-defile.webp?v=cc77ec9b" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-defile.webp?v=cc77ec9b" alt="Les neuf polaroïds de la collection Défilé de mode, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Le donjon
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-donjon.webp?v=5fb863a0" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-donjon.webp?v=5fb863a0" alt="Les neuf polaroïds de la collection Le donjon, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### La Crypte
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-crypte.webp?v=f553553e" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-crypte.webp?v=f553553e" alt="Les neuf polaroïds de la collection La Crypte, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Jardin étrange
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-jardinpale.webp?v=5a5da6a8" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-jardinpale.webp?v=5a5da6a8" alt="Les neuf polaroïds de la collection Jardin étrange, un par divinité" width="1500" height="1500" loading="lazy"></a>
 </figure>
