@@ -102,6 +102,8 @@ Chaque collection réunit **neuf photos**, une par divinité, sur sa propre page
 | 26 | **Le donjon** | perdues dans les ruines, à la lueur des torches |
 | 27 | **La Crypte** | colonnes, bougies et présences inquiétantes |
 | 28 | **Jardin étrange** | forêt pâle et regards orange entre les troncs |
+| 29 | **Cité antique 1** | exploratrices à pas feutrés, sculk et lanternes |
+| 30 | **Cité antique 2** | cartes, boussole et découvertes au fond de la cité |
 
 ## L'album
 
@@ -295,4 +297,16 @@ Les neuf photos des nouvelles collections. Cliquez sur une planche pour l'agrand
 
 <figure class="fc-vignette">
 <a href="/pages/polaroids/planche-jardinpale.webp?v=5a5da6a8" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-jardinpale.webp?v=5a5da6a8" alt="Les neuf polaroïds de la collection Jardin étrange, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Cité antique 1
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-cite1.webp?v=0545d6b4" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-cite1.webp?v=0545d6b4" alt="Les neuf polaroïds de la collection Cité antique 1, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Cité antique 2
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-cite2.webp?v=cc58413a" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-cite2.webp?v=cc58413a" alt="Les neuf polaroïds de la collection Cité antique 2, un par divinité" width="1500" height="1500" loading="lazy"></a>
 </figure>
