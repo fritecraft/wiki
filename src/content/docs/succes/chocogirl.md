@@ -60,7 +60,7 @@ sidebar:
 | <img class="shop-ico" src="/boutiques/icones/tipped_arrow.png" alt="" width="32" height="32" loading="lazy"> **Fléchette empoisonnée** | Tirez sur une créature avec une flèche de poison | Tâche |
 | <img class="shop-ico" src="/boutiques/icones/arrow.png" alt="" width="32" height="32" loading="lazy"> **Dans le mille !** | Touchez le centre d'une cible à au moins 30 mètres de distance. | Défi |
 | <img class="shop-ico" src="/boutiques/icones/bow.png" alt="" width="32" height="32" loading="lazy"> **À genoux devant moi !** | Obtenez Puissance V | Objectif |
-| <img class="shop-ico" src="/boutiques/icones/arrow.png" alt="" width="32" height="32" loading="lazy"> **Vers l'infini et au-delà !** | Obtenez Infinité sur un arc | Objectif |
+| <img class="shop-ico" src="/boutiques/icones/arrow.png" alt="" width="32" height="32" loading="lazy"> **Flèches à l'infini** | Obtenez Infinité sur un arc | Objectif |
 | <img class="shop-ico" src="/boutiques/icones/bow.png" alt="" width="32" height="32" loading="lazy"> **Maître tireur d'élite** | Créez un arc avec tous les enchantements possibles au niveau maximal | Défi |
 | <img class="shop-ico" src="/boutiques/icones/skeleton_skull.png" alt="" width="32" height="32" loading="lazy"> **Duel de snipers** | Tuez un squelette à au moins 50 mètres de distance. | Défi |
 | <img class="shop-ico" src="/boutiques/icones/bow.png" alt="" width="32" height="32" loading="lazy"> **Défense antiaérienne** | Abattez un Phantom d'une flèche à 30 blocs de distance | Défi |

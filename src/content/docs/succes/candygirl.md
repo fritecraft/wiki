@@ -86,7 +86,7 @@ sidebar:
 | <img class="shop-ico" src="/boutiques/icones/shulker_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> **Briseur de Shulkers** | Rassemblez une pile de carapaces de Shulker | Objectif |
 | <img class="shop-ico" src="/boutiques/icones/shulker_shell.png" alt="" width="32" height="32" loading="lazy"> **Superbe panorama** | Lévitez à 50 blocs de hauteur après l'attaque d'un Shulker. | Défi |
 | <img class="shop-ico" src="/boutiques/icones/shulker_shell.png" alt="" width="32" height="32" loading="lazy"> **Je suis dans l'espace !** | Lévitez sur une hauteur de 256 blocs | Défi |
-| <img class="shop-ico" src="/boutiques/icones/dragon_head.png" alt="" width="32" height="32" loading="lazy"> **Qu'on lui coupe la tête !** | Récupérez la tête de dragon à la proue d'un vaisseau de l'End | Tâche |
+| <img class="shop-ico" src="/boutiques/icones/dragon_head.png" alt="" width="32" height="32" loading="lazy"> **Tête de proue** | Récupérez la tête de dragon à la proue d'un vaisseau de l'End | Tâche |
 | <img class="shop-ico" src="/boutiques/icones/elytra.png" alt="" width="32" height="32" loading="lazy"> **Vers l'infini et au-delà** | Trouvez des élytres. | Objectif |
 | <img class="shop-ico" src="/boutiques/icones/elytra.png" alt="" width="32" height="32" loading="lazy"> **Usure du vol** | Usez complètement vos élytres | Défi |
 | <img class="shop-ico" src="/boutiques/icones/phantom_membrane.png" alt="" width="32" height="32" loading="lazy"> **Prendre son envol** | Volez 10 km en élytres | Tâche |

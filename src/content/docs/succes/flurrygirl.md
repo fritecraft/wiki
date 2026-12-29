@@ -20,7 +20,7 @@ sidebar:
 | <img class="shop-ico" src="/boutiques/icones/coal_block.png" alt="" width="32" height="32" loading="lazy"> **Maître mineur de charbon** | Minez assez de charbon pour faire une pile de blocs de charbon | Défi |
 | <img class="shop-ico" src="/boutiques/icones/raw_iron.png" alt="" width="32" height="32" loading="lazy"> **Mineur de fer** | Minez une pile de fer brut | Objectif |
 | <img class="shop-ico" src="/boutiques/icones/iron_block.png" alt="" width="32" height="32" loading="lazy"> **Maître mineur de fer** | Minez assez de fer pour faire une pile de blocs de fer | Défi |
-| <img class="shop-ico" src="/boutiques/icones/stone.png" alt="" width="32" height="32" loading="lazy"> **Bulldozer** | Détruisez au total 10 000 blocs de roche | Défi |
+| <img class="shop-ico" src="/boutiques/icones/stone.png" alt="" width="32" height="32" loading="lazy"> **Bulldozer** | Détruisez au total 10 000 blocs de pierre | Défi |
 | <img class="shop-ico" src="/boutiques/icones/diamond_ore.png" alt="" width="32" height="32" loading="lazy"> **Des diamants !** | Obtenez des diamants. | Tâche |
 | <img class="shop-ico" src="/boutiques/icones/diamond_shovel.png" alt="" width="32" height="32" loading="lazy"> **Encore PLUS d'outils** | Fabriquez une panoplie complète d'outils en diamant | Tâche |
 | <img class="shop-ico" src="/boutiques/icones/diamond_pickaxe.png" alt="" width="32" height="32" loading="lazy"> **Repose en pioche** | Cassez votre première pioche en diamant | Objectif |

@@ -44,7 +44,7 @@ sidebar:
 
 | Succès | À faire | Type |
 | --- | --- | --- |
-| <img class="shop-ico" src="/boutiques/icones/mace.png" alt="" width="32" height="32" loading="lazy"> **Masse-acre !** | Fabriquez une masse avec un bâton de Breeze et un noyau lourd, puis frappez une créature au sol après une chute | Objectif |
+| <img class="shop-ico" src="/boutiques/icones/mace.png" alt="" width="32" height="32" loading="lazy"> **Coup de masse** | Fabriquez une masse avec un bâton de Breeze et un noyau lourd, puis frappez une créature au sol après une chute | Objectif |
 | <img class="shop-ico" src="/boutiques/icones/mace.png" alt="" width="32" height="32" loading="lazy"> **Mace Windu** | Obtenez l'enchantement Rafale de vent sur une masse | Objectif |
 | <img class="shop-ico" src="/boutiques/icones/mace.png" alt="" width="32" height="32" loading="lazy"> **Maître de la masse** | Créez une masse avec tous les enchantements possibles au niveau maximal | Défi |
 | <img class="shop-ico" src="/boutiques/icones/deepslate_redstone_ore.png" alt="" width="32" height="32" loading="lazy"> **Masse-âcre** | Infligez 50 cœurs de dégâts avec un seul coup de masse. | Défi |

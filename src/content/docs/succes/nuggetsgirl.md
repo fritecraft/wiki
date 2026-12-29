@@ -1,6 +1,6 @@
 ---
 title: "Succès de Nuggetsgirl"
-description: "Les 39 succès de Nuggetsgirl sur Fritecraft, rangés par thème."
+description: "Les 38 succès de Nuggetsgirl sur Fritecraft, rangés par thème."
 sidebar:
   label: "Nuggetsgirl"
   order: 1
@@ -8,7 +8,7 @@ sidebar:
 
 <!-- Page générée par generators/gen_succes.py depuis le contenu de fritequests : ne pas modifier à la main. -->
 
-**39 succès** : 11 tâches, 16 objectifs et 12 défis, dont 1 caché à découvrir en jeu. En jeu : `/succes nuggetsgirl`. Fonctionnement : [présentation des succès](/succes/). Sa légende : [Nuggetsgirl](/lore/nuggetsgirl/).
+**38 succès** : 11 tâches, 16 objectifs et 11 défis, dont 1 caché à découvrir en jeu. En jeu : `/succes nuggetsgirl`. Fonctionnement : [présentation des succès](/succes/). Sa légende : [Nuggetsgirl](/lore/nuggetsgirl/).
 
 ## Commerce
 
@@ -29,7 +29,6 @@ sidebar:
 | --- | --- | --- |
 | <img class="shop-ico" src="/boutiques/icones/suspicious_sand.png" alt="" width="32" height="32" loading="lazy"> **Sa place est dans un musée** | Brossez un bloc suspect pour obtenir un tesson de poterie. | Tâche |
 | <img class="shop-ico" src="/boutiques/icones/decorated_pot.png" alt="" width="32" height="32" loading="lazy"> **Le passé recomposé** | Fabriquez un vase décoré à partir de quatre tessons de poterie. | Objectif |
-| <img class="shop-ico" src="/boutiques/icones/prize_pottery_sherd.png" alt="" width="32" height="32" loading="lazy"> **Exposition de poterie** | Trouvez chaque type de tesson de poterie au fil de vos fouilles | Défi |
 | <img class="shop-ico" src="/boutiques/icones/wayfinder_armor_trim_smithing_template.png" alt="" width="32" height="32" loading="lazy"> **Les aventuriers de l'ornement perdu** | Déterrez avec soin un modèle de forge dans des ruines oubliées | Objectif |
 | <img class="shop-ico" src="/boutiques/icones/music_disc_relic.png" alt="" width="32" height="32" loading="lazy"> **Une relique en 8 bits** | Déterrez un disque ancien dans des ruines oubliées | Objectif |
 
@@ -41,7 +40,7 @@ sidebar:
 | <img class="shop-ico" src="/boutiques/icones/hay_block.png" alt="" width="32" height="32" loading="lazy"> **Botte de foin, bonjour !** | Fabriquez une pile de bottes de foin | Objectif |
 | <img class="shop-ico" src="/boutiques/icones/bone_meal.png" alt="" width="32" height="32" loading="lazy"> **Moissonneuse-batteuse** | Utilisez de la poudre d'os sur tout ce qui peut pousser | Défi |
 | <img class="shop-ico" src="/boutiques/icones/oak_leaves.png" alt="" width="32" height="32" loading="lazy"> **Quoi de neuf au compost ?** | Compostez chaque objet compostable | Défi |
-| <img class="shop-ico" src="/boutiques/icones/diamond_hoe.png" alt="" width="32" height="32" loading="lazy"> **Serious Dedication** | Completely use up a diamond hoe, and then reevaluate your life choices | Défi |
+| <img class="shop-ico" src="/boutiques/icones/diamond_hoe.png" alt="" width="32" height="32" loading="lazy"> **Sérieux dévouement** | Usez complètement une houe en diamant, puis réévaluez vos choix de vie. | Défi |
 | <img class="shop-ico" src="/boutiques/icones/diamond_hoe.png" alt="" width="32" height="32" loading="lazy"> **Maître fermier** | Créez une houe avec tous les enchantements possibles au niveau maximal | Défi |
 | <img class="shop-ico" src="/boutiques/icones/lily_of_the_valley.png" alt="" width="32" height="32" loading="lazy"> **Harry Pot-ter** | Mettez chaque type de plante dans un pot de fleurs | Défi |
 

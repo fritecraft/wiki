@@ -46,7 +46,7 @@ sidebar:
 | <img class="shop-ico" src="/boutiques/icones/nautilus_shell.png" alt="" width="32" height="32" loading="lazy"> **Chasseur de trésors** | Pêchez un trésor | Tâche |
 | <img class="shop-ico" src="/boutiques/icones/tropical_fish.png" alt="" width="32" height="32" loading="lazy"> **Le monde de Némo** | Attrapez un poisson-clown | Objectif |
 | <img class="shop-ico" src="/boutiques/icones/pufferfish.png" alt="" width="32" height="32" loading="lazy"> **Maître pêcheur** | Rassemblez une pile de chacun des quatre types de poisson | Objectif |
-| <img class="shop-ico" src="/boutiques/icones/fishing_rod.png" alt="" width="32" height="32" loading="lazy"> **Maître pêcheur** | Créez une canne à pêche avec tous les enchantements possibles au niveau maximal | Défi |
+| <img class="shop-ico" src="/boutiques/icones/fishing_rod.png" alt="" width="32" height="32" loading="lazy"> **Maître de la canne** | Créez une canne à pêche avec tous les enchantements possibles au niveau maximal | Défi |
 | <img class="shop-ico" src="/boutiques/icones/stone_sword.png" alt="" width="32" height="32" loading="lazy"> **Pêche directe** | Attrapez un poisson en l'embrochant avec une épée | Tâche |
 | <img class="shop-ico" src="/boutiques/icones/glow_ink_sac.png" alt="" width="32" height="32" loading="lazy"> **Céphalo-lumière** | Tuez un calmar lumineux | Tâche |
 | <img class="shop-ico" src="/boutiques/icones/glow_item_frame.png" alt="" width="32" height="32" loading="lazy"> **Objets tape-à-l'œil** | Exposez un objet dans un cadre lumineux | Tâche |
