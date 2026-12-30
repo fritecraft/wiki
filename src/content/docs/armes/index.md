@@ -7,7 +7,7 @@ sidebar:
 
 <!-- Page générée par generators/gen_armes.py : ne pas modifier à la main. -->
 
-Fritecraft propose **182 armes personnalisées**, chacune avec son nom et sa texture.
+Fritecraft propose **164 armes personnalisées**, chacune avec son nom et sa texture.
 
-- [Épées](/armes/epees/) (132)
-- [Haches](/armes/haches/) (50)
+- [Épées](/armes/epees/) (119)
+- [Haches](/armes/haches/) (45)

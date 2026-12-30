@@ -4,6 +4,7 @@
 Usage :  python3 generators/gen_armes.py [chemin/vers/resourcepack]
 
 - une page par famille (src/content/docs/armes/<famille>.md) + un index
+- seules les armes conservées au tri (inventaire/tri.yml) sont publiées
 - icônes recadrées (première image des textures animées) dans public/armes/<famille>/<id>.png
 - toutes les icônes ont à peu près la même taille à l'écran (TAILLE px sur le grand côté) : certaines armes sont
   dessinées sur 15 px, d'autres sur 30 ; chacune est agrandie d'un facteur ENTIER (pixels nets) qui s'approche le
@@ -40,6 +41,11 @@ def esc(s): return s.replace('&', '&amp;').replace('<', '&lt;').replace('"', '&q
 def sort_key(nom):
     return unicodedata.normalize('NFKD', nom.lower()).encode('ascii', 'ignore').decode()
 
+def publies():
+    """Identifiants publiés : objets conservés au tri (les « peut-être » et les objets écartés ne sont pas montrés)."""
+    tri = yaml.safe_load((INV / 'tri.yml').read_text(encoding='utf-8'))['tri']
+    return {i for l in tri['garder'].values() for i in l}
+
 def main():
     if not INV.is_dir(): sys.exit(f'Inventaire introuvable : {INV}')
     for d in (OUT_IMG, OUT_DOC):
@@ -50,6 +56,7 @@ def main():
     for order, (fam, f) in enumerate((k, v) for k, v in fams.items() if v.get('statut') != 'a_venir' and v.get('fichier')):
         slug = Path(f['fichier']).stem
         armes = yaml.safe_load((INV / f['fichier']).read_text(encoding='utf-8'))['armes']
+        garde = publies(); armes = [a for a in armes if a['id'] in garde]
         armes.sort(key=lambda a: sort_key(a['nom']))
         (OUT_IMG / fam).mkdir()
         prov = sum(1 for a in armes if a.get('nom_statut') == 'a_valider')

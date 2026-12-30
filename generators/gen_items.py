@@ -7,7 +7,7 @@ Usage :  python3 generators/gen_items.py [chemin/vers/resourcepack]
 - icônes copiées (première image des textures animées) dans public/items/<famille>/<id>.png
 - chaque objet porte son nom français et son identifiant `fritecraft:<id>` (utile aux admins pour le donner en jeu)
 - les objets à plusieurs états (arcs, arbalètes, cannes à pêche, boucliers, élytras) montrent leurs variantes en miniature
-- les objets `a_traiter` (textures inutilisables en l'état) ne sont pas publiés
+- les objets `a_traiter` (textures inutilisables en l'état) ne sont pas publiés, ni ceux qui ne sont pas conservés au tri
 - un astérisque (*) signale un nom provisoire (nom_statut a_valider)
 - pages et icônes sont commitées (le déploiement ne voit que GitHub) : relancer après un changement de l'inventaire ;
   ne PAS éditer les pages générées à la main. Rien de l'ancien système (numéros, regles OptiFine) n'est publié.
@@ -25,8 +25,9 @@ OUT_DOC = ROOT / 'src' / 'content' / 'docs' / 'objets'
 ETATS = {'standby': 'Repos', 'pulling_start': 'Tension 1', 'pulling_middle': 'Tension 2', 'pulling_end': 'Tension 3',
          'arrow': 'Chargé (flèche)', 'firework': 'Chargé (feu d\'artifice)', 'uncast': 'Non lancée', 'cast': 'Lancée',
          'animated': 'Lancée', 'broken': 'Cassé', 'icon': 'Normal'}
-# familles décrites sur la page (ordre d'affichage dans la barre latérale)
-ORDRE = ['nourritures', 'boissons_miel', 'potions', 'livres', 'livres_enchantes', 'sacs', 'objets_divers', 'diamants', 'totems',
+# familles décrites sur la page (ordre d'affichage dans la barre latérale). Livres, sacs et objets divers : pas publiés tant que leur
+# usage (donc leur nom) n'est pas décidé.
+ORDRE = ['nourritures', 'boissons_miel', 'potions', 'diamants', 'totems',
          'arcs', 'arbaletes', 'boucliers', 'cannes_a_peche', 'ciseaux', 'houes', 'pioches', 'pelles', 'briquets', 'elytras', 'armures_cheval']
 
 def esc(s): return s.replace('&', '&amp;').replace('<', '&lt;').replace('"', '&quot;')
@@ -41,6 +42,11 @@ def sauver(im, dossier, nom):
     im.save(p, optimize=True)
     return f'/items/{dossier}/{nom}?v={hashlib.md5(p.read_bytes()).hexdigest()[:8]}'
 
+def publies():
+    """Identifiants publiés : objets conservés au tri (les « peut-être » et les objets écartés ne sont pas montrés)."""
+    tri = yaml.safe_load((INV / 'tri.yml').read_text(encoding='utf-8'))['tri']
+    return {i for l in tri['garder'].values() for i in l}
+
 def main():
     if not INV.is_dir(): sys.exit(f'Inventaire introuvable : {INV}')
     for d in (OUT_IMG, OUT_DOC):
@@ -50,7 +56,9 @@ def main():
     summary = []
     for order, fam in enumerate(ORDRE, start=1):
         f = fams[fam]
-        objets = [o for o in yaml.safe_load((INV / f['fichier']).read_text(encoding='utf-8'))['objets'] if o.get('statut') != 'a_traiter']
+        garde = publies()
+        objets = [o for o in yaml.safe_load((INV / f['fichier']).read_text(encoding='utf-8'))['objets'] if o.get('statut') != 'a_traiter' and o['id'] in garde]
+        if not objets: continue
         objets.sort(key=lambda o: sort_key(o['nom']))
         prov = sum(1 for o in objets if o.get('nom_statut') == 'a_valider')
         L = ['---', f'title: "{f["nom"]}"', f'description: "Les {f["nom"].lower()} personnalisés de Fritecraft."',
@@ -88,7 +96,7 @@ def main():
     total = sum(n for *_, n in summary)
     I = ['---', 'title: "Objets"', 'description: "Galeries des objets personnalisés de Fritecraft"', 'sidebar:\n  order: 0', '---', '',
          '<!-- Page générée par generators/gen_items.py : ne pas modifier à la main. -->', '',
-         f"Fritecraft propose **{total} objets personnalisés** : nourritures, potions, livres, sacs, outils…", '',
+         f"Fritecraft propose **{total} objets personnalisés** : nourritures, boissons, outils, élytres…", '',
          "Chaque objet est repéré par un identifiant `fritecraft:<nom>`, utilisable par les administrateurs pour le donner en jeu "
          "(exemple : `/give @s minecraft:stick[item_model=\"fritecraft:<nom>\"]`).", '']
     I += [f'- [{t}](/objets/{s}/) ({n})' for s, t, n in summary]
