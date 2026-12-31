@@ -22,12 +22,14 @@ PACK = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT.parent / 'resourcepack'
 INV = PACK / 'inventaire'
 OUT_IMG = ROOT / 'public' / 'items'
 OUT_DOC = ROOT / 'src' / 'content' / 'docs' / 'objets'
+# dans ces familles, seuls les objets au nom relu sont publiés (les autres attendent de savoir ce qu'ils débloquent)
+NOM_RELU = {'livres', 'livres_enchantes', 'sacs', 'objets_divers'}
+TITRES = {'livres': 'Tomes', 'livres_enchantes': 'Objets de quête', 'objets_divers': 'Objets divers'}
 ETATS = {'standby': 'Repos', 'pulling_start': 'Tension 1', 'pulling_middle': 'Tension 2', 'pulling_end': 'Tension 3',
          'arrow': 'Chargé (flèche)', 'firework': 'Chargé (feu d\'artifice)', 'uncast': 'Non lancée', 'cast': 'Lancée',
          'animated': 'Lancée', 'broken': 'Cassé', 'icon': 'Normal'}
-# familles décrites sur la page (ordre d'affichage dans la barre latérale). Livres, sacs et objets divers : pas publiés tant que leur
-# usage (donc leur nom) n'est pas décidé.
-ORDRE = ['nourritures', 'boissons_miel', 'potions', 'diamants', 'totems',
+# familles décrites sur la page (ordre d'affichage dans la barre latérale)
+ORDRE = ['nourritures', 'boissons_miel', 'potions', 'livres', 'livres_enchantes', 'sacs', 'objets_divers', 'diamants', 'totems',
          'arcs', 'arbaletes', 'boucliers', 'cannes_a_peche', 'ciseaux', 'houes', 'pioches', 'pelles', 'briquets', 'elytras', 'armures_cheval']
 
 def esc(s): return s.replace('&', '&amp;').replace('<', '&lt;').replace('"', '&quot;')
@@ -57,8 +59,10 @@ def main():
     for order, fam in enumerate(ORDRE, start=1):
         f = fams[fam]
         garde = publies()
-        objets = [o for o in yaml.safe_load((INV / f['fichier']).read_text(encoding='utf-8'))['objets'] if o.get('statut') != 'a_traiter' and o['id'] in garde]
+        objets = [o for o in yaml.safe_load((INV / f['fichier']).read_text(encoding='utf-8'))['objets'] if o.get('statut') != 'a_traiter' and o['id'] in garde
+                  and (fam not in NOM_RELU or o.get('nom_statut') == 'valide')]
         if not objets: continue
+        f = dict(f, nom=TITRES.get(fam, f['nom']))
         objets.sort(key=lambda o: sort_key(o['nom']))
         prov = sum(1 for o in objets if o.get('nom_statut') == 'a_valider')
         L = ['---', f'title: "{f["nom"]}"', f'description: "Les {f["nom"].lower()} personnalisés de Fritecraft."',
@@ -96,7 +100,7 @@ def main():
     total = sum(n for *_, n in summary)
     I = ['---', 'title: "Objets"', 'description: "Galeries des objets personnalisés de Fritecraft"', 'sidebar:\n  order: 0', '---', '',
          '<!-- Page générée par generators/gen_items.py : ne pas modifier à la main. -->', '',
-         f"Fritecraft propose **{total} objets personnalisés** : nourritures, boissons, outils, élytres…", '',
+         f"Fritecraft propose **{total} objets personnalisés** : nourritures, boissons, sacs, outils, élytres…", '',
          "Chaque objet est repéré par un identifiant `fritecraft:<nom>`, utilisable par les administrateurs pour le donner en jeu "
          "(exemple : `/give @s minecraft:stick[item_model=\"fritecraft:<nom>\"]`).", '']
     I += [f'- [{t}](/objets/{s}/) ({n})' for s, t, n in summary]

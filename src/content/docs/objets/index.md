@@ -7,13 +7,17 @@ sidebar:
 
 <!-- Page générée par generators/gen_items.py : ne pas modifier à la main. -->
 
-Fritecraft propose **543 objets personnalisés** : nourritures, boissons, outils, élytres…
+Fritecraft propose **693 objets personnalisés** : nourritures, boissons, sacs, outils, élytres…
 
 Chaque objet est repéré par un identifiant `fritecraft:<nom>`, utilisable par les administrateurs pour le donner en jeu (exemple : `/give @s minecraft:stick[item_model="fritecraft:<nom>"]`).
 
 - [Nourritures](/objets/nourritures/) (256)
 - [Boissons de miel](/objets/boissons_miel/) (61)
 - [Potions et boissons](/objets/potions/) (4)
+- [Tomes](/objets/livres/) (11)
+- [Objets de quête](/objets/livres_enchantes/) (15)
+- [Sacs](/objets/sacs/) (24)
+- [Objets divers](/objets/objets_divers/) (100)
 - [Diamants](/objets/diamants/) (12)
 - [Totems](/objets/totems/) (7)
 - [Arcs](/objets/arcs/) (19)

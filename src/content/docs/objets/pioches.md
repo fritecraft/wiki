@@ -2,7 +2,7 @@
 title: "Pioches"
 description: "Les pioches personnalisés de Fritecraft."
 sidebar:
-  order: 12
+  order: 16
 ---
 
 <!-- Page générée par generators/gen_items.py depuis l'inventaire du resourcepack : ne pas modifier à la main. -->

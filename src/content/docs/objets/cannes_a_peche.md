@@ -2,7 +2,7 @@
 title: "Cannes à pêche"
 description: "Les cannes à pêche personnalisés de Fritecraft."
 sidebar:
-  order: 9
+  order: 13
 ---
 
 <!-- Page générée par generators/gen_items.py depuis l'inventaire du resourcepack : ne pas modifier à la main. -->

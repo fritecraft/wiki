@@ -2,7 +2,7 @@
 title: "Totems"
 description: "Les totems personnalisés de Fritecraft."
 sidebar:
-  order: 5
+  order: 9
 ---
 
 <!-- Page générée par generators/gen_items.py depuis l'inventaire du resourcepack : ne pas modifier à la main. -->

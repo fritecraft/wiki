@@ -2,7 +2,7 @@
 title: "Arcs"
 description: "Les arcs personnalisés de Fritecraft."
 sidebar:
-  order: 6
+  order: 10
 ---
 
 <!-- Page générée par generators/gen_items.py depuis l'inventaire du resourcepack : ne pas modifier à la main. -->
