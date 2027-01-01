@@ -7,9 +7,9 @@ sidebar:
 
 <!-- Page générée par generators/gen_items.py : ne pas modifier à la main. -->
 
-Fritecraft propose **693 objets personnalisés** : nourritures, boissons, sacs, outils, élytres…
+Fritecraft propose **696 objets personnalisés** : nourritures, boissons, sacs, outils, élytres…
 
-Chaque objet est repéré par un identifiant `fritecraft:<nom>`, utilisable par les administrateurs pour le donner en jeu (exemple : `/give @s minecraft:stick[item_model="fritecraft:<nom>"]`).
+Chaque objet est repéré par un identifiant `fritecraft:<nom>`, utilisable par les administrateurs pour le donner en jeu (exemple : `/minecraft:give @s minecraft:stick[item_model="fritecraft:<nom>"]`).
 
 - [Nourritures](/objets/nourritures/) (256)
 - [Boissons de miel](/objets/boissons_miel/) (61)
@@ -17,8 +17,8 @@ Chaque objet est repéré par un identifiant `fritecraft:<nom>`, utilisable par 
 - [Tomes](/objets/livres/) (11)
 - [Objets de quête](/objets/livres_enchantes/) (15)
 - [Sacs](/objets/sacs/) (24)
-- [Objets divers](/objets/objets_divers/) (100)
-- [Diamants](/objets/diamants/) (12)
+- [Objets divers](/objets/objets_divers/) (99)
+- [Diamants](/objets/diamants/) (17)
 - [Totems](/objets/totems/) (7)
 - [Arcs](/objets/arcs/) (19)
 - [Arbalètes](/objets/arbaletes/) (8)
@@ -28,4 +28,4 @@ Chaque objet est repéré par un identifiant `fritecraft:<nom>`, utilisable par 
 - [Houes](/objets/houes/) (9)
 - [Pioches](/objets/pioches/) (23)
 - [Pelles](/objets/pelles/) (15)
-- [Élytras](/objets/elytras/) (94)
+- [Élytras](/objets/elytras/) (93)

@@ -7,7 +7,7 @@ sidebar:
 
 <!-- Page générée par generators/gen_items.py depuis l'inventaire du resourcepack : ne pas modifier à la main. -->
 
-**94 objets.** L'identifiant sous chaque nom sert à donner l'objet en jeu.
+**93 objets.** L'identifiant sous chaque nom sert à donner l'objet en jeu.
 
 <div class="item-grid">
 <figure><img src="/items/elytras/elytra_steampunk.png?v=24dbd37c" alt="Ailes à vapeur" width="64" height="64" loading="lazy"><span class="item-etats"><img src="/items/elytras/elytra_steampunk_broken.png?v=2e727ee5" alt="Cassé" title="Cassé" loading="lazy"></span><figcaption>Ailes à vapeur<code class="item-id">fritecraft:elytra_steampunk</code></figcaption></figure>
@@ -28,7 +28,6 @@ sidebar:
 <figure><img src="/items/elytras/elytra_phoenix.png?v=69b5792e" alt="Ailes de phénix" width="64" height="64" loading="lazy"><span class="item-etats"><img src="/items/elytras/elytra_phoenix_broken.png?v=779a321f" alt="Cassé" title="Cassé" loading="lazy"></span><figcaption>Ailes de phénix<code class="item-id">fritecraft:elytra_phoenix</code></figcaption></figure>
 <figure><img src="/items/elytras/elytra_fried.png?v=726ab4a4" alt="Ailes de poulet frit" width="64" height="64" loading="lazy"><span class="item-etats"><img src="/items/elytras/elytra_fried_broken.png?v=75c949ac" alt="Cassé" title="Cassé" loading="lazy"></span><figcaption>Ailes de poulet frit<code class="item-id">fritecraft:elytra_fried</code></figcaption></figure>
 <figure><img src="/items/elytras/elytra_cobweb.png?v=72a92ed0" alt="Ailes de soie" width="64" height="64" loading="lazy"><span class="item-etats"><img src="/items/elytras/elytra_cobweb_broken.png?v=75857ae5" alt="Cassé" title="Cassé" loading="lazy"></span><figcaption>Ailes de soie<code class="item-id">fritecraft:elytra_cobweb</code></figcaption></figure>
-<figure><img src="/items/elytras/elytra_skelytra.png?v=4964e8b6" alt="Ailes de squelette" width="64" height="64" loading="lazy"><span class="item-etats"><img src="/items/elytras/elytra_skelytra_broken.png?v=9fd2c5b7" alt="Cassé" title="Cassé" loading="lazy"></span><figcaption>Ailes de squelette<code class="item-id">fritecraft:elytra_skelytra</code></figcaption></figure>
 <figure><img src="/items/elytras/elytra_glass.png?v=f4620cff" alt="Ailes de verre" width="64" height="64" loading="lazy"><span class="item-etats"><img src="/items/elytras/elytra_glass_broken.png?v=43c3ab2e" alt="Cassé" title="Cassé" loading="lazy"></span><figcaption>Ailes de verre<code class="item-id">fritecraft:elytra_glass</code></figcaption></figure>
 <figure><img src="/items/elytras/elytra_vex.png?v=1c7d8422" alt="Ailes de vex" width="64" height="64" loading="lazy"><span class="item-etats"><img src="/items/elytras/elytra_vex_broken.png?v=8875b1fd" alt="Cassé" title="Cassé" loading="lazy"></span><figcaption>Ailes de vex<code class="item-id">fritecraft:elytra_vex</code></figcaption></figure>
 <figure><img src="/items/elytras/elytra_fallen.png?v=d3dfa19c" alt="Ailes déchues" width="64" height="64" loading="lazy"><span class="item-etats"><img src="/items/elytras/elytra_fallen_broken.png?v=1d66f50c" alt="Cassé" title="Cassé" loading="lazy"></span><figcaption>Ailes déchues<code class="item-id">fritecraft:elytra_fallen</code></figcaption></figure>

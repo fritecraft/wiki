@@ -7,7 +7,7 @@ sidebar:
 
 <!-- Page générée par generators/gen_items.py depuis l'inventaire du resourcepack : ne pas modifier à la main. -->
 
-**100 objets.** L'identifiant sous chaque nom sert à donner l'objet en jeu.
+**99 objets.** L'identifiant sous chaque nom sert à donner l'objet en jeu.
 
 <div class="item-grid">
 <figure><img src="/items/objets_divers/ingot_energy.png?v=25c5b50f" alt="Alliage conducteur" width="64" height="64" loading="lazy"><figcaption>Alliage conducteur<code class="item-id">fritecraft:ingot_energy</code></figcaption></figure>
@@ -91,7 +91,6 @@ sidebar:
 <figure><img src="/items/objets_divers/ingot_candy.png?v=42952b92" alt="Lingot sucré" width="64" height="64" loading="lazy"><figcaption>Lingot sucré<code class="item-id">fritecraft:ingot_candy</code></figcaption></figure>
 <figure><img src="/items/objets_divers/carbon_bone.png?v=3cfe929f" alt="Os atrophié" width="64" height="64" loading="lazy"><figcaption>Os atrophié<code class="item-id">fritecraft:carbon_bone</code></figcaption></figure>
 <figure><img src="/items/objets_divers/ingot_patatium.png?v=3b58565b" alt="Patatium" width="64" height="64" loading="lazy"><figcaption>Patatium<code class="item-id">fritecraft:ingot_patatium</code></figcaption></figure>
-<figure><img src="/items/objets_divers/dough.png?v=ad7c7360" alt="Pâte" width="64" height="64" loading="lazy"><figcaption>Pâte<code class="item-id">fritecraft:dough</code></figcaption></figure>
 <figure><img src="/items/objets_divers/ingot_patissium.png?v=31f74c31" alt="Patissium" width="64" height="64" loading="lazy"><figcaption>Patissium<code class="item-id">fritecraft:ingot_patissium</code></figcaption></figure>
 <figure><img src="/items/objets_divers/chorus_pearl.png?v=2742d5f3" alt="Perle de chorus" width="64" height="64" loading="lazy"><figcaption>Perle de chorus<code class="item-id">fritecraft:chorus_pearl</code></figcaption></figure>
 <figure><img src="/items/objets_divers/coin.png?v=fc3d97c9" alt="Pièce" width="64" height="64" loading="lazy"><figcaption>Pièce<code class="item-id">fritecraft:coin</code></figcaption></figure>

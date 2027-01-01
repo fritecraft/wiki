@@ -102,7 +102,7 @@ def main():
          '<!-- Page générée par generators/gen_items.py : ne pas modifier à la main. -->', '',
          f"Fritecraft propose **{total} objets personnalisés** : nourritures, boissons, sacs, outils, élytres…", '',
          "Chaque objet est repéré par un identifiant `fritecraft:<nom>`, utilisable par les administrateurs pour le donner en jeu "
-         "(exemple : `/give @s minecraft:stick[item_model=\"fritecraft:<nom>\"]`).", '']
+         "(exemple : `/minecraft:give @s minecraft:stick[item_model=\"fritecraft:<nom>\"]`).", '']
     I += [f'- [{t}](/objets/{s}/) ({n})' for s, t, n in summary]
     (OUT_DOC / 'index.md').write_text('\n'.join(I) + '\n')
     print('total', total)
