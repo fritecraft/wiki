@@ -88,7 +88,7 @@ Chaque collection réunit **neuf photos**, une par divinité, sur sa propre page
 | 12 | **Anniversaire** | bougies, confettis et cadeaux secoués |
 | 13 | **Dans la mine** | pioches, pépites et lanternes dans le noir |
 | 14 | **La plage** | sable, vagues et châteaux de sable |
-| 15 | **Cinéma 1** | pop-corn, projecteur et salle obscure |
+| 15 | **Fiction** | mallette, diners et néons, comme au cinéma |
 | 16 | **Bal Masqué** | masques, robes de soirée et couloirs de marbre |
 | 17 | **Hellfest 1** | festival de metal, scène et liberté |
 | 18 | **Extreme Camping** | camping sauvage et petites mésaventures |
@@ -104,6 +104,11 @@ Chaque collection réunit **neuf photos**, une par divinité, sur sa propre page
 | 28 | **Jardin étrange** | forêt pâle et regards orange entre les troncs |
 | 29 | **Cité antique 1** | exploratrices à pas feutrés, sculk et lanternes |
 | 30 | **Cité antique 2** | cartes, boussole et découvertes au fond de la cité |
+| 31 | **Développeuses** | une longue nuit de code entre tasses et écrans |
+| 32 | **Lessive du dimanche** | bassines, linge qui sèche et montagnes de mousse |
+| 33 | **Au soleil** | transats et après-midi de paresse |
+| 34 | **Anarchy 99** | soirée techno sous les éclairs d’un vieux hangar |
+| 35 | **Ma gemme** | chacune présente sa pierre précieuse |
 
 ## L'album
 
@@ -158,13 +163,13 @@ Les neuf photos des nouvelles collections. Cliquez sur une planche pour l'agrand
 ### Voyage dans l'End
 
 <figure class="fc-vignette">
-<a href="/pages/polaroids/planche-end.webp?v=e299680f" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-end.webp?v=e299680f" alt="Les neuf polaroïds de la collection Voyage dans l'End, un par divinité" width="1500" height="1500" loading="lazy"></a>
+<a href="/pages/polaroids/planche-end.webp?v=2fb8d37a" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-end.webp?v=2fb8d37a" alt="Les neuf polaroïds de la collection Voyage dans l'End, un par divinité" width="1500" height="1500" loading="lazy"></a>
 </figure>
 
 ### Soirée Pyjama
 
 <figure class="fc-vignette">
-<a href="/pages/polaroids/planche-pyjama.webp?v=bc491b68" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-pyjama.webp?v=bc491b68" alt="Les neuf polaroïds de la collection Soirée Pyjama, un par divinité" width="1500" height="1500" loading="lazy"></a>
+<a href="/pages/polaroids/planche-pyjama.webp?v=263ac1b2" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-pyjama.webp?v=263ac1b2" alt="Les neuf polaroïds de la collection Soirée Pyjama, un par divinité" width="1500" height="1500" loading="lazy"></a>
 </figure>
 
 ### Messe Noire
@@ -176,49 +181,49 @@ Les neuf photos des nouvelles collections. Cliquez sur une planche pour l'agrand
 ### Journée Spa
 
 <figure class="fc-vignette">
-<a href="/pages/polaroids/planche-spa.webp?v=a81751df" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-spa.webp?v=a81751df" alt="Les neuf polaroïds de la collection Journée Spa, un par divinité" width="1500" height="1500" loading="lazy"></a>
+<a href="/pages/polaroids/planche-spa.webp?v=9baa6d78" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-spa.webp?v=9baa6d78" alt="Les neuf polaroïds de la collection Journée Spa, un par divinité" width="1500" height="1500" loading="lazy"></a>
 </figure>
 
 ### Cuisine
 
 <figure class="fc-vignette">
-<a href="/pages/polaroids/planche-cuisine.webp?v=214d35d4" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-cuisine.webp?v=214d35d4" alt="Les neuf polaroïds de la collection Cuisine, un par divinité" width="1500" height="1500" loading="lazy"></a>
+<a href="/pages/polaroids/planche-cuisine.webp?v=4acdb14b" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-cuisine.webp?v=4acdb14b" alt="Les neuf polaroïds de la collection Cuisine, un par divinité" width="1500" height="1500" loading="lazy"></a>
 </figure>
 
 ### Le camp
 
 <figure class="fc-vignette">
-<a href="/pages/polaroids/planche-camp.webp?v=84eb80c3" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-camp.webp?v=84eb80c3" alt="Les neuf polaroïds de la collection Le camp, un par divinité" width="1500" height="1500" loading="lazy"></a>
+<a href="/pages/polaroids/planche-camp.webp?v=cb9c4ce2" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-camp.webp?v=cb9c4ce2" alt="Les neuf polaroïds de la collection Le camp, un par divinité" width="1500" height="1500" loading="lazy"></a>
 </figure>
 
 ### La foire de Bouquenia
 
 <figure class="fc-vignette">
-<a href="/pages/polaroids/planche-foire.webp?v=9a9fddee" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-foire.webp?v=9a9fddee" alt="Les neuf polaroïds de la collection La foire de Bouquenia, un par divinité" width="1500" height="1500" loading="lazy"></a>
+<a href="/pages/polaroids/planche-foire.webp?v=89a58062" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-foire.webp?v=89a58062" alt="Les neuf polaroïds de la collection La foire de Bouquenia, un par divinité" width="1500" height="1500" loading="lazy"></a>
 </figure>
 
 ### Anniversaire
 
 <figure class="fc-vignette">
-<a href="/pages/polaroids/planche-anniversaire.webp?v=9aa2386c" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-anniversaire.webp?v=9aa2386c" alt="Les neuf polaroïds de la collection Anniversaire, un par divinité" width="1500" height="1500" loading="lazy"></a>
+<a href="/pages/polaroids/planche-anniversaire.webp?v=d3285bad" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-anniversaire.webp?v=d3285bad" alt="Les neuf polaroïds de la collection Anniversaire, un par divinité" width="1500" height="1500" loading="lazy"></a>
 </figure>
 
 ### Dans la mine
 
 <figure class="fc-vignette">
-<a href="/pages/polaroids/planche-mine.webp?v=9f7b96ec" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-mine.webp?v=9f7b96ec" alt="Les neuf polaroïds de la collection Dans la mine, un par divinité" width="1500" height="1500" loading="lazy"></a>
+<a href="/pages/polaroids/planche-mine.webp?v=e89ddd27" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-mine.webp?v=e89ddd27" alt="Les neuf polaroïds de la collection Dans la mine, un par divinité" width="1500" height="1500" loading="lazy"></a>
 </figure>
 
 ### La plage
 
 <figure class="fc-vignette">
-<a href="/pages/polaroids/planche-plage.webp?v=5fac7d7a" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-plage.webp?v=5fac7d7a" alt="Les neuf polaroïds de la collection La plage, un par divinité" width="1500" height="1500" loading="lazy"></a>
+<a href="/pages/polaroids/planche-plage.webp?v=40eccf08" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-plage.webp?v=40eccf08" alt="Les neuf polaroïds de la collection La plage, un par divinité" width="1500" height="1500" loading="lazy"></a>
 </figure>
 
-### Cinéma 1
+### Fiction
 
 <figure class="fc-vignette">
-<a href="/pages/polaroids/planche-cinema1.webp?v=a30443f3" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-cinema1.webp?v=a30443f3" alt="Les neuf polaroïds de la collection Cinéma 1, un par divinité" width="1500" height="1500" loading="lazy"></a>
+<a href="/pages/polaroids/planche-cinema1.webp?v=1b4b2356" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-cinema1.webp?v=1b4b2356" alt="Les neuf polaroïds de la collection Fiction, un par divinité" width="1500" height="1500" loading="lazy"></a>
 </figure>
 
 ### Bal Masqué
@@ -302,11 +307,41 @@ Les neuf photos des nouvelles collections. Cliquez sur une planche pour l'agrand
 ### Cité antique 1
 
 <figure class="fc-vignette">
-<a href="/pages/polaroids/planche-cite1.webp?v=0545d6b4" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-cite1.webp?v=0545d6b4" alt="Les neuf polaroïds de la collection Cité antique 1, un par divinité" width="1500" height="1500" loading="lazy"></a>
+<a href="/pages/polaroids/planche-cite1.webp?v=d8947714" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-cite1.webp?v=d8947714" alt="Les neuf polaroïds de la collection Cité antique 1, un par divinité" width="1500" height="1500" loading="lazy"></a>
 </figure>
 
 ### Cité antique 2
 
 <figure class="fc-vignette">
-<a href="/pages/polaroids/planche-cite2.webp?v=cc58413a" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-cite2.webp?v=cc58413a" alt="Les neuf polaroïds de la collection Cité antique 2, un par divinité" width="1500" height="1500" loading="lazy"></a>
+<a href="/pages/polaroids/planche-cite2.webp?v=fa27901c" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-cite2.webp?v=fa27901c" alt="Les neuf polaroïds de la collection Cité antique 2, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Développeuses
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-dev.webp?v=4245e51b" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-dev.webp?v=4245e51b" alt="Les neuf polaroïds de la collection Développeuses, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Lessive du dimanche
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-lessive.webp?v=e8733256" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-lessive.webp?v=e8733256" alt="Les neuf polaroïds de la collection Lessive du dimanche, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Au soleil
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-soleil.webp?v=ebabcd2f" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-soleil.webp?v=ebabcd2f" alt="Les neuf polaroïds de la collection Au soleil, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Anarchy 99
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-anarchy.webp?v=9c4ff4a3" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-anarchy.webp?v=9c4ff4a3" alt="Les neuf polaroïds de la collection Anarchy 99, un par divinité" width="1500" height="1500" loading="lazy"></a>
+</figure>
+
+### Ma gemme
+
+<figure class="fc-vignette">
+<a href="/pages/polaroids/planche-magemme.webp?v=74a4275b" target="_blank" rel="noopener"><img src="/pages/polaroids/planche-magemme.webp?v=74a4275b" alt="Les neuf polaroïds de la collection Ma gemme, un par divinité" width="1500" height="1500" loading="lazy"></a>
 </figure>
