@@ -2,7 +2,7 @@
 title: "Objets de quête"
 description: "Les objets de quête personnalisés de Fritecraft."
 sidebar:
-  order: 5
+  order: 7
 ---
 
 <!-- Page générée par generators/gen_items.py depuis l'inventaire du resourcepack : ne pas modifier à la main. -->

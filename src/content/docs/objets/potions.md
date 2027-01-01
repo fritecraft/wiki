@@ -2,7 +2,7 @@
 title: "Potions et boissons"
 description: "Les potions et boissons personnalisés de Fritecraft."
 sidebar:
-  order: 3
+  order: 5
 ---
 
 <!-- Page générée par generators/gen_items.py depuis l'inventaire du resourcepack : ne pas modifier à la main. -->

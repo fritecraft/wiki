@@ -2,7 +2,7 @@
 title: "Sacs"
 description: "Les sacs personnalisés de Fritecraft."
 sidebar:
-  order: 6
+  order: 8
 ---
 
 <!-- Page générée par generators/gen_items.py depuis l'inventaire du resourcepack : ne pas modifier à la main. -->

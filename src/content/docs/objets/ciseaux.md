@@ -2,7 +2,7 @@
 title: "Cisailles"
 description: "Les cisailles personnalisés de Fritecraft."
 sidebar:
-  order: 14
+  order: 16
 ---
 
 <!-- Page générée par generators/gen_items.py depuis l'inventaire du resourcepack : ne pas modifier à la main. -->

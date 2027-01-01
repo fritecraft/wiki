@@ -2,7 +2,7 @@
 title: "Pelles"
 description: "Les pelles personnalisés de Fritecraft."
 sidebar:
-  order: 17
+  order: 19
 ---
 
 <!-- Page générée par generators/gen_items.py depuis l'inventaire du resourcepack : ne pas modifier à la main. -->

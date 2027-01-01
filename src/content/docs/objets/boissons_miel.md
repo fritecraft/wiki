@@ -2,7 +2,7 @@
 title: "Boissons de miel"
 description: "Les boissons de miel personnalisés de Fritecraft."
 sidebar:
-  order: 2
+  order: 4
 ---
 
 <!-- Page générée par generators/gen_items.py depuis l'inventaire du resourcepack : ne pas modifier à la main. -->

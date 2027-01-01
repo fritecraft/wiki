@@ -24,12 +24,16 @@ OUT_IMG = ROOT / 'public' / 'items'
 OUT_DOC = ROOT / 'src' / 'content' / 'docs' / 'objets'
 # dans ces familles, seuls les objets au nom relu sont publiés (les autres attendent de savoir ce qu'ils débloquent)
 NOM_RELU = {'livres', 'livres_enchantes', 'sacs', 'objets_divers'}
-TITRES = {'livres': 'Tomes', 'livres_enchantes': 'Objets de quête', 'objets_divers': 'Objets divers'}
+TITRES = {'plats': 'Plats et ingrédients', 'poissons': 'Poissons et prises de pêche', 'livres': 'Tomes', 'livres_enchantes': 'Objets de quête', 'objets_divers': 'Objets divers'}
 ETATS = {'standby': 'Repos', 'pulling_start': 'Tension 1', 'pulling_middle': 'Tension 2', 'pulling_end': 'Tension 3',
          'arrow': 'Chargé (flèche)', 'firework': 'Chargé (feu d\'artifice)', 'uncast': 'Non lancée', 'cast': 'Lancée',
          'animated': 'Lancée', 'broken': 'Cassé', 'icon': 'Normal'}
 # familles décrites sur la page (ordre d'affichage dans la barre latérale)
-ORDRE = ['nourritures', 'boissons_miel', 'potions', 'livres', 'livres_enchantes', 'sacs', 'objets_divers', 'diamants', 'totems',
+# familles dont les images viennent d'un pack tiers sous licence CC BY-NC-SA : crédit obligatoire sur la page
+MATCHA = {'plats', 'poissons'}
+CREDIT = ('Images issues du pack [Matcha Flavoured](https://matchaflavou.red/) de Klei Wright et de ses contributeurs, certaines '
+          'adaptées par Fritecraft, sous licence [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr).')
+ORDRE = ['nourritures', 'plats', 'poissons', 'boissons_miel', 'potions', 'livres', 'livres_enchantes', 'sacs', 'objets_divers', 'diamants', 'totems',
          'arcs', 'arbaletes', 'boucliers', 'cannes_a_peche', 'ciseaux', 'houes', 'pioches', 'pelles', 'briquets', 'elytras', 'armures_cheval']
 
 def esc(s): return s.replace('&', '&amp;').replace('<', '&lt;').replace('"', '&quot;')
@@ -69,6 +73,7 @@ def main():
              f'sidebar:\n  order: {order}', '---', '',
              '<!-- Page générée par generators/gen_items.py depuis l\'inventaire du resourcepack : ne pas modifier à la main. -->', '',
              f'**{len(objets)} objets.** L\'identifiant sous chaque nom sert à donner l\'objet en jeu.']
+        if fam in MATCHA: L += ['', CREDIT]
         if prov: L += ['', f':::note\nUn astérisque (*) signale un nom provisoire ({prov} objets).\n:::']
         L.append('')
         grouped = len(objets) > 100; cur = None; ouvert = False
