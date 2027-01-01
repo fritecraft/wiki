@@ -51,8 +51,8 @@ sidebar:
 | <img class="shop-ico" src="/boutiques/icones/creaking_spawn_egg.png" alt="" width="32" height="32" loading="lazy"> **Briseur de cœur** | Détruisez un cœur de grinceur pour éliminer son grinceur | Tâche |
 | <img class="shop-ico" src="/boutiques/icones/resin_clump.png" alt="" width="32" height="32" loading="lazy"> **Résine-ance** | Détachez un amas de résine sur le tronc d'un chêne pâle | Tâche |
 | <img class="shop-ico" src="/boutiques/icones/dark_oak_door.png" alt="" width="32" height="32" loading="lazy"> **La maison des fous** | Trouvez un manoir | Tâche |
-| <img class="shop-ico" src="/boutiques/icones/iron_axe.png" alt="" width="32" height="32" loading="lazy"> **Johnny est là !** | Tuez un vindicateur dans un manoir | Tâche |
-| <img class="shop-ico" src="/boutiques/icones/totem_of_undying.png" alt="" width="32" height="32" loading="lazy"> **Wololo !** | Vainquez un évocateur dans un manoir | Objectif |
+| <img class="shop-ico" src="/boutiques/icones/iron_axe.png" alt="" width="32" height="32" loading="lazy"> **Johnny est là !** | Tuez un vindicateur | Tâche |
+| <img class="shop-ico" src="/boutiques/icones/totem_of_undying.png" alt="" width="32" height="32" loading="lazy"> **Wololo !** | Vainquez un évocateur | Objectif |
 | <img class="shop-ico" src="/boutiques/icones/vex_armor_trim_smithing_template.png" alt="" width="32" height="32" loading="lazy"> **Vexant à trouver** | Trouvez le modèle de forge Vex dans un manoir | Objectif |
 | <img class="shop-ico" src="/boutiques/icones/pale_moss_block.png" alt="" width="32" height="32" loading="lazy"> **Le jardin des murmures** | Obtenez une fleur d'œil, de la mousse pâle et de la mousse pâle pendante | Tâche |
 | <img class="shop-ico" src="/boutiques/icones/lantern.png" alt="" width="32" height="32" loading="lazy"> **Veille dans les bois** | Tuez 100 monstres la nuit, en forêt | Objectif |
