@@ -69,7 +69,7 @@ Le **jeton d'artisan** est un vrai objet : il se garde, se donne et s'échange e
 
 | Récompense | Jetons |
 | --- | ---: |
-| Parchemins | à partir de 2 |
+| Tomes | à partir de 2 |
 | Décorations religieuses pour les [autels](/fritecraft/adorations/#les-autels) | 16 à 64 |
 | Décoration de votre métier, introuvable ailleurs | 80 |
 | Titre de maître, à partir du niveau 5 du métier | 120 |

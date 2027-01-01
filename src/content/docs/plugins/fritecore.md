@@ -1,6 +1,6 @@
 ---
 title: "fritecore"
-description: "fritecore réunit les petites fonctionnalités de Fritecraft : menus, paramètres, tableau de scores, Coffre du Néant, parchemins et grimoires, spawners scellés, pénalité de mort, accueil et mini-jeux."
+description: "fritecore réunit les petites fonctionnalités de Fritecraft : menus, paramètres, tableau de scores, Coffre du Néant, tomes et grimoires, spawners scellés, pénalité de mort, accueil et mini-jeux."
 sidebar:
   order: 1
 ---
@@ -39,15 +39,15 @@ Sur Fritecraft, le coffre de l'Ender devient le **Coffre du Néant** : un seul c
 
 Un bloc de coffre de l'Ender ouvre votre Coffre du Néant. Pour l'ouvrir **de n'importe où** avec **`/ec`**, il faut lire le **Grimoire de l'Appel du Néant** (ou atteindre le rang de Vicaire).
 
-## Parchemins et grimoires
+## Tomes et grimoires
 
-Certains objets s'**utilisent d'un clic droit** : ils se consomment et produisent un effet. On les trouve à la boutique [Parchemins et grimoires](/boutiques/parchemins/).
+Certains objets s'**utilisent d'un clic droit** : ils se consomment et produisent un effet. On les trouve à la boutique [Tomes et grimoires](/boutiques/parchemins/).
 
 - **Grimoires** : ils enseignent un savoir pour toujours, par exemple briser le sceau des spawners (voir [Spawners et grimoires](/aventures/spawners/)) ou agrandir le Coffre du Néant. Un savoir déjà connu ne consomme pas le grimoire.
-- **Parchemins de biome** : une traînée de particules montre la **direction** du biome cherché (forêts, jungles, plaines, terres arides, neiges, ou contrées rares). Ils ne téléportent pas. Si vous êtes déjà dans ce biome, ou s'il n'y en a pas assez près, le parchemin n'est pas consommé.
-- **Parchemin d'errance** : il vous emmène au hasard, loin du point d'apparition, dans un monde d'exploration.
-- **Parchemins de prospection** (trois tailles) : ils comptent ce qui se cache autour de vous : gisements de minerais précieux, générateurs de créatures, coffres pas encore ouverts et la rareté de leur contenu. Ils ne donnent **jamais de coordonnées**.
-- **Parchemin des âmes** : il signale un spawner proche et sa direction.
+- **Tomes de biome** : une traînée de particules montre la **direction** du biome cherché (forêts, jungles, plaines, terres arides, neiges, ou contrées rares). Ils ne téléportent pas. Si vous êtes déjà dans ce biome, ou s'il n'y en a pas assez près, le tome n'est pas consommé.
+- **Tome d'errance** : il vous emmène au hasard, loin du point d'apparition, dans un monde d'exploration.
+- **Tomes de prospection** (trois tailles) : ils comptent ce qui se cache autour de vous : gisements de minerais précieux, générateurs de créatures, coffres pas encore ouverts et la rareté de leur contenu. Ils ne donnent **jamais de coordonnées**.
+- **Tome des âmes** : il signale un spawner proche et sa direction.
 - **Bénédiction Divine** : elle annule la pénalité de votre prochaine mort.
 
 Ces objets ne fonctionnent que dans les mondes prévus pour eux ; ailleurs, ils sont refusés sans être consommés.

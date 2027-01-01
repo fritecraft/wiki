@@ -160,7 +160,7 @@ Le **jeton d'artisan** est un vrai objet : il se garde, se donne et s'échange e
 
 | Récompense | Jetons |
 | --- | ---: |
-| Parchemins | à partir de {min(x['cout'] for r in echanges.values() for x in r['recompenses'])} |
+| Tomes | à partir de {min(x['cout'] for r in echanges.values() for x in r['recompenses'])} |
 | Décorations religieuses pour les [autels](/fritecraft/adorations/#les-autels) | 16 à 64 |
 | Décoration de votre métier, introuvable ailleurs | {deco_cout} |
 | Titre de maître, à partir du niveau {titre_cout['niveau']} du métier | {titre_cout['cout']} |

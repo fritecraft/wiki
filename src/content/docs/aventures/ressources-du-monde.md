@@ -169,6 +169,6 @@ Nombre de structures marquantes générées. Les petites (puits, camps, ruines d
 | Navire de l'End (DnT) | 20 | 0,20 |
 | Château de l'End (DnT) | 17 | 0,17 |
 
-## Compter autour de soi : les parchemins de prospection
+## Compter autour de soi : les tomes de prospection
 
-Trois **parchemins de prospection** (petit, moyen, grand, à usage unique) donnent un relevé des alentours : le nombre de blocs de diamant, d'émeraude, de débris antiques et d'or, de générateurs, de coffres-forts d'épreuve et de coffres non ouverts, avec le nombre d'objets de leur butin selon la rareté. Des **nombres seulement** : jamais de coordonnées ni de distances. Ils s'achètent dans la boutique **Parchemins et grimoires** (`/shop`).
+Trois **tomes de prospection** (petit, moyen, grand, à usage unique) donnent un relevé des alentours : le nombre de blocs de diamant, d'émeraude, de débris antiques et d'or, de générateurs, de coffres-forts d'épreuve et de coffres non ouverts, avec le nombre d'objets de leur butin selon la rareté. Des **nombres seulement** : jamais de coordonnées ni de distances. Ils s'achètent dans la boutique **Tomes et grimoires** (`/shop`).

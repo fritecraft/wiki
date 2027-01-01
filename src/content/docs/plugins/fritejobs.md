@@ -15,7 +15,7 @@ sidebar:
 - **des livraisons chaque jour**, les mêmes pour tous, qui remplissent les [boutiques](/boutiques/) ;
 - **une grosse commande chaque semaine** pour les artisans confirmés ;
 - **des niveaux** qui permettent de mieux vendre les objets de son métier ;
-- **des jetons d'artisan**, à échanger contre des parchemins, des décorations et des titres ;
+- **des jetons d'artisan**, à échanger contre des tomes, des décorations et des titres ;
 - **la sûreté** : si une livraison ne peut pas être enregistrée, les objets vous sont rendus.
 
 ## Commandes

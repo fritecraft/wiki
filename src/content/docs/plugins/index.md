@@ -21,7 +21,7 @@ Ils ont quelques points communs :
 Ces plugins sont en préparation pour la réouverture : certaines fonctions peuvent encore changer.
 
 <nav class="fc-cartes" aria-label="Les plugins de Fritecraft">
-<a href="/plugins/fritecore/" style="--fc-c:#c78bff"><img src="/pages/plugins/ender_eye.png" alt="" width="48" height="48"><span><b>fritecore</b><small>Menus, Coffre du Néant, parchemins, spawners, la mort…</small></span></a>
+<a href="/plugins/fritecore/" style="--fc-c:#c78bff"><img src="/pages/plugins/ender_eye.png" alt="" width="48" height="48"><span><b>fritecore</b><small>Menus, Coffre du Néant, tomes, spawners, la mort…</small></span></a>
 <a href="/plugins/friteshop/" style="--fc-c:#e0b000"><img src="/pages/accueil/barrel.png" alt="" width="48" height="48"><span><b>friteshop</b><small>Les boutiques des divinités et la vente rapide</small></span></a>
 <a href="/plugins/fritebank/" style="--fc-c:#e0b000"><img src="/pages/accueil/emerald.png" alt="" width="48" height="48"><span><b>fritebank</b><small>La banque d’émeraudes et les paiements entre joueurs</small></span></a>
 <a href="/plugins/fritequests/" style="--fc-c:#5e9e2b"><img src="/pages/plugins/bundle.png" alt="" width="48" height="48"><span><b>fritequests</b><small>Quêtes des déesses, collections, succès, albums et classements</small></span></a>

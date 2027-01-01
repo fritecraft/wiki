@@ -25,7 +25,7 @@ OUT = ROOT / 'src/content/docs/boutiques'
 
 # Objets Fritecraft : nom affiché et icône (page Spawners)
 FRITECRAFT = {
-    'parchemin_ames': ('Parchemin des âmes', '/pages/spawners/parchemin_ames.png'),
+    'parchemin_ames': ('Tome des âmes', '/pages/spawners/parchemin_ames.png'),
     'grimoire_cages': ('Grimoire des cages', '/pages/spawners/grimoire_cages.png'),
     'grimoire_funeste': ('Grimoire funeste', '/pages/spawners/grimoire_funeste.png'),
 }

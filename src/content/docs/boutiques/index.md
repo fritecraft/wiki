@@ -29,7 +29,7 @@ Les boutiques permettent d'acheter des ressources et de vendre vos butins contre
 | <img class="shop-ico" src="/boutiques/icones/redstone.png" alt="" width="32" height="32" loading="lazy"> [Redstone](/boutiques/redstone/) | Tout pour les circuits de redstone. | 27 |
 | <img class="shop-ico" src="/boutiques/icones/light_blue_stained_glass.png" alt="" width="32" height="32" loading="lazy"> [Verrerie et béton](/boutiques/verrerie/) | Verres, vitres et béton de toutes les couleurs. | 50 |
 | <img class="shop-ico" src="/boutiques/icones/enchanting_table.png" alt="" width="32" height="32" loading="lazy"> [Livres enchantés](/boutiques/livres/) | Les livres des enchanteurs : outils, armures, armes et pêche. | 36 |
-| <img class="shop-ico" src="/boutiques/icones/lectern.png" alt="" width="32" height="32" loading="lazy"> [Parchemins et grimoires](/boutiques/parchemins/) | Parchemins et grimoires : soins, réparations, savoirs… et un rayon interdit. | 3 |
+| <img class="shop-ico" src="/boutiques/icones/lectern.png" alt="" width="32" height="32" loading="lazy"> [Tomes et grimoires](/boutiques/parchemins/) | Tomes et grimoires : soins, réparations, savoirs… et un rayon interdit. | 3 |
 
 ## Acheter et vendre
 

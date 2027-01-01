@@ -182,8 +182,8 @@ def main():
             lignes.append(f'| {lib} | {nombre(n)} | {dec(n / km2, 2)} |')
         corps.append('\n'.join(lignes))
 
-    corps.append('## Compter autour de soi : les parchemins de prospection')
-    corps.append('Trois **parchemins de prospection** (petit, moyen, grand, à usage unique) donnent un relevé des alentours : le nombre de blocs de diamant, d\'émeraude, de débris antiques et d\'or, de générateurs, de coffres-forts d\'épreuve et de coffres non ouverts, avec le nombre d\'objets de leur butin selon la rareté. Des **nombres seulement** : jamais de coordonnées ni de distances. Ils s\'achètent dans la boutique **Parchemins et grimoires** (`/shop`).')
+    corps.append('## Compter autour de soi : les tomes de prospection')
+    corps.append('Trois **tomes de prospection** (petit, moyen, grand, à usage unique) donnent un relevé des alentours : le nombre de blocs de diamant, d\'émeraude, de débris antiques et d\'or, de générateurs, de coffres-forts d\'épreuve et de coffres non ouverts, avec le nombre d\'objets de leur butin selon la rareté. Des **nombres seulement** : jamais de coordonnées ni de distances. Ils s\'achètent dans la boutique **Tomes et grimoires** (`/shop`).')
 
     front = '---\ntitle: "Ressources du monde"\ndescription: "Minerais, générateurs, coffres-forts, butin et structures du monde : les chiffres mesurés."\n'
     if BROUILLON:

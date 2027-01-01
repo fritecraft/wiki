@@ -54,11 +54,11 @@ Ne tombent **jamais** : les **émeraudes**, la **netherite**, les objets rares (
 
 ## La Bénédiction Divine
 
-<img src="/pages/mort/benediction_divine.png?v=9faf87f5" alt="Bénédiction Divine" width="64" height="64" style="float: right; margin-left: 1rem;">
+<img src="/pages/mort/benediction_divine.png?v=afe73932" alt="Bénédiction Divine" width="64" height="64" style="float: right; margin-left: 1rem;">
 
 Les neuf divinités peuvent s'unir pour détourner le regard de Hollowgirl. La **Bénédiction Divine** annule tout ce que vous auriez perdu à votre **prochaine mort** : expérience, progression et ressources.
 
-- Elle coûte **64 émeraudes**, dans la boutique **Parchemins et grimoires** (`/shop`).
+- Elle coûte **64 émeraudes**, dans la boutique **Tomes et grimoires** (`/shop`).
 - **Clic droit** avec la bénédiction **en main** pour la recevoir. Elle reste sur vous jusqu'à votre prochaine mort, même si vous vous déconnectez.
 - Vous ne pouvez porter **qu'une bénédiction à la fois** : tant que vous en portez une, vous ne pouvez ni en lire ni en acheter une autre. Vous pouvez en garder d'avance dans un coffre.
 - Elle n'est pas gaspillée : si vous mourez alors que vous ne deviez rien perdre (protection des nouveaux fidèles, répit après une mort), elle reste sur vous.
