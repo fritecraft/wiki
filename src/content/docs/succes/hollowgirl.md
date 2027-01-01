@@ -1,6 +1,6 @@
 ---
 title: "Succès de Hollowgirl"
-description: "Les 26 succès de Hollowgirl sur Fritecraft, rangés par thème."
+description: "Les 34 succès de Hollowgirl sur Fritecraft, rangés par thème."
 sidebar:
   label: "Hollowgirl"
   order: 5
@@ -8,7 +8,7 @@ sidebar:
 
 <!-- Page générée par generators/gen_succes.py depuis le contenu de fritequests : ne pas modifier à la main. -->
 
-**26 succès** : 12 tâches, 7 objectifs et 7 défis. En jeu : `/succes hollowgirl`. Fonctionnement : [présentation des succès](/succes/). Sa légende : [Hollowgirl](/lore/hollowgirl/).
+**34 succès** : 14 tâches, 11 objectifs et 9 défis. En jeu : `/succes hollowgirl`. Fonctionnement : [présentation des succès](/succes/). Sa légende : [Hollowgirl](/lore/hollowgirl/).
 
 ## Faim
 
@@ -21,6 +21,8 @@ sidebar:
 | <img class="shop-ico" src="/boutiques/icones/cooked_beef.png" alt="" width="32" height="32" loading="lazy"> **Miam miam, trop bon** | Mangez 1 000 aliments | Objectif |
 | <img class="shop-ico" src="/boutiques/icones/golden_carrot.png" alt="" width="32" height="32" loading="lazy"> **À manger, à manger !** | Mangez 5 000 aliments | Défi |
 | <img class="shop-ico" src="/boutiques/icones/apple.png" alt="" width="32" height="32" loading="lazy"> **Une alimentation équilibrée** | Mangez tout ce qui est comestible, même si ce n'est pas bon pour vous. | Défi |
+| <img class="shop-ico" src="/boutiques/icones/rotten_flesh.png" alt="" width="32" height="32" loading="lazy"> **Festin interdit** | Mangez de la chair putréfiée, un œil d'araignée, un poisson-globe, du poulet cru, une pomme de terre empoisonnée et une soupe suspecte | Objectif |
+| <img class="shop-ico" src="/boutiques/icones/suspicious_stew.png" alt="" width="32" height="32" loading="lazy"> **Roulette du chaudron** | Mangez 50 soupes suspectes | Objectif |
 
 ## Mort
 
@@ -33,6 +35,10 @@ sidebar:
 | <img class="shop-ico" src="/boutiques/icones/chainmail_chestplate.png" alt="" width="32" height="32" loading="lazy"> **Mannequin vivant** | Mourez en frappant un porte-armure | Objectif |
 | <img class="shop-ico" src="/boutiques/icones/totem_of_undying.png" alt="" width="32" height="32" loading="lazy"> **Aux frontières de la mort** | Utilisez un totem d'immortalité pour tromper la mort. | Objectif |
 | <img class="shop-ico" src="/boutiques/icones/mossy_cobblestone_wall.png" alt="" width="32" height="32" loading="lazy"> **La mort sous toutes ses formes** | Faites-vous tuer par chaque créature qui peut vous tuer | Défi |
+| <img class="shop-ico" src="/boutiques/icones/bone_block.png" alt="" width="32" height="32" loading="lazy"> **Fossoyeur** | Minez 64 blocs d'os fossiles | Objectif |
+| <img class="shop-ico" src="/boutiques/icones/skeleton_skull.png" alt="" width="32" height="32" loading="lazy"> **Bal des morts** | Tuez un zombie, un momifié, un noyé, un zombie-villageois, un squelette, un vagabond, un embourbé, un desséché, un Wither squelette, un phantom, un zoglin, un piglin zombifié et le Wither | Défi |
+| <img class="shop-ico" src="/boutiques/icones/mossy_cobblestone.png" alt="" width="32" height="32" loading="lazy"> **Le tour des tombes** | Visitez les deux cimetières et les quatre cryptes | Défi |
+| <img class="shop-ico" src="/boutiques/icones/black_candle.png" alt="" width="32" height="32" loading="lazy"> **Chambre funèbre** | Fabriquez un lit noir, une bannière noire et une bougie noire | Tâche |
 
 ## Nuits blanches
 
@@ -60,3 +66,5 @@ sidebar:
 | <img class="shop-ico" src="/boutiques/icones/golden_apple.png" alt="" width="32" height="32" loading="lazy"> **Zombiologue** | Affaiblissez et soignez un zombie-villageois. | Objectif |
 | <img class="shop-ico" src="/boutiques/icones/nether_star.png" alt="" width="32" height="32" loading="lazy"> **Les Witherables** | Invoquez le Wither. | Objectif |
 | <img class="shop-ico" src="/boutiques/icones/wither_rose.png" alt="" width="32" height="32" loading="lazy"> **Beauté flétrie** | Ramassez des roses de Wither nées des ravages du Wither dans votre monde | Tâche |
+| <img class="shop-ico" src="/boutiques/icones/fermented_spider_eye.png" alt="" width="32" height="32" loading="lazy"> **Apothicaire des ombres** | Préparez des potions de poison, de faiblesse, de lenteur et de dégâts | Objectif |
+| <img class="shop-ico" src="/boutiques/icones/crying_obsidian.png" alt="" width="32" height="32" loading="lazy"> **La vallée des larmes** | Obtenez 64 obsidiennes pleureuses | Tâche |

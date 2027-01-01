@@ -1,6 +1,6 @@
 ---
 title: "Succès de Chocogirl"
-description: "Les 35 succès de Chocogirl sur Fritecraft, rangés par thème."
+description: "Les 44 succès de Chocogirl sur Fritecraft, rangés par thème."
 sidebar:
   label: "Chocogirl"
   order: 9
@@ -8,7 +8,7 @@ sidebar:
 
 <!-- Page générée par generators/gen_succes.py depuis le contenu de fritequests : ne pas modifier à la main. -->
 
-**35 succès** : 11 tâches, 18 objectifs et 6 défis. En jeu : `/succes chocogirl`. Fonctionnement : [présentation des succès](/succes/). Sa légende : [Chocogirl](/lore/chocogirl/).
+**44 succès** : 14 tâches, 23 objectifs et 7 défis. En jeu : `/succes chocogirl`. Fonctionnement : [présentation des succès](/succes/). Sa légende : [Chocogirl](/lore/chocogirl/).
 
 ## Bois
 
@@ -28,6 +28,9 @@ sidebar:
 | <img class="shop-ico" src="/boutiques/icones/jungle_sapling.png" alt="" width="32" height="32" loading="lazy"> **Le roi de la jungle** | Fabriquez chaque objet en bois d'acajou | Objectif |
 | <img class="shop-ico" src="/boutiques/icones/bamboo.png" alt="" width="32" height="32" loading="lazy"> **Bambouclé** | Fabriquez chaque objet en bois de bambou | Objectif |
 | <img class="shop-ico" src="/boutiques/icones/mangrove_propagule.png" alt="" width="32" height="32" loading="lazy"> **Maître des palétuviers** | Fabriquez chaque objet en bois de palétuvier | Objectif |
+| <img class="shop-ico" src="/boutiques/icones/pale_oak_sapling.png" alt="" width="32" height="32" loading="lazy"> **Professeur Chêne Pâle** | Fabriquez chaque objet en bois de chêne pâle | Objectif |
+| <img class="shop-ico" src="/boutiques/icones/crimson_stem.png" alt="" width="32" height="32" loading="lazy"> **Bois d'outre-monde** | Obtenez une tige carmin et une tige biscornue | Objectif |
+| <img class="shop-ico" src="/boutiques/icones/oak_boat.png" alt="" width="32" height="32" loading="lazy"> **La flottille** | Fabriquez un bateau de chaque bois, radeau de bambou compris | Objectif |
 
 ## Jungle
 
@@ -51,6 +54,9 @@ sidebar:
 | <img class="shop-ico" src="/boutiques/icones/iron_axe.png" alt="" width="32" height="32" loading="lazy"> **Johnny est là !** | Tuez un vindicateur dans un manoir | Tâche |
 | <img class="shop-ico" src="/boutiques/icones/totem_of_undying.png" alt="" width="32" height="32" loading="lazy"> **Wololo !** | Vainquez un évocateur dans un manoir | Objectif |
 | <img class="shop-ico" src="/boutiques/icones/vex_armor_trim_smithing_template.png" alt="" width="32" height="32" loading="lazy"> **Vexant à trouver** | Trouvez le modèle de forge Vex dans un manoir | Objectif |
+| <img class="shop-ico" src="/boutiques/icones/pale_moss_block.png" alt="" width="32" height="32" loading="lazy"> **Le jardin des murmures** | Obtenez une fleur d'œil, de la mousse pâle et de la mousse pâle pendante | Tâche |
+| <img class="shop-ico" src="/boutiques/icones/lantern.png" alt="" width="32" height="32" loading="lazy"> **Veille dans les bois** | Tuez 100 monstres la nuit, en forêt | Objectif |
+| <img class="shop-ico" src="/boutiques/icones/spruce_door.png" alt="" width="32" height="32" loading="lazy"> **Coureur des bois** | Visitez une cabane de sorcière, une cabane de mineur et une tour de guet | Objectif |
 
 ## Arc
 
@@ -64,3 +70,6 @@ sidebar:
 | <img class="shop-ico" src="/boutiques/icones/bow.png" alt="" width="32" height="32" loading="lazy"> **Maître tireur d'élite** | Créez un arc avec tous les enchantements possibles au niveau maximal | Défi |
 | <img class="shop-ico" src="/boutiques/icones/skeleton_skull.png" alt="" width="32" height="32" loading="lazy"> **Duel de snipers** | Tuez un squelette à au moins 50 mètres de distance. | Défi |
 | <img class="shop-ico" src="/boutiques/icones/bow.png" alt="" width="32" height="32" loading="lazy"> **Défense antiaérienne** | Abattez un Phantom d'une flèche à 30 blocs de distance | Défi |
+| <img class="shop-ico" src="/boutiques/icones/feather.png" alt="" width="32" height="32" loading="lazy"> **Au vol** | Touchez à l'arc une chauve-souris, un phantom, un ghast et un blaze | Défi |
+| <img class="shop-ico" src="/boutiques/icones/spectral_arrow.png" alt="" width="32" height="32" loading="lazy"> **Carquois garni** | Fabriquez des flèches et des flèches spectrales | Tâche |
+| <img class="shop-ico" src="/boutiques/icones/leather_chestplate.png" alt="" width="32" height="32" loading="lazy"> **Panoplie du trappeur** | Fabriquez l'armure de cuir complète | Tâche |
