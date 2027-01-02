@@ -115,10 +115,30 @@ Chaque divinité a ses talents favoris : ce sont eux qui profitent de votre ador
 
 ## Les fêtes
 
-- **Le jour sacré** : chaque **dimanche**, une divinité reçoit. La dévotion de ses prières, de ses offrandes et de ses services du jour est **doublée**, et ses talents favoris progressent **une fois et demie plus vite**. Les huit déesses se relaient, une par semaine ; Hollowgirl ne reçoit pas.
-- **Les soirées à thème** : de temps en temps, l'équipe lance une soirée des mines, des bûcherons, des moissons ou de la pêche. Pendant une heure, les talents concernés progressent une fois et demie plus vite.
-
 La commande `/fetes` montre la fête en cours et les prochains jours sacrés.
+
+### Le jour sacré
+
+Chaque **dimanche**, de 4 h du matin au lundi 4 h, une déesse reçoit. Les huit déesses se relaient, une par semaine.
+
+- **La dévotion est doublée pour toutes les déesses**, pas seulement pour celle qui reçoit : prières, offrandes et services du jour. Les quêtes de la semaine rapportent autant que d'habitude.
+- **Les talents favoris de la déesse qui reçoit** progressent **une fois et demie** plus vite.
+- **Hollowgirl** reste à l'écart : elle ne reçoit pas, et sa dévotion n'est jamais doublée.
+
+### Les soirées à thème
+
+De temps en temps, l'équipe lance une soirée, d'une heure en général. Les talents du thème progressent alors **une fois et demie** plus vite.
+
+| Soirée | Déesse | Talents |
+| --- | --- | --- |
+| Soirée des mines | Flurrygirl | Minage, Excavation |
+| Soirée des bûcherons | Chocogirl | Bûcheronnage |
+| Soirée des moissons | Nuggetsgirl | Herboristerie |
+| Soirée de la pêche | Sodagirl | Pêche |
+
+Une barre en haut de l'écran montre le temps restant. Pour la cacher : `/parametres`, puis **Barre des soirées à thème**.
+
+Ces bonus se cumulent avec ceux que vous accordent déjà vos adorations. Les talents ne progressent pas sur les îles : rejoignez un autre monde pour profiter d'une soirée.
 
 ## À quoi servent les adorations
 
