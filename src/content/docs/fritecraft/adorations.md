@@ -138,7 +138,7 @@ De temps en temps, l'équipe lance une soirée, d'une heure en général. Les ta
 
 Une barre en haut de l'écran montre le temps restant. Pour la cacher : `/parametres`, puis **Barre des soirées à thème**.
 
-Ces bonus se cumulent avec ceux que vous accordent déjà vos adorations. Les talents ne progressent pas sur les îles : rejoignez un autre monde pour profiter d'une soirée.
+Ces bonus se cumulent avec ceux que vous accordent déjà vos adorations. Ils valent dans tous les mondes, y compris sur votre île.
 
 ## À quoi servent les adorations
 
